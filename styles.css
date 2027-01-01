@@ -1304,9 +1304,40 @@ pre code {
 }
 .article-call dt { font-weight: 700; }
 .article-call dd { margin: 0; }
+.post-publication-update {
+  margin: 0 0 30px;
+  padding: 18px 22px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent-deep, var(--accent));
+  border-radius: 6px;
+  background: var(--surface);
+}
+.post-publication-update dl {
+  display: grid;
+  gap: 0.85em;
+  margin: 0;
+  font-family: "Source Sans 3", Inter, sans-serif;
+  font-size: 0.97rem;
+  line-height: 1.52;
+  color: var(--ink);
+}
+.post-publication-update dl > div {
+  display: grid;
+  grid-template-columns: minmax(8.75rem, max-content) 1fr;
+  gap: 0.25em 1rem;
+}
+.post-publication-update dt {
+  font-weight: 700;
+  color: var(--ink);
+}
+.post-publication-update dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
 @media (max-width: 560px) {
   .article-call dl { grid-template-columns: 1fr; }
   .article-call dd { margin-bottom: 0.4em; }
+  .post-publication-update dl > div { grid-template-columns: 1fr; }
 }
 .reader-cta {
   max-width: 680px;

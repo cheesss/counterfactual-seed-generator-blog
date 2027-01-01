@@ -170,6 +170,50 @@ class SourceLinkTests(unittest.TestCase):
         for forbidden in ("contents: write", "pull_request", "git push", "pages: write"):
             self.assertNotIn(forbidden, workflow)
 
+    def test_v13_distinguishes_moved_different_document_from_same_document_dead_and_access_denied(self):
+        # 1. Redirected to site homepage or unrelated document -> moved_different_document (not ok!)
+        moved_home = source_links.classify_source_evidence(
+            Response(status=200),
+            original_url="https://www.carbonchain.com/blog/carbonchain-fall-2024-product-release",
+            final_url="https://www.carbonchain.com/",
+            expected_title_hint="Fall 2024 Product Release",
+            observed_title="CarbonChain | Carbon Accounting Platform",
+        )
+        self.assertEqual("moved_different_document", moved_home["evidence_verdict"])
+        self.assertFalse(moved_home["counts_as_verified_ok"])
+
+        # 2. Redirected to official relocated URL with matching document title -> ok_same_document
+        moved_same = source_links.classify_source_evidence(
+            Response(status=200),
+            original_url="https://agency.example/2024/draft-guidance.pdf",
+            final_url="https://agency.example/archive/2024/draft-guidance.pdf",
+            expected_title_hint="Draft Guidance 2024",
+            observed_title="Agency Draft Guidance 2024 (Archived Official Copy)",
+        )
+        self.assertEqual("ok_same_document", moved_same["evidence_verdict"])
+        self.assertTrue(moved_same["counts_as_verified_ok"])
+
+        # 3. HTTP 404 -> dead
+        dead_res = source_links.classify_source_evidence(
+            Response(status=404),
+            original_url="https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230675.pdf",
+        )
+        self.assertEqual("dead", dead_res["evidence_verdict"])
+        self.assertFalse(dead_res["counts_as_verified_ok"])
+
+        # 4. HTTP 403 -> access_denied_unverified (kept out of both dead and verified-ok numerator!)
+        denied_res = source_links.classify_source_evidence(
+            Response(status=403),
+            original_url="https://www.acquisition.gov/dfars/part-225",
+        )
+        self.assertEqual("access_denied_unverified", denied_res["evidence_verdict"])
+        self.assertFalse(denied_res["counts_as_verified_ok"])
+
+        # 5. Claim-context extraction reports both unique URLs and per-post reference counts.
+        contexts = source_links.extract_url_claim_contexts(POST, "https://a.example/doc")
+        self.assertEqual(2, contexts["reference_count"])
+        self.assertTrue(any("See" in snippet for snippet in contexts["snippets"]))
+
 
 if __name__ == "__main__":
     unittest.main()

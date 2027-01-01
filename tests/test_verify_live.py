@@ -116,6 +116,35 @@ class VerifyLiveTests(unittest.TestCase):
         self.assertIn("BottleneckBriefsBot", verify_live.USER_AGENT)
         self.assertNotIn("Mozilla", verify_live.USER_AGENT)
 
+    def test_v16_live_content_mismatch_blocks_remote_verified_state_and_holds_downstream_sites_sync(self):
+        clock = FakeClock()
+        gate_fail = verify_live.evaluate_live_deployment_gate(
+            [MANIFEST["files"][0]],
+            site_url=SITE,
+            max_wait=30,
+            fetcher=lambda url: b"stale-cdn-bytes",
+            sleep=clock.sleep,
+            clock=clock.clock,
+            log=lambda _: None,
+        )
+        self.assertFalse(gate_fail["remote_public_verified"])
+        self.assertFalse(gate_fail["downstream_sites_sync_allowed"])
+        self.assertEqual("live-content-mismatch", gate_fail["deployment_state"])
+        self.assertIn("index.html", gate_fail["mismatches"])
+
+        gate_ok = verify_live.evaluate_live_deployment_gate(
+            [MANIFEST["files"][0]],
+            site_url=SITE,
+            max_wait=30,
+            fetcher=lambda url: b"index",
+            sleep=clock.sleep,
+            clock=clock.clock,
+            log=lambda _: None,
+        )
+        self.assertTrue(gate_ok["remote_public_verified"])
+        self.assertTrue(gate_ok["downstream_sites_sync_allowed"])
+        self.assertEqual("verified-live", gate_ok["deployment_state"])
+
 
 if __name__ == "__main__":
     unittest.main()
