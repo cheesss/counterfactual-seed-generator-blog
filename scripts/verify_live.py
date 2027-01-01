@@ -92,6 +92,47 @@ def verify(rows: list[dict], *, site_url: str, max_wait: float, fetcher: Fetcher
         delay = min(delay * 2, 120.0)
 
 
+def evaluate_live_deployment_gate(
+    rows: list[dict],
+    *,
+    site_url: str,
+    max_wait: float,
+    fetcher: Fetcher = fetch,
+    sleep: Callable[[float], None] = time.sleep,
+    clock: Callable[[], float] = time.monotonic,
+    nonce: str = "",
+    log: Callable[[str], None] = print,
+) -> dict:
+    """Evaluate live deployment match and explicitly gate remote_public_verified and Sites sync."""
+    problems = verify(
+        rows,
+        site_url=site_url,
+        max_wait=max_wait,
+        fetcher=fetcher,
+        sleep=sleep,
+        clock=clock,
+        nonce=nonce,
+        log=log,
+    )
+    if problems:
+        return {
+            "remote_public_verified": False,
+            "downstream_sites_sync_allowed": False,
+            "deployment_state": "live-content-mismatch",
+            "checked_count": len(rows),
+            "mismatch_count": len(problems),
+            "mismatches": problems,
+        }
+    return {
+        "remote_public_verified": True,
+        "downstream_sites_sync_allowed": True,
+        "deployment_state": "verified-live",
+        "checked_count": len(rows),
+        "mismatch_count": 0,
+        "mismatches": {},
+    }
+
+
 def changed_paths(before: str, after: str, repo: Path) -> set[str]:
     """Paths changed by the pushed range; falls back to the last commit when `before` is unusable."""
     base = before if before and before != ZERO_SHA else ""

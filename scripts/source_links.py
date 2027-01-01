@@ -131,6 +131,128 @@ def classify(response: Response) -> tuple[str, str]:
     return "unverified", f"HTTP {response.status}"
 
 
+def _title_tokens(text: str) -> set[str]:
+    import re
+
+    stop = {"the", "and", "for", "with", "from", "into", "page", "home", "welcome", "platform", "official"}
+    return {w.lower() for w in re.findall(r"[A-Za-z0-9]{3,}", text) if w.lower() not in stop}
+
+
+def classify_source_evidence(
+    response: Response,
+    *,
+    original_url: str,
+    final_url: str | None = None,
+    expected_title_hint: str | None = None,
+    observed_title: str | None = None,
+    body_sample: str | None = None,
+) -> dict[str, object]:
+    """Separate content-identity preservation from homepage redirects, 404/410, and 401/403 blocks (§6.3 / V13)."""
+    resolved_final = final_url or original_url
+    orig_parts = urlsplit(original_url)
+    final_parts = urlsplit(resolved_final)
+    redirected = urldefrag(resolved_final)[0] != urldefrag(original_url)[0]
+
+    if response.status is None:
+        return {
+            "http_verdict": "unverified",
+            "evidence_verdict": "transient_or_network_unverified",
+            "counts_as_verified_ok": False,
+            "redirected": redirected,
+            "detail": response.error or "no response",
+        }
+    if response.status in DEAD:
+        return {
+            "http_verdict": "dead",
+            "evidence_verdict": "dead",
+            "counts_as_verified_ok": False,
+            "redirected": redirected,
+            "detail": f"HTTP {response.status}",
+        }
+    if response.status in {401, 403}:
+        return {
+            "http_verdict": "unverified",
+            "evidence_verdict": "access_denied_unverified",
+            "counts_as_verified_ok": False,
+            "redirected": redirected,
+            "detail": f"HTTP {response.status} access restricted",
+        }
+    if response.status >= 400:
+        return {
+            "http_verdict": "unverified",
+            "evidence_verdict": "transient_or_network_unverified",
+            "counts_as_verified_ok": False,
+            "redirected": redirected,
+            "detail": f"HTTP {response.status}",
+        }
+
+    # 2xx / 3xx response: inspect redirect target and document identity if hints are available.
+    if body_sample is not None and not body_sample.strip():
+        return {
+            "http_verdict": "unverified",
+            "evidence_verdict": "empty_body_unverified",
+            "counts_as_verified_ok": False,
+            "redirected": redirected,
+            "detail": "HTTP 200 with empty body",
+        }
+
+    deep_original = len([seg for seg in orig_parts.path.split("/") if seg]) >= 1
+    final_is_root = final_parts.path.rstrip("/") == ""
+    if redirected and deep_original and final_is_root:
+        return {
+            "http_verdict": "ok",
+            "evidence_verdict": "moved_different_document",
+            "counts_as_verified_ok": False,
+            "redirected": True,
+            "detail": f"Redirected from document path {orig_parts.path} to site root",
+        }
+
+    if expected_title_hint and observed_title:
+        expected_toks = _title_tokens(expected_title_hint)
+        observed_toks = _title_tokens(observed_title)
+        if expected_toks and not (expected_toks & observed_toks):
+            return {
+                "http_verdict": "ok",
+                "evidence_verdict": "moved_different_document",
+                "counts_as_verified_ok": False,
+                "redirected": redirected,
+                "detail": "Observed document title does not match expected source record",
+            }
+
+    return {
+        "http_verdict": "ok",
+        "evidence_verdict": "ok_same_document",
+        "counts_as_verified_ok": True,
+        "redirected": redirected,
+        "detail": f"HTTP {response.status}",
+    }
+
+
+def extract_url_claim_contexts(html_text: str, target_url: str) -> dict[str, object]:
+    """Locate every article-body reference to `target_url` and capture surrounding claim snippets (§6.3)."""
+    import html as html_mod
+    import re
+
+    clean_target = urldefrag(target_url)[0]
+    body_match = re.search(r'<section\s+class="[^"]*\barticle-body\b[^"]*"[^>]*>(.*)</section>', html_text, flags=re.S | re.I)
+    scope = body_match.group(1) if body_match else html_text
+
+    all_links = article_links(html_text)
+    ref_count = sum(1 for link in all_links if urldefrag(link)[0] == clean_target)
+    snippets: list[str] = []
+    for block in re.finditer(r"<(p|li|td|figcaption)\b[^>]*>(.*?)</\1>", scope, flags=re.S | re.I):
+        inner = block.group(2)
+        hrefs = [urldefrag(html_mod.unescape(h))[0] for h in re.findall(r'href="([^"]+)"', inner)]
+        if clean_target in hrefs:
+            plain = html_mod.unescape(re.sub(r"<[^>]+>", " ", inner))
+            snippets.append(re.sub(r"\s+", " ", plain).strip()[:280])
+    return {
+        "url": clean_target,
+        "reference_count": ref_count,
+        "snippets": snippets,
+    }
+
+
 def interleave(urls: Iterable[str]) -> list[str]:
     """Round-robin across hosts so per-host spacing rarely has to wait."""
     by_host: dict[str, list[str]] = defaultdict(list)

@@ -539,7 +539,7 @@ class ProfileStaticUpdateTests(StaticUpdateTests):
                     self.validate()
 
     def test_unknown_or_noninteger_nested_schema_is_rejected(self) -> None:
-        for version in (True, False, 0, 3, "2", None):
+        for version in (True, False, 0, 3, 5, "2", None):
             with self.subTest(version=version):
                 self.update["selected_release"]["schema_version"] = version
                 seal(self.update["selected_release"])

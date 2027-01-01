@@ -7,11 +7,11 @@
     "watch": {
       "tracked_articles": 62,
       "signals": 309,
-      "resolved": 5,
+      "resolved": 7,
       "states": {
-        "open": 304,
+        "open": 302,
         "confirmed": 5,
-        "weakened": 0,
+        "weakened": 2,
         "broken": 0
       },
       "extraction_modes": {
@@ -31,8 +31,8 @@
       }
     },
     "outcome_ledger": {
-      "entries": 9,
-      "matched": 5,
+      "entries": 11,
+      "matched": 7,
       "retired": 4,
       "unmatched": []
     },
@@ -1001,7 +1001,7 @@
           "metric": "**UKRI-5440 payments to Zurich Instruments (GBP excluding VAT)** · Dated bars. July 17 · September 14 · September 15",
           "points": [
             {
-              "label": "- July 17, 2026",
+              "label": "July 17, 2026",
               "value": 171952.53,
               "unit": "GBP"
             },
@@ -5720,7 +5720,7 @@
       "title": "The Cyber Resilience Act Will Be Won Between Releases",
       "url": "posts/2026-07-24-the-cyber-resilience-act-will-be-won-between-releases.html",
       "date": "2026-07-24",
-      "updated": "2026-07-24",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "industrial-software",
@@ -6010,8 +6010,14 @@
           "source_urls": [],
           "resolve_by": "2026-10-31",
           "resolve_by_text": "31 October 2026",
-          "state": "open",
-          "settlement": null
+          "state": "weakened",
+          "settlement": {
+            "signal_id": "2026-07-24-the-cyber-resilience-act-will-be-won-between-releases:watch:3239faf9ad33",
+            "match": "31 October 2026: at least one M/606 deliverable becomes publicly identifiable with a defined scope and publication status.",
+            "date": "2027-01-01",
+            "note": "Evaluated against the report's calibrated F-003 settlement rule (requiring at least one final or formally published M/606 deliverable identifiable by title, identifier, scope, and publication status by 2026-10-31), the checkpoint slipped 18 days into November amid a formal 3-month Commission deadline extension. Although ETSI released 17 vertical M/606 final draft standards (ETSI EN 304 617-627 and EN 304 631-636) into open Public Enquiry by 2026-08-13, zero M/606 deliverables achieved formal publication by 2026-10-31; the Commission amended M/606 via Decision C(2026) 7861 on 2026-11-10 to extend all vertical and select horizontal deadlines by 3 months, and the first formally published M/606 standards—EN 40000-1-1:2026 (Vocabulary) and EN 40000-1-2:2026 (Principles, product risk management, and lifecycle activities)—were ratified on 2026-11-02 and made available on 2026-11-18 (announced 2026-11-19) with 'No citation expected' in the Official Journal.",
+            "source": "https://digital-strategy.ec.europa.eu/en/news/first-european-standard-published-support-cyber-resilience-act"
+          }
         },
         {
           "signal_id": "2026-07-24-the-cyber-resilience-act-will-be-won-between-releases:watch:72afcfe1c7ee",
@@ -6023,8 +6029,14 @@
           "source_urls": [],
           "resolve_by": "2026-12-31",
           "resolve_by_text": "31 December 2026",
-          "state": "open",
-          "settlement": null
+          "state": "weakened",
+          "settlement": {
+            "signal_id": "2026-07-24-the-cyber-resilience-act-will-be-won-between-releases:watch:72afcfe1c7ee",
+            "match": "31 December 2026: the Commission or NANDO identifies a CRA conformity-assessment body and its authorised scope.",
+            "date": "2027-01-01",
+            "note": "Weakened at the 2026-12-31 checkpoint under calibrated F-004 rules: post-checkpoint browser rendering of the European Commission's official Single Market Compliance Space (NANDO) register for Regulation (EU) 2024/2847 (legislationId:167953) returned 0 notified bodies ('Search results (0)') across Active, Withdrawn, and Expired/Withdrawn statuses, while DG CONNECT's conformity-assessment policy page (last updated 2026-12-14) likewise linked only designated national Notifying Authorities and still listed CRA notified bodies in NANDO as 'once available'. Because official records at year-end identify 15 Member State CRA Notifying Authorities (and 5 Dutch candidate bodies hold temporary national RvA pre-accreditations not yet notified in NANDO) without any authorised CRA notified-body product or module scope, F-004 settles as weakened rather than broken (which F-004 reserves for absence through 2027-06-30 or formal Commission deferral).",
+            "source": "https://webgate.ec.europa.eu/single-market-compliance-space/notified-bodies/notified-body-list?filter=legislationId:167953"
+          }
         },
         {
           "signal_id": "2026-07-24-the-cyber-resilience-act-will-be-won-between-releases:watch:b8fb9f13e953",
@@ -6070,6 +6082,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "Published on 24 July 2026, this column argued that the Cyber Resilience Act's durable commercial gate for industrial products is not initial certificate counting, because Module A self-assessment covers most default and fully standardised Class I products, but maintaining version-linked component, SBOM, vulnerability-disposition, test, support, and reporting records across product changes—leaving commercialization in qualification until public assurance infrastructure and repeat-release evidence emerge.",
+        "what_changed": "Across all three 2026 watch checkpoints, public reporting went live on time while both formal standards publication and third-party notified-body designation slipped past their initial late-2026 milestones. First, ENISA launched the production Single Reporting Platform on schedule on 11 September 2026 without an external reporting API, confirming a portal-based regulatory last mile (https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched). Second, on standardisation (31 October 2026 checkpoint), ETSI opened Public Enquiry on 17 vertical EN 304 6xx drafts on 13 August 2026—with draft EN 304 627 for routers, modems, and switches explicitly excluding industrial OT equipment (https://www.etsi.org/newsroom/press-releases/etsi-launches-approval-process-for-17-european-standards-supporting-the-cyber-resilience-act/)—but zero M/606 deliverables achieved formal publication in October; the Commission extended all vertical and select horizontal M/606 deadlines by three months via Decision C(2026) 7861 on 10 November 2026 (https://digital-strategy.ec.europa.eu/en/policies/cra-standardisation) before CEN-CENELEC made the first two horizontal standards, EN 40000-1-1:2026 (Vocabulary) and EN 40000-1-2:2026 (Principles, product risk management, and lifecycle activities), available on 18 November 2026 without Official Journal citation (https://digital-strategy.ec.europa.eu/en/news/first-european-standard-published-support-cyber-resilience-act; https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-11-19-cra-standards-en-40000-1-1-and-en-40000-1-2/). Third, on external assurance (31 December 2026 checkpoint), direct post-year-end verification of the Commission's NANDO register for Regulation (EU) 2024/2847 confirmed zero notified CRA conformity-assessment bodies across active and historical statuses (https://webgate.ec.europa.eu/single-market-compliance-space/notified-bodies/notified-body-list?filter=legislationId:167953), matching DG CONNECT's conformity-assessment page ('once available', https://digital-strategy.ec.europa.eu/en/policies/cra-conformity-assessment), while 15 Member States had registered national Notifying Authorities and five Dutch candidate bodies held temporary national RvA pre-accreditations awaiting notification (https://cracompliant.com/data/cra-notified-bodies/).",
+        "current_assessment": "With the 11 September 2026 SRP launch confirmed and both the 31 October 2026 M/606 deliverable checkpoint (18 days late, non-OJEU-cited) and the 31 December 2026 NANDO notified-body checkpoint (zero notified bodies or authorised scopes at year-end, short of the calibrated 30 June 2027 failure threshold) settled as weakened, industrial CRA compliance enters 2027 firmly in qualification. Delayed harmonised-standard citations and absent NANDO scopes postpone transparent third-party assessment-file, fee, and rework evidence while keeping manufacturer effort focused on internal product classification, IEC 62443 gap mapping, technical-file assembly, and human-submitted SRP workflows—leaving open whether repeat-release provenance will eventually require dedicated evidence-orchestration software or be absorbed into incumbent PLM, ALM, QMS, and PSIRT systems.",
+        "next_checkpoint": "30 June 2027 — check whether three named industrial products publicly disclose CRA product classification, evidence inputs, and conformity routes (and monitor live NANDO listings against the report's calibrated 30 June 2027 notified-body break threshold ahead of full CRA application on 11 December 2027).",
+        "note": ""
       }
     },
     {

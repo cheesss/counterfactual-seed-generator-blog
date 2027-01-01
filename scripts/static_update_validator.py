@@ -250,13 +250,24 @@ def _selected_proof(site: Path, update: dict[str, Any], files: dict[str, str],
                     baseline_files: dict[str, str]) -> dict[str, dict[str, Any]]:
     proof = update.get("selected_release")
     if (not isinstance(proof, dict) or type(proof.get("schema_version")) is not int
-            or proof["schema_version"] not in {artifact.SCHEMA_VERSION, artifact.PROFILE_SCHEMA_VERSION}):
+            or proof["schema_version"] not in {
+                artifact.SCHEMA_VERSION,
+                artifact.PROFILE_SCHEMA_VERSION,
+                artifact.MINIMAL_PUBLIC_SCHEMA_VERSION,
+            }):
         raise ReleaseFailure("selected_release must be a supported release proof object")
+    if proof["schema_version"] == artifact.MINIMAL_PUBLIC_SCHEMA_VERSION:
+        artifact.validate_no_forbidden_public_fields(
+            {key: value for key, value in update.items() if key != "selected_artifacts"},
+            label=UPDATE_FILE,
+        )
     proof_files = _manifest(proof.get("files"))
     records = proof.get("articles")
     if not isinstance(records, list) or not records:
         raise ReleaseFailure("selected proof must have nonempty article records")
     for record in records:
+        if isinstance(record, dict) and record.get("profile") == artifact.LEGACY_PROFILE:
+            raise ReleaseFailure("selected proof cannot carry legacy deployment attestations")
         if (not isinstance(record, dict) or not isinstance(record.get("quality"), dict)
                 or type(record["quality"].get("blocking_issue_count")) is not int):
             raise ReleaseFailure("malformed selected proof quality types")

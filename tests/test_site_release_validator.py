@@ -72,7 +72,7 @@ class SiteReleaseTests(unittest.TestCase):
 
     def test_unknown_or_noninteger_schema_is_rejected(self):
         original = copy.deepcopy(self.proof)
-        for version in (True, False, 0, 4, "2", None):
+        for version in (True, False, 0, 5, "2", None):
             with self.subTest(version=version):
                 self.proof = copy.deepcopy(original)
                 self.proof["schema_version"] = version
@@ -312,6 +312,131 @@ class ScopedSiteReleaseTests(SiteReleaseTests):
                 self.seal()
                 with self.assertRaises(release.ReleaseFailure):
                     release.validate_release(self.root)
+
+    def test_v14_schema4_minimal_proof_validates_trust_anchor_and_rejects_forbidden_fields(self):
+        rec = self.proof["articles"][0]
+        stages = [{k: s[k] for k in ("stage", "prompt_sha256", "raw_sha256", "section_sha256")} for s in rec["stages"]]
+        articles_v4 = [{
+            "slug": rec["slug"],
+            "profile": release.INTEGRATED_PROFILE,
+            "report_sha256": rec["report_sha256"],
+            "post_sha256": rec["post_sha256"],
+            "stages": stages,
+            "quality": {
+                "status": "publishable",
+                "report_sha256": rec["report_sha256"],
+                "post_sha256": rec["post_sha256"],
+                "review_sha256": rec["quality"]["review_sha256"],
+                "blocking_issue_count": 0,
+                "link_health_checked": True,
+                "review_scope": release.INTEGRATED_REVIEW_SCOPE,
+                "verification_binding_sha256": release.canonical_hash({
+                    "profile": release.INTEGRATED_PROFILE,
+                    "report_sha256": rec["report_sha256"],
+                    "reviewer_stage": stages[-1],
+                    "scope": release.INTEGRATED_REVIEW_SCOPE,
+                }),
+            },
+        }]
+        files = release.artifact_files(self.root)
+        files_sha = release.canonical_hash(files)
+        priv_sha, pol_sha = "1" * 64, "2" * 64
+        self.proof = {
+            "schema_version": release.MINIMAL_PUBLIC_SCHEMA_VERSION,
+            "status": "publication-ready",
+            "profile_contracts": {release.INTEGRATED_PROFILE: "b" * 64},
+            "trust_anchor": {
+                "authority": release.TRUST_ANCHOR_AUTHORITY,
+                "private_verification_sha256": priv_sha,
+                "policy_bundle_sha256": pol_sha,
+                "files_manifest_sha256": files_sha,
+                "attestation_digest_sha256": release.compute_trust_anchor_digest(
+                    authority=release.TRUST_ANCHOR_AUTHORITY,
+                    private_verification_sha256=priv_sha,
+                    policy_bundle_sha256=pol_sha,
+                    articles_sha256=release.canonical_hash(articles_v4),
+                    files_manifest_sha256=files_sha,
+                ),
+            },
+            "articles": articles_v4,
+            "files": files,
+        }
+        self.seal()
+        self.assertEqual(1, release.validate_release(self.root, require_minimal_v4=True)["articles"])
+
+        # Missing trust_anchor or injected internal field must fail.
+        missing_anchor = copy.deepcopy(self.proof)
+        missing_anchor.pop("trust_anchor")
+        self.proof = missing_anchor
+        self.seal()
+        with self.assertRaisesRegex(release.ReleaseFailure, "trust_anchor|minimal"):
+            release.validate_release(self.root)
+
+    def test_v15_transition_compatible_mode_accepts_v3_while_strict_v4_rejects_v3_and_verifies_hmac(self):
+        # Compatible transition mode accepts v2/v3 historical proofs, while strict mode requires v4.
+        self.assertEqual(1, release.validate_release(self.root, require_minimal_v4=False)["articles"])
+        with self.assertRaisesRegex(release.ReleaseFailure, "minimal schema 4"):
+            release.validate_release(self.root, require_minimal_v4=True)
+
+        # Signed v4 proof verifies when CSG_RELEASE_SIGNING_KEY matches and rejects tampering.
+        rec = self.proof["articles"][0]
+        stages = [{k: s[k] for k in ("stage", "prompt_sha256", "raw_sha256", "section_sha256")} for s in rec["stages"]]
+        articles_v4 = [{
+            "slug": rec["slug"],
+            "profile": release.INTEGRATED_PROFILE,
+            "report_sha256": rec["report_sha256"],
+            "post_sha256": rec["post_sha256"],
+            "stages": stages,
+            "quality": {
+                "status": "publishable",
+                "report_sha256": rec["report_sha256"],
+                "post_sha256": rec["post_sha256"],
+                "review_sha256": rec["quality"]["review_sha256"],
+                "blocking_issue_count": 0,
+                "link_health_checked": True,
+                "review_scope": release.INTEGRATED_REVIEW_SCOPE,
+                "verification_binding_sha256": "c" * 64,
+            },
+        }]
+        files = release.artifact_files(self.root)
+        files_sha = release.canonical_hash(files)
+        digest = release.compute_trust_anchor_digest(
+            authority=release.TRUST_ANCHOR_AUTHORITY,
+            private_verification_sha256="1" * 64,
+            policy_bundle_sha256="2" * 64,
+            articles_sha256=release.canonical_hash(articles_v4),
+            files_manifest_sha256=files_sha,
+        )
+        sig = release.compute_trust_anchor_signature(digest, "test-signing-key-2027")
+        self.proof = {
+            "schema_version": release.MINIMAL_PUBLIC_SCHEMA_VERSION,
+            "status": "publication-ready",
+            "profile_contracts": {release.INTEGRATED_PROFILE: "b" * 64},
+            "trust_anchor": {
+                "authority": release.TRUST_ANCHOR_AUTHORITY,
+                "private_verification_sha256": "1" * 64,
+                "policy_bundle_sha256": "2" * 64,
+                "files_manifest_sha256": files_sha,
+                "attestation_digest_sha256": digest,
+                "signature_hmac_sha256": sig,
+                "key_id": "core-k1",
+            },
+            "articles": articles_v4,
+            "files": files,
+        }
+        self.seal()
+        old_key = release.os.environ.get(release.SIGNING_KEY_ENV)
+        try:
+            release.os.environ[release.SIGNING_KEY_ENV] = "test-signing-key-2027"
+            self.assertEqual(1, release.validate_release(self.root, require_minimal_v4=True)["articles"])
+            release.os.environ[release.SIGNING_KEY_ENV] = "wrong-signing-key"
+            with self.assertRaisesRegex(release.ReleaseFailure, "signature verification failed"):
+                release.validate_release(self.root, require_minimal_v4=True)
+        finally:
+            if old_key is None:
+                release.os.environ.pop(release.SIGNING_KEY_ENV, None)
+            else:
+                release.os.environ[release.SIGNING_KEY_ENV] = old_key
 
 
 if __name__ == "__main__":

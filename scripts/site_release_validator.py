@@ -3,7 +3,9 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import hmac
 import json
+import os
 import re
 import subprocess
 import sys
@@ -16,6 +18,40 @@ SCHEMA_VERSION = 1
 PROFILE_SCHEMA_VERSION = 2
 # Schema 3 = schema 2 plus articles carried as unchanged, previously deployed content.
 LEGACY_SCHEMA_VERSION = 3
+# Schema 4 = minimal public proof bound to Core private verification via trust_anchor.
+MINIMAL_PUBLIC_SCHEMA_VERSION = 4
+TRUST_ANCHOR_AUTHORITY = "csg-core-release-verifier-v1"
+SIGNING_KEY_ENV = "CSG_RELEASE_SIGNING_KEY"
+PUBLIC_FORBIDDEN_PROOF_KEYS = frozenset({
+    "agent_id",
+    "approval_chain",
+    "review_provenance",
+    "changed_claims",
+    "verified_claims",
+    "grounded_assertions",
+    "before",
+    "after",
+    "finding",
+    "support_text",
+    "assertion",
+    "manifest",
+    "base_manifest",
+    "worker_prompt",
+    "raw_response",
+    "prompt_path",
+    "request_path",
+    "dispatch_path",
+    "response_path",
+    "capture_text_path",
+    "capture_receipt_path",
+    "report_path",
+    "editorial_rules",
+    "private_reasoning",
+    "private_verification_path",
+})
+_LOCAL_PATH_RE = re.compile(
+    r"(?:^|[\s\"'])(?:[A-Za-z]:[\\/]|\\\\[A-Za-z0-9_.-]+\\|/(?:Users|home)/[^/\s]+/|%LOCALAPPDATA%)|AppData[\\/]Local"
+)
 EXHAUSTIVE_PROFILE = "exhaustive-v1"
 INTEGRATED_PROFILE = "integrated-v1"
 LEGACY_PROFILE = "legacy-deployed-v1"
@@ -65,6 +101,185 @@ def _digest(value: Any, label: str) -> str:
     if not isinstance(value, str) or not re.fullmatch(r"[0-9a-f]{64}", value):
         raise ReleaseFailure(f"invalid SHA-256: {label}")
     return value
+
+
+def compute_trust_anchor_digest(
+    *,
+    authority: str,
+    private_verification_sha256: str,
+    policy_bundle_sha256: str,
+    articles_sha256: str,
+    files_manifest_sha256: str,
+) -> str:
+    if not isinstance(authority, str) or not authority.strip():
+        raise ReleaseFailure("invalid trust_anchor authority")
+    return canonical_hash({
+        "articles_sha256": _digest(articles_sha256, "trust_anchor articles_sha256"),
+        "authority": authority,
+        "files_manifest_sha256": _digest(files_manifest_sha256, "trust_anchor files_manifest_sha256"),
+        "policy_bundle_sha256": _digest(policy_bundle_sha256, "trust_anchor policy_bundle_sha256"),
+        "private_verification_sha256": _digest(
+            private_verification_sha256, "trust_anchor private_verification_sha256"
+        ),
+    })
+
+
+def compute_trust_anchor_signature(attestation_digest_sha256: str, signing_key: str) -> str:
+    _digest(attestation_digest_sha256, "trust_anchor attestation_digest_sha256")
+    return hmac.new(
+        signing_key.encode("utf-8"),
+        attestation_digest_sha256.encode("utf-8"),
+        hashlib.sha256,
+    ).hexdigest()
+
+
+def validate_no_forbidden_public_fields(value: Any, *, label: str = "publication proof") -> None:
+    if isinstance(value, dict):
+        for key, item in value.items():
+            if key in PUBLIC_FORBIDDEN_PROOF_KEYS:
+                raise ReleaseFailure(f"forbidden internal field in minimal public proof ({label}): {key}")
+            validate_no_forbidden_public_fields(item, label=f"{label}.{key}")
+    elif isinstance(value, list):
+        for index, item in enumerate(value):
+            validate_no_forbidden_public_fields(item, label=f"{label}[{index}]")
+    elif isinstance(value, str) and _LOCAL_PATH_RE.search(value):
+        raise ReleaseFailure(f"forbidden local path in minimal public proof ({label})")
+
+
+def classify_proof_fields(proof: dict[str, Any]) -> dict[str, Any]:
+    """Classify every field path in a publication proof into Task 03's 3 exposure tiers."""
+    public_essential: set[str] = set()
+    hash_only_replaceable: set[str] = set()
+    private_storage_only: set[str] = set()
+    forbidden_occurrences: dict[str, int] = {}
+
+    hash_replaceable_parents = {"review_provenance", "approval_chain"}
+
+    def walk(node: Any, path: tuple[str, ...]) -> None:
+        if isinstance(node, dict):
+            for key, item in node.items():
+                next_path = (*path, key)
+                dotted = ".".join(next_path)
+                if key in PUBLIC_FORBIDDEN_PROOF_KEYS:
+                    forbidden_occurrences[key] = forbidden_occurrences.get(key, 0) + 1
+                if key in PUBLIC_FORBIDDEN_PROOF_KEYS and key not in hash_replaceable_parents:
+                    private_storage_only.add(dotted)
+                elif any(part in PUBLIC_FORBIDDEN_PROOF_KEYS - hash_replaceable_parents for part in next_path):
+                    private_storage_only.add(dotted)
+                elif any(part in hash_replaceable_parents for part in next_path):
+                    if key in {"agent_id", "changed_claims", "verified_claims", "grounded_assertions",
+                               "before", "after", "finding", "support_text", "assertion"}:
+                        private_storage_only.add(dotted)
+                    else:
+                        hash_only_replaceable.add(dotted)
+                else:
+                    public_essential.add(dotted)
+                walk(item, next_path)
+        elif isinstance(node, list):
+            for item in node:
+                walk(item, (*path, "[]"))
+
+    walk(proof, ())
+    return {
+        "schema_version": proof.get("schema_version"),
+        "public_essential": sorted(public_essential),
+        "hash_only_replaceable": sorted(hash_only_replaceable),
+        "private_storage_only": sorted(private_storage_only),
+        "forbidden_key_occurrences": dict(sorted(forbidden_occurrences.items())),
+        "is_minimal_v4_compliant": (
+            proof.get("schema_version") == MINIMAL_PUBLIC_SCHEMA_VERSION
+            and not hash_only_replaceable
+            and not private_storage_only
+            and not forbidden_occurrences
+        ),
+    }
+
+
+def validate_minimal_v4_trust_anchor(
+    proof: dict[str, Any],
+    *,
+    files_sha256: str,
+    articles_sha256: str,
+) -> None:
+    anchor = proof.get("trust_anchor")
+    if not isinstance(anchor, dict):
+        raise ReleaseFailure("minimal schema 4 proof requires a valid trust_anchor")
+    required = {
+        "authority",
+        "private_verification_sha256",
+        "policy_bundle_sha256",
+        "files_manifest_sha256",
+        "attestation_digest_sha256",
+    }
+    optional = {"signature_hmac_sha256", "key_id"}
+    if not required <= set(anchor) or not set(anchor) <= (required | optional):
+        raise ReleaseFailure("invalid trust_anchor fields in minimal schema 4 proof")
+    if anchor.get("authority") != TRUST_ANCHOR_AUTHORITY:
+        raise ReleaseFailure("untrusted or mismatched trust_anchor authority")
+    priv_sha = _digest(anchor.get("private_verification_sha256"), "trust_anchor private_verification_sha256")
+    pol_sha = _digest(anchor.get("policy_bundle_sha256"), "trust_anchor policy_bundle_sha256")
+    manifest_sha = _digest(anchor.get("files_manifest_sha256"), "trust_anchor files_manifest_sha256")
+    if manifest_sha != files_sha256:
+        raise ReleaseFailure("trust_anchor files_manifest_sha256 does not match site files")
+    expected_digest = compute_trust_anchor_digest(
+        authority=TRUST_ANCHOR_AUTHORITY,
+        private_verification_sha256=priv_sha,
+        policy_bundle_sha256=pol_sha,
+        articles_sha256=articles_sha256,
+        files_manifest_sha256=files_sha256,
+    )
+    actual_digest = _digest(anchor.get("attestation_digest_sha256"), "trust_anchor attestation_digest_sha256")
+    if actual_digest != expected_digest:
+        raise ReleaseFailure("trust_anchor attestation_digest_sha256 mismatch")
+    if "signature_hmac_sha256" in anchor:
+        _digest(anchor.get("signature_hmac_sha256"), "trust_anchor signature_hmac_sha256")
+    if "key_id" in anchor and (not isinstance(anchor["key_id"], str) or not anchor["key_id"].strip()):
+        raise ReleaseFailure("invalid trust_anchor key_id")
+    signing_key = os.environ.get(SIGNING_KEY_ENV, "").strip()
+    if signing_key:
+        sig = anchor.get("signature_hmac_sha256")
+        if not isinstance(sig, str) or not hmac.compare_digest(
+            sig, compute_trust_anchor_signature(actual_digest, signing_key)
+        ):
+            raise ReleaseFailure("trust_anchor signature verification failed")
+
+
+def validate_minimal_v4_record_quality(
+    record: dict[str, Any],
+    *,
+    profile: str,
+    report_hash: str,
+    label: str,
+) -> None:
+    if set(record) != {"slug", "profile", "report_sha256", "post_sha256", "stages", "quality"}:
+        raise ReleaseFailure(f"minimal schema 4 article proof contains unexpected fields: {label}")
+    for stage in record["stages"]:
+        allowed_stage = {"stage", "prompt_sha256", "raw_sha256", "section_sha256", "profile"}
+        if not set(stage) <= allowed_stage:
+            raise ReleaseFailure(f"minimal schema 4 stage proof contains unexpected fields: {label}")
+    quality = record["quality"]
+    base_keys = {
+        "status",
+        "report_sha256",
+        "post_sha256",
+        "review_sha256",
+        "blocking_issue_count",
+        "link_health_checked",
+    }
+    if profile == INTEGRATED_PROFILE:
+        expected_keys = base_keys | {"review_scope", "verification_binding_sha256"}
+        if set(quality) != expected_keys:
+            raise ReleaseFailure(f"minimal schema 4 integrated quality fields invalid: {label}")
+        if quality.get("review_scope") not in ({INTEGRATED_REVIEW_SCOPE} | REPAIR_SCOPES):
+            raise ReleaseFailure(f"unknown or ambiguous integrated review scope: {label}")
+        _digest(quality.get("verification_binding_sha256"), f"verification binding {label}")
+    else:
+        if not base_keys <= set(quality) or not set(quality) <= (base_keys | {"verification_binding_sha256"}):
+            raise ReleaseFailure(f"minimal schema 4 exhaustive quality fields invalid: {label}")
+        if "verification_binding_sha256" in quality:
+            _digest(quality.get("verification_binding_sha256"), f"verification binding {label}")
+        if quality.get("report_sha256") != report_hash:
+            raise ReleaseFailure(f"article has no current final quality approval: {label}")
 
 
 def validate_stage_proof(stages: Any, profile: str, *, label: str) -> None:
@@ -213,7 +428,12 @@ def artifact_files(site_root: Path) -> dict[str, str]:
     return result
 
 
-def validate_release(site_root: Path, *, baseline_repo: Path | None = None) -> dict[str, Any]:
+def validate_release(
+    site_root: Path,
+    *,
+    baseline_repo: Path | None = None,
+    require_minimal_v4: bool = False,
+) -> dict[str, Any]:
     """Reject absent, partial, stale, or mixed-version publication evidence."""
     site_root = site_root.resolve()
     if (site_root / DRAFT_VALIDATION_FILE).exists():
@@ -227,14 +447,34 @@ def validate_release(site_root: Path, *, baseline_repo: Path | None = None) -> d
     except (OSError, ValueError) as exc:
         raise ReleaseFailure(f"missing or unreadable publication proof: {exc}") from exc
     if (not isinstance(proof, dict) or type(proof.get("schema_version")) is not int
-            or proof["schema_version"] not in {SCHEMA_VERSION, PROFILE_SCHEMA_VERSION, LEGACY_SCHEMA_VERSION}):
+            or proof["schema_version"] not in {
+                SCHEMA_VERSION,
+                PROFILE_SCHEMA_VERSION,
+                LEGACY_SCHEMA_VERSION,
+                MINIMAL_PUBLIC_SCHEMA_VERSION,
+            }):
         raise ReleaseFailure("unsupported publication proof schema")
+    version = proof["schema_version"]
+    if require_minimal_v4 and version != MINIMAL_PUBLIC_SCHEMA_VERSION:
+        raise ReleaseFailure("minimal schema 4 publication proof is required")
+    if version == MINIMAL_PUBLIC_SCHEMA_VERSION:
+        validate_no_forbidden_public_fields(proof, label=RELEASE_FILE)
+        expected_top = {
+            "schema_version",
+            "status",
+            "profile_contracts",
+            "trust_anchor",
+            "articles",
+            "files",
+            "proof_sha256",
+        }
+        if set(proof) != expected_top:
+            raise ReleaseFailure("minimal schema 4 proof has missing or unexpected top-level fields (trust_anchor required)")
     if proof.get("status") != "publication-ready":
         raise ReleaseFailure("artifact has not completed the publication cycle")
     unsigned = {key: value for key, value in proof.items() if key != "proof_sha256"}
     if proof.get("proof_sha256") != canonical_hash(unsigned):
         raise ReleaseFailure("publication proof hash drift")
-    version = proof["schema_version"]
     if version == SCHEMA_VERSION:
         if proof.get("required_stages") != list(PUBLIC_STAGES):
             raise ReleaseFailure("publication proof omits or reorders required stages")
@@ -256,6 +496,12 @@ def validate_release(site_root: Path, *, baseline_repo: Path | None = None) -> d
     records = proof.get("articles")
     if not isinstance(articles, list) or not isinstance(records, list) or not articles:
         raise ReleaseFailure("publication proof must cover a nonempty article inventory")
+    if version == MINIMAL_PUBLIC_SCHEMA_VERSION:
+        validate_minimal_v4_trust_anchor(
+            proof,
+            files_sha256=canonical_hash(files),
+            articles_sha256=canonical_hash(records),
+        )
     by_slug: dict[str, dict[str, Any]] = {}
     for record in records:
         if not isinstance(record, dict) or not isinstance(record.get("slug"), str):
@@ -283,8 +529,8 @@ def validate_release(site_root: Path, *, baseline_repo: Path | None = None) -> d
             raise ReleaseFailure(f"article differs from its verified version: {slug}")
         report_hash = _digest(record.get("report_sha256"), f"report {slug}")
         if record.get("profile") == LEGACY_PROFILE:
-            if version != LEGACY_SCHEMA_VERSION:
-                raise ReleaseFailure(f"legacy deployment attestation requires schema 3: {slug}")
+            if version not in {LEGACY_SCHEMA_VERSION, MINIMAL_PUBLIC_SCHEMA_VERSION}:
+                raise ReleaseFailure(f"legacy deployment attestation requires schema 3 or 4: {slug}")
             validate_legacy_record(record, label=slug)
             legacy.append(record)
             continue
@@ -306,7 +552,9 @@ def validate_release(site_root: Path, *, baseline_repo: Path | None = None) -> d
                 or quality.get("blocking_issue_count") != 0):
             raise ReleaseFailure(f"article has no current final quality approval: {slug}")
         _digest(quality.get("review_sha256"), f"quality review {slug}")
-        if profile == INTEGRATED_PROFILE or "review_scope" in quality or "review_provenance" in quality:
+        if version == MINIMAL_PUBLIC_SCHEMA_VERSION:
+            validate_minimal_v4_record_quality(record, profile=profile, report_hash=report_hash, label=slug)
+        elif profile == INTEGRATED_PROFILE or "review_scope" in quality or "review_provenance" in quality:
             if version not in {PROFILE_SCHEMA_VERSION, LEGACY_SCHEMA_VERSION} or profile != INTEGRATED_PROFILE:
                 raise ReleaseFailure(f"quality approval differs from its captured profile reviewer: {slug}")
             validate_integrated_quality(quality, record["stages"], report_hash, label=slug)
@@ -319,7 +567,8 @@ def validate_release(site_root: Path, *, baseline_repo: Path | None = None) -> d
         raise ReleaseFailure("published HTML inventory differs from the verified article inventory")
     if legacy and baseline_repo is not None:
         verify_legacy_history(baseline_repo, legacy)
-    return {"status": "publication-ready", "articles": len(expected), "legacy_deployed": len(legacy),
+    return {"status": "publication-ready", "schema_version": version,
+            "articles": len(expected), "legacy_deployed": len(legacy),
             "legacy_photo_revalidated": sum(record["attestation"]["public_content"] == LEGACY_PHOTO_REVALIDATED
                                             for record in legacy),
             "legacy_history_checked": bool(legacy) and baseline_repo is not None,
@@ -331,9 +580,18 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--site-root", type=Path, required=True)
     parser.add_argument("--baseline-repo", type=Path,
                         help="git checkout whose history must contain every legacy-deployed post")
+    parser.add_argument("--require-minimal-v4", action="store_true",
+                        help="reject legacy schemas 1-3 and require minimal schema 4 public proof")
     args = parser.parse_args(argv)
     try:
-        print(json.dumps(validate_release(args.site_root, baseline_repo=args.baseline_repo), sort_keys=True))
+        print(json.dumps(
+            validate_release(
+                args.site_root,
+                baseline_repo=args.baseline_repo,
+                require_minimal_v4=args.require_minimal_v4,
+            ),
+            sort_keys=True,
+        ))
     except ReleaseFailure as exc:
         print(f"Publication held: {exc}", file=sys.stderr)
         return 1
