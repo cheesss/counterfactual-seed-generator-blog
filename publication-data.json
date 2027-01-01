@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
   "summary": {
-    "articles": 80,
-    "data_series": 250,
+    "articles": 87,
+    "data_series": 262,
     "calendar_year_card_candidates_excluded": 6,
     "watch": {
       "tracked_articles": 62,
@@ -24,7 +24,7 @@
       "complete_by_sections": 48,
       "complete_by_run_manifest": 0,
       "coverage_statuses": {
-        "current-incomplete": 30,
+        "current-incomplete": 37,
         "current-complete": 3,
         "legacy-migration-gap": 2,
         "legacy-complete": 45
@@ -38,9 +38,9 @@
     },
     "taxonomy": {
       "analysis_lenses": {
-        "constraint": 57,
-        "commercialization": 13,
-        "disruption": 4,
+        "constraint": 59,
+        "commercialization": 15,
+        "disruption": 7,
         "ecosystem-expansion": 6
       },
       "sectors": {
@@ -54,7 +54,7 @@
         "telecom": 2,
         "critical-materials": 3,
         "semiconductors": 1,
-        "quantum": 1,
+        "quantum": 8,
         "neurotechnology": 2,
         "industrial-software": 5,
         "logistics": 4,
@@ -68,22 +68,1007 @@
         "permits": 2,
         "qualified-materials": 11,
         "queue-slot": 5,
-        "validation-evidence": 33,
-        "repair-capacity": 2,
+        "validation-evidence": 34,
+        "repair-capacity": 3,
         "residual-handling": 5,
-        "procurement-risk-transfer": 0,
+        "procurement-risk-transfer": 1,
         "finance-bankability": 0,
-        "software-workflow": 6,
-        "logistics-infrastructure": 4,
-        "manufacturing-tooling": 2,
+        "software-workflow": 7,
+        "logistics-infrastructure": 5,
+        "manufacturing-tooling": 3,
         "standards-interoperability": 5,
         "workforce-capacity": 1,
-        "demand-formation": 1,
+        "demand-formation": 2,
         "other": 3
       }
     }
   },
   "articles": [
+    {
+      "slug": "2027-01-01-why-toyo-s-second-quantum-computer-was-smaller",
+      "slug_source": "publication_registry",
+      "title": "Why TOYO's Second Quantum Computer Was Smaller",
+      "url": "posts/2027-01-01-why-toyo-s-second-quantum-computer-was-smaller.html",
+      "date": "2027-01-01",
+      "updated": "2027-01-01",
+      "category": "Report",
+      "sector": {
+        "key": "quantum",
+        "label": "Quantum technology"
+      },
+      "system_pattern": {
+        "key": "procurement-risk-transfer",
+        "label": "Procurement & risk transfer"
+      },
+      "archetype": {
+        "key": "procurement-risk-transfer",
+        "label": "Procurement & risk transfer"
+      },
+      "analysis_lens": {
+        "key": "commercialization",
+        "label": "Commercialization"
+      },
+      "excerpt": "Near the foot of TOYO Corporation’s announcement about its second quantum computer is an invitation to ask for two prices. One is the price of the machine. The other is the price of using it.",
+      "image": {
+        "url": "/counterfactual-seed-generator-blog/assets/heroes/2027-01-01-why-toyo-s-second-quantum-computer-was-smaller-e363d5da8445dbdd.webp",
+        "alt": "Measuring a qubit leaves no room for error"
+      },
+      "report_stage": {
+        "public_cycle_complete_by_sections": false,
+        "public_cycle_complete_by_run_manifest": false,
+        "coverage_status": "current-incomplete"
+      },
+      "data_series": [],
+      "card_metrics": [],
+      "watch_signals": [],
+      "watch_extraction": {
+        "status": "missing",
+        "source_heading": "",
+        "unpublished_candidate_count": 0
+      }
+    },
+    {
+      "slug": "2027-01-01-who-gets-to-redraw-docomo-s-network",
+      "slug_source": "publication_registry",
+      "title": "Who gets to redraw DOCOMO's network?",
+      "url": "posts/2027-01-01-who-gets-to-redraw-docomo-s-network.html",
+      "date": "2027-01-01",
+      "updated": "2027-01-01",
+      "category": "Report",
+      "sector": {
+        "key": "quantum",
+        "label": "Quantum technology"
+      },
+      "system_pattern": {
+        "key": "logistics-infrastructure",
+        "label": "Logistics & infrastructure"
+      },
+      "archetype": {
+        "key": "logistics-infrastructure",
+        "label": "Logistics & infrastructure"
+      },
+      "analysis_lens": {
+        "key": "disruption",
+        "label": "Disruption"
+      },
+      "excerpt": "A trainload of commuters can give a mobile network a busy morning even if nobody makes a call. Put a registration boundary across the railway and hundreds of phones may check in at almost the same instant. Move the line alongside the tracks and the rush of messages can disappear.",
+      "image": {
+        "url": "/counterfactual-seed-generator-blog/assets/heroes/2027-01-01-who-gets-to-redraw-docomo-s-network-31829fcc8c8c988e.webp",
+        "alt": "Antena of NTT Docomo 1 - panoramio"
+      },
+      "report_stage": {
+        "public_cycle_complete_by_sections": false,
+        "public_cycle_complete_by_run_manifest": false,
+        "coverage_status": "current-incomplete"
+      },
+      "data_series": [
+        {
+          "metric": "Two peaks after DOCOMO changed the map",
+          "points": [
+            {
+              "label": "Crossing registrations before",
+              "value": 100.0,
+              "unit": "index"
+            },
+            {
+              "label": "Crossing registrations after",
+              "value": 34.7,
+              "unit": "index"
+            },
+            {
+              "label": "Station-average paging before",
+              "value": 100.0,
+              "unit": "index"
+            },
+            {
+              "label": "Station-average paging after",
+              "value": 93.0,
+              "unit": "index"
+            }
+          ],
+          "headline": {
+            "value": 100.0,
+            "value_text": "100",
+            "unit": "index",
+            "metric": "Two peaks after DOCOMO changed the map",
+            "point_label": "Crossing registrations before",
+            "display_label": "Crossing registrations before - Two peaks after DOCOMO changed the map",
+            "selection_mode": "largest_absolute_value",
+            "is_calendar_year": false,
+            "card_eligible": true
+          },
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "Crossing registrations before :: 100 :: index; Crossing registrations after :: 34.7 :: index; Station-average paging before :: 100 :: index; Station-average paging after :: 93.0 :: index",
+            "source_urls": [
+              "https://www.docomo.ne.jp/binary/pdf/info/news_release/topics_260213_d1.pdf#page=4",
+              "https://www.docomo.ne.jp/english/corporate/technology/rd/service/022/"
+            ]
+          }
+        },
+        {
+          "metric": "When a lower total hides a higher cost",
+          "points": [
+            {
+              "label": "Two moves, lower total",
+              "value": 10.0,
+              "unit": "scenarios"
+            },
+            {
+              "label": "Two moves, both lower",
+              "value": 10.0,
+              "unit": "scenarios"
+            },
+            {
+              "label": "Short lists, lower total",
+              "value": 10.0,
+              "unit": "scenarios"
+            },
+            {
+              "label": "Short lists, both lower",
+              "value": 10.0,
+              "unit": "scenarios"
+            },
+            {
+              "label": "Sample before collection, lower total",
+              "value": 9.0,
+              "unit": "scenarios"
+            },
+            {
+              "label": "Sample before collection, both lower",
+              "value": 1.0,
+              "unit": "scenarios"
+            },
+            {
+              "label": "Sample with collection, lower total",
+              "value": 0.0,
+              "unit": "scenarios"
+            },
+            {
+              "label": "Sample with collection, both lower",
+              "value": 0.0,
+              "unit": "scenarios"
+            }
+          ],
+          "headline": {
+            "value": 10.0,
+            "value_text": "10",
+            "unit": "scenarios",
+            "metric": "When a lower total hides a higher cost",
+            "point_label": "Two moves, lower total",
+            "display_label": "Two moves, lower total - When a lower total hides a higher cost",
+            "selection_mode": "largest_absolute_value",
+            "is_calendar_year": false,
+            "card_eligible": true
+          },
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "Two moves, lower total :: 10 :: scenarios; Two moves, both lower :: 10 :: scenarios; Short lists, lower total :: 10 :: scenarios; Short lists, both lower :: 10 :: scenarios; Sample before collection, lower total :: 9 :: scenarios; Sample before collection, both lower :: 1 :: scenarios; Sample with collection, lower total :: 0 :: scenarios; Sample with collection, both lower :: 0 :: scenarios",
+            "source_urls": [
+              "https://www.diva-portal.org/smash/get/diva2%3A402919/FULLTEXT01.pdf",
+              "https://www.diva-portal.org/smash/get/diva2%3A712248/FULLTEXT01.pdf"
+            ]
+          }
+        },
+        {
+          "metric": "Learning the routes, in modeled cost units per hour",
+          "points": [
+            {
+              "label": "Standard areas",
+              "value": 977.61,
+              "unit": "units"
+            },
+            {
+              "label": "Change in updates",
+              "value": -29.2,
+              "unit": "units"
+            },
+            {
+              "label": "Change in paging",
+              "value": -75.22,
+              "unit": "units"
+            },
+            {
+              "label": "Trace collection",
+              "value": 366.7,
+              "unit": "units"
+            },
+            {
+              "label": "Total",
+              "value": 1239.89,
+              "unit": "units"
+            }
+          ],
+          "headline": {
+            "value": 1239.89,
+            "value_text": "1,239.89",
+            "unit": "units",
+            "metric": "Learning the routes, in modeled cost units per hour",
+            "point_label": "Total",
+            "display_label": "Total - Learning the routes, in modeled cost units per hour",
+            "selection_mode": "largest_absolute_value",
+            "is_calendar_year": false,
+            "card_eligible": true
+          },
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "Standard areas :: 977.61 :: units; Change in updates :: -29.20 :: units; Change in paging :: -75.22 :: units; Trace collection :: 366.70 :: units; Total :: 1239.89 :: units",
+            "source_urls": [
+              "https://www.diva-portal.org/smash/get/diva2%3A712248/FULLTEXT01.pdf"
+            ]
+          }
+        },
+        {
+          "metric": "Changing the map hourly, in modeled weekly cost units",
+          "points": [
+            {
+              "label": "Fixed areas",
+              "value": 263040.0,
+              "unit": "units"
+            },
+            {
+              "label": "Change in updates",
+              "value": -142595.0,
+              "unit": "units"
+            },
+            {
+              "label": "Change in paging",
+              "value": 48195.0,
+              "unit": "units"
+            },
+            {
+              "label": "Total",
+              "value": 168640.0,
+              "unit": "units"
+            }
+          ],
+          "headline": {
+            "value": 263040.0,
+            "value_text": "263,040",
+            "unit": "units",
+            "metric": "Changing the map hourly, in modeled weekly cost units",
+            "point_label": "Fixed areas",
+            "display_label": "Fixed areas - Changing the map hourly, in modeled weekly cost units",
+            "selection_mode": "largest_absolute_value",
+            "is_calendar_year": false,
+            "card_eligible": true
+          },
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "Fixed areas :: 263040 :: units; Change in updates :: -142595 :: units; Change in paging :: 48195 :: units; Total :: 168640 :: units",
+            "source_urls": [
+              "https://www.diva-portal.org/smash/get/diva2%3A841512/FULLTEXT01.pdf"
+            ]
+          }
+        },
+        {
+          "metric": "Cloud access grew while revenue from Japan fell",
+          "points": [
+            {
+              "label": "Global cloud access 2025",
+              "value": 4158.0,
+              "unit": "USD thousands"
+            },
+            {
+              "label": "Global cloud access 2026",
+              "value": 5784.0,
+              "unit": "USD thousands"
+            },
+            {
+              "label": "Global professional services 2025",
+              "value": 2038.0,
+              "unit": "USD thousands"
+            },
+            {
+              "label": "Global professional services 2026",
+              "value": 3901.0,
+              "unit": "USD thousands"
+            },
+            {
+              "label": "Japan all products 2025",
+              "value": 904.0,
+              "unit": "USD thousands"
+            },
+            {
+              "label": "Japan all products 2026",
+              "value": 727.0,
+              "unit": "USD thousands"
+            }
+          ],
+          "headline": {
+            "value": 5784.0,
+            "value_text": "5,784",
+            "unit": "USD thousands",
+            "metric": "Cloud access grew while revenue from Japan fell",
+            "point_label": "Global cloud access 2026",
+            "display_label": "Global cloud access 2026 - Cloud access grew while revenue from Japan fell",
+            "selection_mode": "largest_absolute_value",
+            "is_calendar_year": false,
+            "card_eligible": true
+          },
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "Global cloud access 2025 :: 4158 :: USD thousands; Global cloud access 2026 :: 5784 :: USD thousands; Global professional services 2025 :: 2038 :: USD thousands; Global professional services 2026 :: 3901 :: USD thousands; Japan all products 2025 :: 904 :: USD thousands; Japan all products 2026 :: 727 :: USD thousands",
+            "source_urls": [
+              "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000186/qbts-20260930.htm"
+            ]
+          }
+        }
+      ],
+      "card_metrics": [
+        {
+          "value": 100.0,
+          "value_text": "100",
+          "unit": "index",
+          "metric": "Two peaks after DOCOMO changed the map",
+          "point_label": "Crossing registrations before",
+          "display_label": "Crossing registrations before - Two peaks after DOCOMO changed the map",
+          "selection_mode": "largest_absolute_value",
+          "is_calendar_year": false,
+          "card_eligible": true,
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "Crossing registrations before :: 100 :: index; Crossing registrations after :: 34.7 :: index; Station-average paging before :: 100 :: index; Station-average paging after :: 93.0 :: index",
+            "source_urls": [
+              "https://www.docomo.ne.jp/binary/pdf/info/news_release/topics_260213_d1.pdf#page=4",
+              "https://www.docomo.ne.jp/english/corporate/technology/rd/service/022/"
+            ]
+          }
+        },
+        {
+          "value": 10.0,
+          "value_text": "10",
+          "unit": "scenarios",
+          "metric": "When a lower total hides a higher cost",
+          "point_label": "Two moves, lower total",
+          "display_label": "Two moves, lower total - When a lower total hides a higher cost",
+          "selection_mode": "largest_absolute_value",
+          "is_calendar_year": false,
+          "card_eligible": true,
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "Two moves, lower total :: 10 :: scenarios; Two moves, both lower :: 10 :: scenarios; Short lists, lower total :: 10 :: scenarios; Short lists, both lower :: 10 :: scenarios; Sample before collection, lower total :: 9 :: scenarios; Sample before collection, both lower :: 1 :: scenarios; Sample with collection, lower total :: 0 :: scenarios; Sample with collection, both lower :: 0 :: scenarios",
+            "source_urls": [
+              "https://www.diva-portal.org/smash/get/diva2%3A402919/FULLTEXT01.pdf",
+              "https://www.diva-portal.org/smash/get/diva2%3A712248/FULLTEXT01.pdf"
+            ]
+          }
+        },
+        {
+          "value": 1239.89,
+          "value_text": "1,239.89",
+          "unit": "units",
+          "metric": "Learning the routes, in modeled cost units per hour",
+          "point_label": "Total",
+          "display_label": "Total - Learning the routes, in modeled cost units per hour",
+          "selection_mode": "largest_absolute_value",
+          "is_calendar_year": false,
+          "card_eligible": true,
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "Standard areas :: 977.61 :: units; Change in updates :: -29.20 :: units; Change in paging :: -75.22 :: units; Trace collection :: 366.70 :: units; Total :: 1239.89 :: units",
+            "source_urls": [
+              "https://www.diva-portal.org/smash/get/diva2%3A712248/FULLTEXT01.pdf"
+            ]
+          }
+        }
+      ],
+      "watch_signals": [],
+      "watch_extraction": {
+        "status": "missing",
+        "source_heading": "",
+        "unpublished_candidate_count": 0
+      }
+    },
+    {
+      "slug": "2027-01-01-how-often-does-a-phone-company-need-a-quantum-computer",
+      "slug_source": "publication_registry",
+      "title": "How often does a phone company need a quantum computer?",
+      "url": "posts/2027-01-01-how-often-does-a-phone-company-need-a-quantum-computer.html",
+      "date": "2027-01-01",
+      "updated": "2027-01-01",
+      "category": "Report",
+      "sector": {
+        "key": "quantum",
+        "label": "Quantum technology"
+      },
+      "system_pattern": {
+        "key": "demand-formation",
+        "label": "Demand formation & adoption"
+      },
+      "archetype": {
+        "key": "demand-formation",
+        "label": "Demand formation & adoption"
+      },
+      "analysis_lens": {
+        "key": "commercialization",
+        "label": "Commercialization"
+      },
+      "excerpt": "Japan’s NTT DOCOMO runs two quantum-assisted network-planning applications less than once a week, according to D-Wave’s chief executive. Once engineers put a better map into service, it can help the network handle one trainload of passengers after another.",
+      "image": {
+        "url": "/counterfactual-seed-generator-blog/assets/heroes/2027-01-01-how-often-does-a-phone-company-need-a-quantum-computer-7150c2d40976d277.webp",
+        "alt": "D-Wave Two quantum computer inside the NASA Advanced Supercomputing Facility"
+      },
+      "report_stage": {
+        "public_cycle_complete_by_sections": false,
+        "public_cycle_complete_by_run_manifest": false,
+        "coverage_status": "current-incomplete"
+      },
+      "data_series": [
+        {
+          "metric": "The increase inside the increase, USD thousands",
+          "points": [
+            {
+              "label": "Estimated production access change",
+              "value": 1078.0,
+              "unit": "USD thousands"
+            },
+            {
+              "label": "Estimated remaining QCaaS change",
+              "value": -233.0,
+              "unit": "USD thousands"
+            },
+            {
+              "label": "Net QCaaS change",
+              "value": 845.0,
+              "unit": "USD thousands"
+            }
+          ],
+          "headline": {
+            "value": 1078.0,
+            "value_text": "1,078",
+            "unit": "USD thousands",
+            "metric": "The increase inside the increase",
+            "point_label": "Estimated production access change",
+            "display_label": "Estimated production access change - The increase inside the increase",
+            "selection_mode": "largest_absolute_value",
+            "is_calendar_year": false,
+            "card_eligible": true
+          },
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "Estimated production access change :: 1078 :: USD thousands; Estimated remaining QCaaS change :: -233 :: USD thousands; Net QCaaS change :: 845 :: USD thousands",
+            "source_urls": [
+              "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000127/qbts-20260806xexx991.htm",
+              "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000129/qbts-20260630.htm"
+            ]
+          }
+        },
+        {
+          "metric": "Cloud revenue before and after the dip, USD thousands",
+          "points": [
+            {
+              "label": "First half 2024",
+              "value": 3471.0,
+              "unit": "USD thousands"
+            },
+            {
+              "label": "First half 2025",
+              "value": 2774.0,
+              "unit": "USD thousands"
+            },
+            {
+              "label": "First half 2026",
+              "value": 3619.0,
+              "unit": "USD thousands"
+            }
+          ],
+          "headline": {
+            "value": 3619.0,
+            "value_text": "3,619",
+            "unit": "USD thousands",
+            "metric": "Cloud revenue before and after the dip",
+            "point_label": "First half 2026",
+            "display_label": "First half 2026 - Cloud revenue before and after the dip",
+            "selection_mode": "largest_absolute_value",
+            "is_calendar_year": false,
+            "card_eligible": true
+          },
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "First half 2024 :: 3471 :: USD thousands; First half 2025 :: 2774 :: USD thousands; First half 2026 :: 3619 :: USD thousands",
+            "source_urls": [
+              "https://www.sec.gov/Archives/edgar/data/1907982/000190798225000181/qbts-20250630.htm",
+              "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000129/qbts-20260630.htm"
+            ]
+          }
+        },
+        {
+          "metric": "Two peak signals, percent reduction",
+          "points": [
+            {
+              "label": "Daily peak registrations",
+              "value": 65.3,
+              "unit": "percent reduction"
+            },
+            {
+              "label": "Daily peak paging averaged across base stations",
+              "value": 7.0,
+              "unit": "percent reduction"
+            }
+          ],
+          "headline": {
+            "value": 65.3,
+            "value_text": "65.3",
+            "unit": "percent reduction",
+            "metric": "Two peak signals",
+            "point_label": "Daily peak registrations",
+            "display_label": "Daily peak registrations - Two peak signals",
+            "selection_mode": "largest_absolute_value",
+            "is_calendar_year": false,
+            "card_eligible": true
+          },
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "Daily peak registrations :: 65.3 :: percent reduction; Daily peak paging averaged across base stations :: 7.0 :: percent reduction",
+            "source_urls": [
+              "https://www.docomo.ne.jp/binary/pdf/info/news_release/topics_260213_d1.pdf#page=4",
+              "https://www.docomo.ne.jp/english/corporate/technology/rd/service/022/"
+            ]
+          }
+        },
+        {
+          "metric": "A week of driver scheduling, staff-hours",
+          "points": [
+            {
+              "label": "Manual scheduling",
+              "value": 80.0,
+              "unit": "staff-hours per week"
+            },
+            {
+              "label": "With the scheduling application",
+              "value": 15.0,
+              "unit": "staff-hours per week"
+            }
+          ],
+          "headline": {
+            "value": 80.0,
+            "value_text": "80",
+            "unit": "staff-hours per week",
+            "metric": "A week of driver scheduling, staff-hours",
+            "point_label": "Manual scheduling",
+            "display_label": "Manual scheduling - A week of driver scheduling, staff-hours",
+            "selection_mode": "largest_absolute_value",
+            "is_calendar_year": false,
+            "card_eligible": true
+          },
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "Manual scheduling :: 80 :: staff-hours per week; With the scheduling application :: 15 :: staff-hours per week",
+            "source_urls": [
+              "https://www.dwavesys.com/media/2sof3qhz/the-pattison-food-group_case_story_v8.pdf"
+            ]
+          }
+        },
+        {
+          "metric": "Tohoku’s license contracts, nominal yen",
+          "points": [
+            {
+              "label": "March 28, 2022, Sigma-i",
+              "value": 5649600.0,
+              "unit": "JPY"
+            },
+            {
+              "label": "March 21, 2024, D-Wave Japan",
+              "value": 5280000.0,
+              "unit": "JPY"
+            },
+            {
+              "label": "March 21, 2025, D-Wave Japan",
+              "value": 5703500.0,
+              "unit": "JPY"
+            }
+          ],
+          "headline": {
+            "value": 5703500.0,
+            "value_text": "5,703,500",
+            "unit": "JPY",
+            "metric": "Tohoku’s license contracts, nominal yen",
+            "point_label": "March 21, 2025, D-Wave Japan",
+            "display_label": "March 21, 2025, D-Wave Japan - Tohoku’s license contracts, nominal yen",
+            "selection_mode": "largest_absolute_value",
+            "is_calendar_year": false,
+            "card_eligible": true
+          },
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "March 28, 2022, Sigma-i :: 5649600 :: JPY; March 21, 2024, D-Wave Japan :: 5280000 :: JPY; March 21, 2025, D-Wave Japan :: 5703500 :: JPY",
+            "source_urls": [
+              "https://www.bureau.tohoku.ac.jp/keiyaku/kouhyou/publication/202203n.pdf#page=11",
+              "https://www.bureau.tohoku.ac.jp/keiyaku/kouhyou/publication/202403z.pdf#page=3",
+              "https://www.bureau.tohoku.ac.jp/keiyaku/kouhyou/publication/202503z.pdf#page=2"
+            ]
+          }
+        }
+      ],
+      "card_metrics": [
+        {
+          "value": 1078.0,
+          "value_text": "1,078",
+          "unit": "USD thousands",
+          "metric": "The increase inside the increase",
+          "point_label": "Estimated production access change",
+          "display_label": "Estimated production access change - The increase inside the increase",
+          "selection_mode": "largest_absolute_value",
+          "is_calendar_year": false,
+          "card_eligible": true,
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "Estimated production access change :: 1078 :: USD thousands; Estimated remaining QCaaS change :: -233 :: USD thousands; Net QCaaS change :: 845 :: USD thousands",
+            "source_urls": [
+              "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000127/qbts-20260806xexx991.htm",
+              "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000129/qbts-20260630.htm"
+            ]
+          }
+        },
+        {
+          "value": 3619.0,
+          "value_text": "3,619",
+          "unit": "USD thousands",
+          "metric": "Cloud revenue before and after the dip",
+          "point_label": "First half 2026",
+          "display_label": "First half 2026 - Cloud revenue before and after the dip",
+          "selection_mode": "largest_absolute_value",
+          "is_calendar_year": false,
+          "card_eligible": true,
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "First half 2024 :: 3471 :: USD thousands; First half 2025 :: 2774 :: USD thousands; First half 2026 :: 3619 :: USD thousands",
+            "source_urls": [
+              "https://www.sec.gov/Archives/edgar/data/1907982/000190798225000181/qbts-20250630.htm",
+              "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000129/qbts-20260630.htm"
+            ]
+          }
+        },
+        {
+          "value": 65.3,
+          "value_text": "65.3",
+          "unit": "percent reduction",
+          "metric": "Two peak signals",
+          "point_label": "Daily peak registrations",
+          "display_label": "Daily peak registrations - Two peak signals",
+          "selection_mode": "largest_absolute_value",
+          "is_calendar_year": false,
+          "card_eligible": true,
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "Daily peak registrations :: 65.3 :: percent reduction; Daily peak paging averaged across base stations :: 7.0 :: percent reduction",
+            "source_urls": [
+              "https://www.docomo.ne.jp/binary/pdf/info/news_release/topics_260213_d1.pdf#page=4",
+              "https://www.docomo.ne.jp/english/corporate/technology/rd/service/022/"
+            ]
+          }
+        }
+      ],
+      "watch_signals": [],
+      "watch_extraction": {
+        "status": "missing",
+        "source_heading": "",
+        "unpublished_candidate_count": 0
+      }
+    },
+    {
+      "slug": "2027-01-01-how-many-more-gates-can-a-fresh-supply-of-atoms-buy",
+      "slug_source": "publication_registry",
+      "title": "How many more gates can a fresh supply of atoms buy?",
+      "url": "posts/2027-01-01-how-many-more-gates-can-a-fresh-supply-of-atoms-buy.html",
+      "date": "2027-01-01",
+      "updated": "2027-01-01",
+      "category": "Report",
+      "sector": {
+        "key": "quantum",
+        "label": "Quantum technology"
+      },
+      "system_pattern": {
+        "key": "repair-capacity",
+        "label": "Repair & service capacity"
+      },
+      "archetype": {
+        "key": "repair-capacity",
+        "label": "Repair & service capacity"
+      },
+      "analysis_lens": {
+        "key": "constraint",
+        "label": "Constraint"
+      },
+      "excerpt": "By the fifteenth round of checks on a quantum memory, the local store of spare atoms was running dry. More and more checks contradicted the previous reading. Bring in fresh atoms every ten rounds and the steep rise disappears.",
+      "image": {
+        "url": "/counterfactual-seed-generator-blog/assets/heroes/2027-01-01-how-many-more-gates-can-a-fresh-supply-of-atoms-buy-6db055b5a8353898.webp",
+        "alt": "QuEra Aquila Magneto-Optical Trap"
+      },
+      "report_stage": {
+        "public_cycle_complete_by_sections": false,
+        "public_cycle_complete_by_run_manifest": false,
+        "coverage_status": "current-incomplete"
+      },
+      "data_series": [],
+      "card_metrics": [],
+      "watch_signals": [],
+      "watch_extraction": {
+        "status": "missing",
+        "source_heading": "",
+        "unpublished_candidate_count": 0
+      }
+    },
+    {
+      "slug": "2027-01-01-ford-otosan-s-faster-schedule-still-has-to-win-on-the-factory-floor",
+      "slug_source": "publication_registry",
+      "title": "Ford Otosan’s Faster Schedule Still Has to Win on the Factory Floor",
+      "url": "posts/2027-01-01-ford-otosan-s-faster-schedule-still-has-to-win-on-the-factory-floor.html",
+      "date": "2027-01-01",
+      "updated": "2027-01-01",
+      "category": "Report",
+      "sector": {
+        "key": "quantum",
+        "label": "Quantum technology"
+      },
+      "system_pattern": {
+        "key": "software-workflow",
+        "label": "Software, data & workflow"
+      },
+      "archetype": {
+        "key": "software-workflow",
+        "label": "Software, data & workflow"
+      },
+      "analysis_lens": {
+        "key": "disruption",
+        "label": "Disruption"
+      },
+      "excerpt": "Claim: Ford Otosan’s public results will stop short of showing that Leap gets equally good Gölcük revisions approved sooner than the strongest tuned conventional alternative.",
+      "image": {
+        "url": "/counterfactual-seed-generator-blog/assets/heroes/2027-01-01-ford-otosan-s-faster-schedule-still-has-to-win-on-the-factory-floor-3d86581d079ceb0b.webp",
+        "alt": "Ford Otosan, IAA 2024, Hanover (P1190913)"
+      },
+      "report_stage": {
+        "public_cycle_complete_by_sections": false,
+        "public_cycle_complete_by_run_manifest": false,
+        "coverage_status": "current-incomplete"
+      },
+      "data_series": [
+        {
+          "metric": "30 minutes to under 5 minutes | [Separate launch comparison](https",
+          "points": [
+            {
+              "label": "//www.sec.gov/Archives/edgar/data/1907982/000190798225000070/inproductionfordotosandepl.htm): existing process to Leap for",
+              "value": 1000.0,
+              "unit": "vehicles"
+            }
+          ],
+          "headline": {
+            "value": 1000.0,
+            "value_text": "1,000",
+            "unit": "vehicles",
+            "metric": "30 minutes to under 5 minutes | [Separate launch comparison](https",
+            "point_label": "//www.sec.gov/Archives/edgar/data/1907982/000190798225000070/inproductionfordotosandepl.htm): existing process to Leap for",
+            "display_label": "//www.sec.gov/Archives/edgar/data/1907982/000190798225000070/inproductionfordotosandepl.htm): existing process to Leap for - 30 minutes to under 5 minutes | [Separate launch comparison](https",
+            "selection_mode": "single_point",
+            "is_calendar_year": false,
+            "card_eligible": true
+          },
+          "provenance": {
+            "kind": "key_figures",
+            "section": "Codex-Edited Public Column > Key figures",
+            "source_text": "30 minutes to under 5 minutes | [Separate launch comparison](https://www.sec.gov/Archives/edgar/data/1907982/000190798225000070/inproductionfordotosandepl.htm): existing process to Leap for 1,000 vehicles; specification switches unreported",
+            "source_urls": [
+              "https://www.sec.gov/Archives/edgar/data/1907982/000190798225000070/inproductionfordotosandepl.htm"
+            ]
+          }
+        }
+      ],
+      "card_metrics": [
+        {
+          "value": 1000.0,
+          "value_text": "1,000",
+          "unit": "vehicles",
+          "metric": "30 minutes to under 5 minutes | [Separate launch comparison](https",
+          "point_label": "//www.sec.gov/Archives/edgar/data/1907982/000190798225000070/inproductionfordotosandepl.htm): existing process to Leap for",
+          "display_label": "//www.sec.gov/Archives/edgar/data/1907982/000190798225000070/inproductionfordotosandepl.htm): existing process to Leap for - 30 minutes to under 5 minutes | [Separate launch comparison](https",
+          "selection_mode": "single_point",
+          "is_calendar_year": false,
+          "card_eligible": true,
+          "provenance": {
+            "kind": "key_figures",
+            "section": "Codex-Edited Public Column > Key figures",
+            "source_text": "30 minutes to under 5 minutes | [Separate launch comparison](https://www.sec.gov/Archives/edgar/data/1907982/000190798225000070/inproductionfordotosandepl.htm): existing process to Leap for 1,000 vehicles; specification switches unreported",
+            "source_urls": [
+              "https://www.sec.gov/Archives/edgar/data/1907982/000190798225000070/inproductionfordotosandepl.htm"
+            ]
+          }
+        }
+      ],
+      "watch_signals": [],
+      "watch_extraction": {
+        "status": "missing",
+        "source_heading": "",
+        "unpublished_candidate_count": 0
+      }
+    },
+    {
+      "slug": "2027-01-01-did-bmw-and-airbus-need-a-quantum-computer-for-their-fuel-cell-catalyst",
+      "slug_source": "publication_registry",
+      "title": "Did BMW and Airbus need a quantum computer for their fuel-cell catalyst?",
+      "url": "posts/2027-01-01-did-bmw-and-airbus-need-a-quantum-computer-for-their-fuel-cell-catalyst.html",
+      "date": "2027-01-01",
+      "updated": "2027-01-01",
+      "category": "Report",
+      "sector": {
+        "key": "quantum",
+        "label": "Quantum technology"
+      },
+      "system_pattern": {
+        "key": "validation-evidence",
+        "label": "Validation & certification evidence"
+      },
+      "archetype": {
+        "key": "validation-evidence",
+        "label": "Validation & certification evidence"
+      },
+      "analysis_lens": {
+        "key": "disruption",
+        "label": "Disruption"
+      },
+      "excerpt": "For splitting oxygen on platinum over cobalt, the team calculated a barrier of 0.293 electronvolts on a conventional computer simulating a quantum circuit. What turned a downhill step into an uphill one was the choice of electrons the researchers followed closely.",
+      "image": {
+        "url": "/counterfactual-seed-generator-blog/assets/heroes/2027-01-01-did-bmw-and-airbus-need-a-quantum-computer-for-their-fuel-cell-catalyst-eee9de2065354353.webp",
+        "alt": "BMW iX5 HYDROGEN POWER UNIT DEMO"
+      },
+      "report_stage": {
+        "public_cycle_complete_by_sections": false,
+        "public_cycle_complete_by_run_manifest": false,
+        "coverage_status": "current-incomplete"
+      },
+      "data_series": [],
+      "card_metrics": [],
+      "watch_signals": [],
+      "watch_extraction": {
+        "status": "missing",
+        "source_heading": "",
+        "unpublished_candidate_count": 0
+      }
+    },
+    {
+      "slug": "2027-01-01-can-willow-retune-itself-without-losing-the-calculation",
+      "slug_source": "publication_registry",
+      "title": "Can Willow retune itself without losing the calculation?",
+      "url": "posts/2027-01-01-can-willow-retune-itself-without-losing-the-calculation.html",
+      "date": "2027-01-01",
+      "updated": "2027-01-01",
+      "category": "Report",
+      "sector": {
+        "key": "quantum",
+        "label": "Quantum technology"
+      },
+      "system_pattern": {
+        "key": "manufacturing-tooling",
+        "label": "Manufacturing & tooling"
+      },
+      "archetype": {
+        "key": "manufacturing-tooling",
+        "label": "Manufacturing & tooling"
+      },
+      "analysis_lens": {
+        "key": "constraint",
+        "label": "Constraint"
+      },
+      "excerpt": "Google gave its Willow quantum processor 160,000 fresh starts in a typical round of training. A bad pulse could spoil one attempt. The next began with a newly prepared state.",
+      "image": {
+        "url": "/counterfactual-seed-generator-blog/assets/heroes/2027-01-01-can-willow-retune-itself-without-losing-the-calculation-50dd3821b3957791.webp",
+        "alt": "Sycamore Quantum Chip"
+      },
+      "report_stage": {
+        "public_cycle_complete_by_sections": false,
+        "public_cycle_complete_by_run_manifest": false,
+        "coverage_status": "current-incomplete"
+      },
+      "data_series": [
+        {
+          "metric": "**UKRI-5440 payments to Zurich Instruments (GBP excluding VAT)** · Dated bars. July 17 · September 14 · September 15",
+          "points": [
+            {
+              "label": "- July 17, 2026",
+              "value": 171952.53,
+              "unit": "GBP"
+            },
+            {
+              "label": "September 14, 2026",
+              "value": 87835.02,
+              "unit": "GBP"
+            },
+            {
+              "label": "September 15, 2026",
+              "value": 551932.38,
+              "unit": "GBP"
+            }
+          ],
+          "headline": {
+            "value": 551932.38,
+            "value_text": "551,932.38",
+            "unit": "GBP",
+            "metric": "**UKRI-5440 payments to Zurich Instruments (GBP excluding VAT)** · Dated bars. July 17 · September 14 · September 15",
+            "point_label": "September 15, 2026",
+            "display_label": "September 15, 2026 - **UKRI-5440 payments to Zurich Instruments (GBP excluding VAT)** · Dated bars. July 17 · September 14 · September 15",
+            "selection_mode": "largest_absolute_value",
+            "is_calendar_year": false,
+            "card_eligible": true
+          },
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "- July 17, 2026 :: 171952.53 :: GBP; September 14, 2026 :: 87835.02 :: GBP; September 15, 2026 :: 551932.38 :: GBP",
+            "source_urls": [
+              "https://payments-transparency-register.supplier-information.find-tender.service.gov.uk/Home/Details/4f281c29-a3c4-4c2e-bfaf-5be47625dee9?returnUrl=%2F%3Fpage%3D41%26pageSize%3D10",
+              "https://payments-transparency-register.supplier-information.find-tender.service.gov.uk/Home/Details/301181b0-eea7-453c-84e4-b397b6b2de63?returnUrl=%2F%3Fpage%3D60%26pageSize%3D10",
+              "https://payments-transparency-register.supplier-information.find-tender.service.gov.uk/Home/Details/0eef1ffe-1fd2-4bd3-a2f9-29952231c428?returnUrl=%2F%3Fpage%3D38%26pageSize%3D10"
+            ]
+          }
+        }
+      ],
+      "card_metrics": [
+        {
+          "value": 551932.38,
+          "value_text": "551,932.38",
+          "unit": "GBP",
+          "metric": "**UKRI-5440 payments to Zurich Instruments (GBP excluding VAT)** · Dated bars. July 17 · September 14 · September 15",
+          "point_label": "September 15, 2026",
+          "display_label": "September 15, 2026 - **UKRI-5440 payments to Zurich Instruments (GBP excluding VAT)** · Dated bars. July 17 · September 14 · September 15",
+          "selection_mode": "largest_absolute_value",
+          "is_calendar_year": false,
+          "card_eligible": true,
+          "provenance": {
+            "kind": "chart_candidates",
+            "section": "Blog Visual Package > Chart Candidates",
+            "source_text": "- July 17, 2026 :: 171952.53 :: GBP; September 14, 2026 :: 87835.02 :: GBP; September 15, 2026 :: 551932.38 :: GBP",
+            "source_urls": [
+              "https://payments-transparency-register.supplier-information.find-tender.service.gov.uk/Home/Details/4f281c29-a3c4-4c2e-bfaf-5be47625dee9?returnUrl=%2F%3Fpage%3D41%26pageSize%3D10",
+              "https://payments-transparency-register.supplier-information.find-tender.service.gov.uk/Home/Details/301181b0-eea7-453c-84e4-b397b6b2de63?returnUrl=%2F%3Fpage%3D60%26pageSize%3D10",
+              "https://payments-transparency-register.supplier-information.find-tender.service.gov.uk/Home/Details/0eef1ffe-1fd2-4bd3-a2f9-29952231c428?returnUrl=%2F%3Fpage%3D38%26pageSize%3D10"
+            ]
+          }
+        }
+      ],
+      "watch_signals": [],
+      "watch_extraction": {
+        "status": "missing",
+        "source_heading": "",
+        "unpublished_candidate_count": 0
+      }
+    },
     {
       "slug": "2026-11-19-methanol-ships-and-marine-fuel-availability",
       "slug_source": "publication_registry",

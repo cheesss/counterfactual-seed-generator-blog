@@ -4,8 +4,57 @@
   <title>Bottleneck Briefs</title>
   <link>https://cheesss.github.io/counterfactual-seed-generator-blog/</link>
   <description>Source-backed research on industrial constraints, commercialization, disruption, and the systems that decide what scales next.</description>
-  <lastBuildDate>Thu, 19 Nov 2026 10:16:33 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 06:09:59 +0000</lastBuildDate>
 
+  <item>
+    <title>Why TOYO&#x27;s Second Quantum Computer Was Smaller</title>
+    <link>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2027-01-01-why-toyo-s-second-quantum-computer-was-smaller.html</link>
+    <guid>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2027-01-01-why-toyo-s-second-quantum-computer-was-smaller.html</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <description>Near the foot of TOYO Corporation’s announcement about its second quantum computer is an invitation to ask for two prices. One is the price of the machine. The other is the price of using it.</description>
+  </item>
+  <item>
+    <title>Who gets to redraw DOCOMO&#x27;s network?</title>
+    <link>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2027-01-01-who-gets-to-redraw-docomo-s-network.html</link>
+    <guid>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2027-01-01-who-gets-to-redraw-docomo-s-network.html</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <description>A trainload of commuters can give a mobile network a busy morning even if nobody makes a call. Put a registration boundary across the railway and hundreds of phones may check in at almost the same instant. Move the line alongside the tracks and the rush of messages can disappear.</description>
+  </item>
+  <item>
+    <title>How often does a phone company need a quantum computer?</title>
+    <link>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2027-01-01-how-often-does-a-phone-company-need-a-quantum-computer.html</link>
+    <guid>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2027-01-01-how-often-does-a-phone-company-need-a-quantum-computer.html</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <description>Japan’s NTT DOCOMO runs two quantum-assisted network-planning applications less than once a week, according to D-Wave’s chief executive. Once engineers put a better map into service, it can help the network handle one trainload of passengers after another.</description>
+  </item>
+  <item>
+    <title>How many more gates can a fresh supply of atoms buy?</title>
+    <link>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2027-01-01-how-many-more-gates-can-a-fresh-supply-of-atoms-buy.html</link>
+    <guid>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2027-01-01-how-many-more-gates-can-a-fresh-supply-of-atoms-buy.html</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <description>By the fifteenth round of checks on a quantum memory, the local store of spare atoms was running dry. More and more checks contradicted the previous reading. Bring in fresh atoms every ten rounds and the steep rise disappears.</description>
+  </item>
+  <item>
+    <title>Ford Otosan’s Faster Schedule Still Has to Win on the Factory Floor</title>
+    <link>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2027-01-01-ford-otosan-s-faster-schedule-still-has-to-win-on-the-factory-floor.html</link>
+    <guid>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2027-01-01-ford-otosan-s-faster-schedule-still-has-to-win-on-the-factory-floor.html</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <description>Claim: Ford Otosan’s public results will stop short of showing that Leap gets equally good Gölcük revisions approved sooner than the strongest tuned conventional alternative.</description>
+  </item>
+  <item>
+    <title>Did BMW and Airbus need a quantum computer for their fuel-cell catalyst?</title>
+    <link>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2027-01-01-did-bmw-and-airbus-need-a-quantum-computer-for-their-fuel-cell-catalyst.html</link>
+    <guid>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2027-01-01-did-bmw-and-airbus-need-a-quantum-computer-for-their-fuel-cell-catalyst.html</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <description>For splitting oxygen on platinum over cobalt, the team calculated a barrier of 0.293 electronvolts on a conventional computer simulating a quantum circuit. What turned a downhill step into an uphill one was the choice of electrons the researchers followed closely.</description>
+  </item>
+  <item>
+    <title>Can Willow retune itself without losing the calculation?</title>
+    <link>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2027-01-01-can-willow-retune-itself-without-losing-the-calculation.html</link>
+    <guid>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2027-01-01-can-willow-retune-itself-without-losing-the-calculation.html</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <description>Google gave its Willow quantum processor 160,000 fresh starts in a typical round of training. A bad pulse could spoil one attempt. The next began with a newly prepared state.</description>
+  </item>
   <item>
     <title>The fuel test for methanol ships</title>
     <link>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2026-11-19-methanol-ships-and-marine-fuel-availability.html</link>
@@ -166,55 +215,6 @@
     <guid>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2026-07-24-the-eu-data-act-creates-an-exit-right-industrial-software-still-needs-a-proof-of-exit.html</guid>
     <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
     <description>European cloud policy now gives customers a stronger legal route out of a data-processing service. The EU Data Act has applied since 12 September 2025. It requires providers to remove contractual, commercial, technical, and organisational obstacles to switching, disclose transition terms, support machine-readable exports, and expose open interfaces.</description>
-  </item>
-  <item>
-    <title>The Decoder Is Only the Beginning: Home BCI Becomes an Operating System</title>
-    <link>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2026-07-24-the-decoder-is-only-the-beginning-home-bci-becomes-an-operating-system.html</link>
-    <guid>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2026-07-24-the-decoder-is-only-the-beginning-home-bci-becomes-an-operating-system.html</guid>
-    <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
-    <description>Brain–computer interface progress is usually measured through electrode count, surgical route, decoder accuracy, or communication speed. Those metrics establish whether a BCI can work. They do not establish whether it can remain useful in a bedroom, workplace, or overnight care setting without a research team standing nearby.</description>
-  </item>
-  <item>
-    <title>The Cyber Resilience Act Will Be Won Between Releases</title>
-    <link>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2026-07-24-the-cyber-resilience-act-will-be-won-between-releases.html</link>
-    <guid>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2026-07-24-the-cyber-resilience-act-will-be-won-between-releases.html</guid>
-    <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
-    <description>The public conversation around the European Union’s Cyber Resilience Act tends to focus on the visible infrastructure of conformity: harmonised standards, notified bodies, certification capacity and the first products carrying CRA-compliant declarations.</description>
-  </item>
-  <item>
-    <title>Quantum Computing’s Next Commercial Layer Is Acceptance Evidence</title>
-    <link>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2026-07-24-quantum-computing-s-next-commercial-layer-is-acceptance-evidence.html</link>
-    <guid>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2026-07-24-quantum-computing-s-next-commercial-layer-is-acceptance-evidence.html</guid>
-    <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
-    <description>Quantum-computing coverage usually follows the hardware: qubit counts, fidelities, error-correction milestones, fabrication plans, and claims of computational advantage. Public buyers face a different problem. They must decide whether an engineering plan deserves another tranche of funding, whether a delivered system satisfies its contract, and whether an installed machine is ready for sustained operation.</description>
-  </item>
-  <item>
-    <title>Port Electrification Is Becoming an Operating-System Problem</title>
-    <link>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2026-07-24-port-electrification-is-becoming-an-operating-system-problem.html</link>
-    <guid>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2026-07-24-port-electrification-is-becoming-an-operating-system-problem.html</guid>
-    <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
-    <description>Port electrification is usually presented through the machines: battery-electric yard tractors, top handlers, forklifts, cranes, drayage trucks, and rows of charging dispensers. Those assets provide the photographs, grant totals, and equipment counts.</description>
-  </item>
-  <item>
-    <title>Federal AI Procurement Is Starting to Buy the Exit Path</title>
-    <link>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2026-07-24-federal-ai-procurement-is-starting-to-buy-the-exit-path.html</link>
-    <guid>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2026-07-24-federal-ai-procurement-is-starting-to-buy-the-exit-path.html</guid>
-    <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
-    <description>Federal agencies can now buy access to leading commercial AI models at prices designed to make the software entitlement look incidental. GSA’s OneGov page has advertised introductory offers ranging from $0.25 to $1, although the products, eligibility rules, durations, and pricing bases differ. USAi gives agencies a shared environment for testing models, comparing them, tracking usage, and accessing multiple providers.</description>
-  </item>
-  <item>
-    <title>Europe’s IF24 Hydrogen Auction Selected Projects, Not Yet a Market</title>
-    <link>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2026-07-24-europe-s-if24-hydrogen-auction-selected-projects-not-yet-a-market.html</link>
-    <guid>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2026-07-24-europe-s-if24-hydrogen-auction-selected-projects-not-yet-a-market.html</guid>
-    <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
-    <description>The visible story from Europe’s second renewable-hydrogen auction is severe attrition. Sixty-one bids entered. Fifteen projects were initially invited to prepare grant agreements. By January 2026, only six had signed, representing 381.25 MW of electrolyser capacity and €270.6 million of support.</description>
-  </item>
-  <item>
-    <title>CXL’s Commercial Control Point Is the Supported Configuration</title>
-    <link>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2026-07-24-cxl-s-commercial-control-point-is-the-supported-configuration.html</link>
-    <guid>https://cheesss.github.io/counterfactual-seed-generator-blog/posts/2026-07-24-cxl-s-commercial-control-point-is-the-supported-configuration.html</guid>
-    <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
-    <description>Most CXL coverage follows specifications, capacity, bandwidth, latency, and the number of compliant devices. Those are useful measures of technical progress. They are not enough to show that a product can be ordered, installed, updated, operated, and supported as part of a production system.</description>
   </item>
 </channel>
 </rss>

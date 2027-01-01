@@ -1,5 +1,61 @@
 [
   {
+    "title": "Why TOYO's Second Quantum Computer Was Smaller",
+    "url": "posts/2027-01-01-why-toyo-s-second-quantum-computer-was-smaller.html",
+    "category": "Report",
+    "date": "2027-01-01",
+    "image": "/counterfactual-seed-generator-blog/assets/heroes/2027-01-01-why-toyo-s-second-quantum-computer-was-smaller-e363d5da8445dbdd.webp",
+    "excerpt": "Near the foot of TOYO Corporation’s announcement about its second quantum computer is an invitation to ask for two prices. One is the price of the machine. The other is the price of using it."
+  },
+  {
+    "title": "Who gets to redraw DOCOMO's network?",
+    "url": "posts/2027-01-01-who-gets-to-redraw-docomo-s-network.html",
+    "category": "Report",
+    "date": "2027-01-01",
+    "image": "/counterfactual-seed-generator-blog/assets/heroes/2027-01-01-who-gets-to-redraw-docomo-s-network-31829fcc8c8c988e.webp",
+    "excerpt": "A trainload of commuters can give a mobile network a busy morning even if nobody makes a call. Put a registration boundary across the railway and hundreds of phones may check in at almost the same instant. Move the line alongside the tracks and the rush of messages can disappear."
+  },
+  {
+    "title": "How often does a phone company need a quantum computer?",
+    "url": "posts/2027-01-01-how-often-does-a-phone-company-need-a-quantum-computer.html",
+    "category": "Report",
+    "date": "2027-01-01",
+    "image": "/counterfactual-seed-generator-blog/assets/heroes/2027-01-01-how-often-does-a-phone-company-need-a-quantum-computer-7150c2d40976d277.webp",
+    "excerpt": "Japan’s NTT DOCOMO runs two quantum-assisted network-planning applications less than once a week, according to D-Wave’s chief executive. Once engineers put a better map into service, it can help the network handle one trainload of passengers after another."
+  },
+  {
+    "title": "How many more gates can a fresh supply of atoms buy?",
+    "url": "posts/2027-01-01-how-many-more-gates-can-a-fresh-supply-of-atoms-buy.html",
+    "category": "Report",
+    "date": "2027-01-01",
+    "image": "/counterfactual-seed-generator-blog/assets/heroes/2027-01-01-how-many-more-gates-can-a-fresh-supply-of-atoms-buy-6db055b5a8353898.webp",
+    "excerpt": "By the fifteenth round of checks on a quantum memory, the local store of spare atoms was running dry. More and more checks contradicted the previous reading. Bring in fresh atoms every ten rounds and the steep rise disappears."
+  },
+  {
+    "title": "Ford Otosan’s Faster Schedule Still Has to Win on the Factory Floor",
+    "url": "posts/2027-01-01-ford-otosan-s-faster-schedule-still-has-to-win-on-the-factory-floor.html",
+    "category": "Report",
+    "date": "2027-01-01",
+    "image": "/counterfactual-seed-generator-blog/assets/heroes/2027-01-01-ford-otosan-s-faster-schedule-still-has-to-win-on-the-factory-floor-3d86581d079ceb0b.webp",
+    "excerpt": "Claim: Ford Otosan’s public results will stop short of showing that Leap gets equally good Gölcük revisions approved sooner than the strongest tuned conventional alternative."
+  },
+  {
+    "title": "Did BMW and Airbus need a quantum computer for their fuel-cell catalyst?",
+    "url": "posts/2027-01-01-did-bmw-and-airbus-need-a-quantum-computer-for-their-fuel-cell-catalyst.html",
+    "category": "Report",
+    "date": "2027-01-01",
+    "image": "/counterfactual-seed-generator-blog/assets/heroes/2027-01-01-did-bmw-and-airbus-need-a-quantum-computer-for-their-fuel-cell-catalyst-eee9de2065354353.webp",
+    "excerpt": "For splitting oxygen on platinum over cobalt, the team calculated a barrier of 0.293 electronvolts on a conventional computer simulating a quantum circuit. What turned a downhill step into an uphill one was the choice of electrons the researchers followed closely."
+  },
+  {
+    "title": "Can Willow retune itself without losing the calculation?",
+    "url": "posts/2027-01-01-can-willow-retune-itself-without-losing-the-calculation.html",
+    "category": "Report",
+    "date": "2027-01-01",
+    "image": "/counterfactual-seed-generator-blog/assets/heroes/2027-01-01-can-willow-retune-itself-without-losing-the-calculation-50dd3821b3957791.webp",
+    "excerpt": "Google gave its Willow quantum processor 160,000 fresh starts in a typical round of training. A bad pulse could spoil one attempt. The next began with a newly prepared state."
+  },
+  {
     "title": "The fuel test for methanol ships",
     "url": "posts/2026-11-19-methanol-ships-and-marine-fuel-availability.html",
     "category": "Report",
