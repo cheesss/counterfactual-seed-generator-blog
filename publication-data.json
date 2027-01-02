@@ -7,12 +7,12 @@
     "watch": {
       "tracked_articles": 62,
       "signals": 309,
-      "resolved": 7,
+      "resolved": 25,
       "states": {
-        "open": 302,
-        "confirmed": 5,
-        "weakened": 2,
-        "broken": 0
+        "open": 284,
+        "confirmed": 10,
+        "weakened": 12,
+        "broken": 3
       },
       "extraction_modes": {
         "explicit_bullet": 309
@@ -31,8 +31,8 @@
       }
     },
     "outcome_ledger": {
-      "entries": 11,
-      "matched": 7,
+      "entries": 29,
+      "matched": 25,
       "retired": 4,
       "unmatched": []
     },
@@ -6100,7 +6100,7 @@
       "title": "Quantum Computing’s Next Commercial Layer Is Acceptance Evidence",
       "url": "posts/2026-07-24-quantum-computing-s-next-commercial-layer-is-acceptance-evidence.html",
       "date": "2026-07-24",
-      "updated": "2026-07-24",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "quantum",
@@ -6509,6 +6509,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "Public quantum-computing buyers are turning decision-linked acceptance evidence—locked configurations, raw artifacts, physical hardware verification, and accountable sign-off—into a critical commercialization gate, though whether independent evaluators capture a repeatable cross-buyer market versus host centers and internal government teams remains unsettled.",
+        "what_changed": "On October 7, 2026, DARPA promoted four additional hardware teams—Atom Computing, Diraq, IBM, and IonQ—into QBI Stage C physical system verification alongside Microsoft and PsiQuantum (six Stage C performers across six distinct qubit modalities). Concurrently, DARPA extended the full-proposal deadline for its external QBI IV&V solicitation (DARPA-PA-26-02-01) a second time via Amendment 02 on December 8, 2026—from December 30, 2026 to January 15, 2027—and issued an adjacent RFI on Quantum Computing Applications Workflow (DARPA-PA-27-22, due February 8, 2027).",
+        "current_assessment": "The acceptance-function thesis is strengthening operationally as QBI Stage C scales to six hardware platforms, while the external evaluator market remains in early formation: repeated extensions of DARPA-PA-26-02-01 into January 2027 confirm that DARPA's federated government team currently anchors Stage C verification ahead of external IV&V award selection.",
+        "next_checkpoint": "2027-01-15 (revised DARPA-PA-26-02-01 full-proposal deadline, followed by the 2027-09-30 checkpoint for public identification of a funded QBI IV&V organization or consortium).",
+        "note": ""
       }
     },
     {
@@ -8230,7 +8240,7 @@
       "title": "The launch bottleneck may be a complete treatment block",
       "url": "posts/2026-07-14-psychedelic-treatment-scales-through-synchronized-blocks.html",
       "date": "2026-07-14",
-      "updated": "2026-07-14",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "healthcare",
@@ -8405,8 +8415,14 @@
           "source_urls": [],
           "resolve_by": "2026-12-31",
           "resolve_by_text": "December 31, 2026",
-          "state": "open",
-          "settlement": null
+          "state": "confirmed",
+          "settlement": {
+            "signal_id": "2026-07-14-psychedelic-treatment-scales-through-synchronized-blocks:watch:6aec423d28c7",
+            "match": "December 31, 2026: COMPASS confirms or misses completion of the rolling COMP360 NDA submission.",
+            "date": "2027-01-01",
+            "note": "Confirmed on the completion branch ahead of the 2026-12-31 checkpoint (matching calibrated F-001: 'COMPASS will complete the rolling COMP360 NDA submission by December 31, 2026'). In its Q3 2026 financial results Exhibit 99.1 furnished on Form 8-K on November 3, 2026, COMPASS Pathways disclosed that rolling NDA review was underway and final NDA submission would be filed 'in the next two weeks.' Six days later, on November 9, 2026, COMPASS announced completion of its rolling New Drug Application submission to the U.S. FDA for synthetic COMP360 psilocybin in treatment-resistant depression (supported by Phase 3 trials COMP005 and COMP006 and Phase 2b COMP001 across >1,000 participants). Completion before year-end was further locked in on December 23, 2026, when COMPASS announced formal FDA acceptance of the COMP360 NDA with Priority Review, a July 4, 2027 PDUFA target action date, an FDA indication of plans for early action, no noted filing review issues, and no currently planned advisory committee meeting.",
+            "source": "https://www.psychiatrictimes.com/view/nda-submission-complete-comp360-psilocybin-for-treatment-resistant-depression"
+          }
         },
         {
           "signal_id": "2026-07-14-psychedelic-treatment-scales-through-synchronized-blocks:watch:0022882f643f",
@@ -8465,6 +8481,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "Commercial scaling of prolonged monitored psychedelic therapies depends on assembling a complete synchronized treatment block—compliant room, qualified monitors, controlled product, discharge capability, and viable reimbursement—which becomes testable only after upstream regulatory approval and controlled-substance scheduling gates clear.",
+        "what_changed": "Following its November 3, 2026 Form 8-K Q3 update guiding that final filing was within two weeks, COMPASS Pathways announced completion of its rolling COMP360 psilocybin NDA submission for treatment-resistant depression on November 9, 2026, and on December 23, 2026 announced formal FDA NDA acceptance with Priority Review, a July 4, 2027 PDUFA target action date, an FDA indication of plans for early action, no noted filing review issues, and no currently planned advisory committee meeting.",
+        "current_assessment": "Tracking the Base/Faster regulatory boundary: COMP360 has cleared the NDA-submission gate and entered formal FDA Priority Review toward a mid-2027 decision, positioning 2027 approval/REMS terms, DEA rescheduling, and initial site-activation and payer-coverage disclosures to provide the first empirical test of the synchronized-block thesis.",
+        "next_checkpoint": "July 4, 2027 PDUFA target action date (or earlier FDA action under Priority Review): disclosure in any COMP360 approval package and REMS of commercial monitor count, observation duration, discharge rules, and room requirements.",
+        "note": ""
       }
     },
     {
@@ -8770,7 +8796,7 @@
       "title": "Oregon’s Psychedelic Training Market Has a Second Gate",
       "url": "posts/2026-07-14-the-real-bottleneck-in-psychedelic-services-is-protected-supervisor-time.html",
       "date": "2026-07-14",
-      "updated": "2026-07-14",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "healthcare",
@@ -8830,8 +8856,14 @@
           "source_urls": [],
           "resolve_by": "2026-12-31",
           "resolve_by_text": "December 31, 2026",
-          "state": "open",
-          "settlement": null
+          "state": "broken",
+          "settlement": {
+            "signal_id": "2026-07-14-the-real-bottleneck-in-psychedelic-services-is-protected-supervisor-time:watch:8bf618799459",
+            "match": "December 31, 2026 | OPS quarterly files add center-level supervisor, practicum, trainee, and room-capacity fields.",
+            "date": "2027-01-01",
+            "note": "Broken on the literal positive wording of the published What-to-watch bullet ('OPS quarterly files add center-level supervisor, practicum, trainee, and room-capacity fields' by December 31, 2026)—which, due to an editorial polarity inversion between the compressed watch bullet and the report's calibrated ledger, directly CONFIRMS internal forecast F-002 ('Oregon’s public data archive will still lack a center-level supervisor-and-practicum-capacity panel at year-end 2026'). Direct post-checkpoint inspection on 2027-01-01 of OHA's Psilocybin Data Archive and all 2026 quarterly CSV releases through Q3 2026 (the final quarterly dataset published in 2026, as Q4 2026 service-center submissions run January 1–25, 2027 under OAR 333-333-4910(1)) confirms that Psilocybin-Data-File-2026-Q3.csv and OPS-Data-File-2026-Q2.csv each contain a single statewide de-identified aggregate row across 470 demographic, session-count, average-dose, denial, and adverse-reaction columns (1,461 clients served, 1,143 individual sessions, and 115 group sessions statewide in Q3 2026), with zero center-level rows and zero supervisor, practicum, trainee, or room-capacity fields. OHA's updated 303 Data Reporting Guide and December 11, 2026 licensee letter further confirm that even House Bill 4040's January 1, 2027 reporting changes add only two split average-dose values (<=5 mg and >5 mg).",
+            "source": "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Pages/Psilocybin-Data-Archive.aspx"
+          }
         },
         {
           "signal_id": "2026-07-14-the-real-bottleneck-in-psychedelic-services-is-protected-supervisor-time:watch:d136ac89e76a",
@@ -8877,6 +8909,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "Moving Oregon facilitator practicum exclusively into licensed service centers creates a non-concurrent, protected supervisor-hour coupling inside a regulated session bundle, but supervisor time becomes a binding constraint only locally where paid client demand and room utilization clear first—while statewide public data remain stock-heavy and flow-blind.",
+        "what_changed": "Two year-end Oregon milestones clarified both the data blind spot and the regulatory baseline. First, all 2026 OPS quarterly data releases through Q3 2026 (plus OHA's December 11, 2026 updated 303 Data Reporting Guide implementing HB 4040) retained single-row statewide de-identified aggregates with zero center-level supervisor, practicum, trainee, or room-capacity fields—breaking the affirmatively phrased public watch bullet while confirming internal forecast F-002's prediction that the public archive would still lack a practicum-capacity panel at year-end 2026. Second, OHA abandoned its proposed $10,000-to-$20,000 service-center fee hike on September 22, 2026 and launched a separate non-fee permanent rulemaking (public comment December 1–21, 2026) with a planned effective date of January 15, 2027 that preserves OAR 333-333-3070(4)'s out-of-state practicum-hosting authority un-narrowed alongside HB 4040's January 1, 2027 statutory recognition of Colorado-approved facilitator curricula.",
+        "current_assessment": "The conditional second-gate thesis holds on its Base trajectory: abandoning the fee doubling removes an acute fixed-cost closure threat and HB 4040 / OAR 333-333-3070(4) preserve cross-state training eligibility, while operational practicum-hosting notification forms await OHA's January 15, 2027 final rule effective date and public data still cannot measure trainee cycle time.",
+        "next_checkpoint": "2027-01-15 (planned effective date of OHA's Part Two permanent rules and post-rulemaking out-of-state practicum-hosting guidance/forms, followed by F-003 on 2027-03-31 and the three-part congestion test on 2027-12-31).",
+        "note": ""
       }
     },
     {
@@ -9272,7 +9314,7 @@
       "title": "A Genomic Diagnosis Is Only the Start of the Treatment Queue",
       "url": "posts/2026-07-14-genomic-screening-is-turning-into-a-scheduling-problem.html",
       "date": "2026-07-14",
-      "updated": "2026-07-14",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "healthcare",
@@ -9507,6 +9549,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "As newborn whole-genome screening scales front-end diagnosis, the binding constraint for complex genetic medicines shifts downstream to assembling and maintaining a synchronized, reservation-grade patient-payer-product-center treatment state before clinical or authorization windows expire.",
+        "what_changed": "Florida's Sunshine Genetics pilot enrolled its first newborn families on September 30, 2026 (announced October 5, 2026 with Baylor Genetics as lead WGS partner), but no publicly posted copy or delivery confirmation for the Sunshine Genetics Consortium's first annual statutory report (due October 15, 2026 under Fla. Stat. s. 1004.4211(4)(c)) appeared on FSU IPRD or program channels through December 31, 2026 (while Florida's State Library statutory-report portal remained behind HTTP 403/202 gates). Downstream, Vertex reported in Q3 2026 results (November 2, 2026) that CASGEVY generated $99 million in Q3 revenue, reached roughly 200 cumulative global infusions—with nine-month 2026 infusions roughly double full-year 2025's 64 infusions—and logged a fourth consecutive quarter of >100 patient initiations following pediatric label expansion.",
+        "current_assessment": "Tracking the Base scenario: Vertex's 2026 CASGEVY ramp has already cleared the >64 annual-infusion threshold (F-002) while sustained >100/quarter initiations keep a large multi-month collection-to-infusion work-in-process queue active, and newborn genomic programs still disclose front-end enrollment milestones without public downstream referral-to-treatment conversion clocks.",
+        "next_checkpoint": "Q1 2027 (Vertex FY2026 Form 10-K full-year matched CASGEVY collection and infusion counts, interactive verification of Florida's State Library Q4 2026 statutory-report bibliography, and CMS's first 2027 CGT Access Model evaluation report).",
+        "note": ""
       }
     },
     {
@@ -10240,7 +10292,7 @@
       "title": "The uranium mine ramp is governed one wellfield at a time",
       "url": "posts/2026-07-03-isr-groundwater-restoration-and-class-iii-wellfield-monitoring-as-uranium-mine-ramp-gate.html",
       "date": "2026-07-03",
-      "updated": "2026-07-03",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "nuclear",
@@ -10765,8 +10817,14 @@
           "source_urls": [],
           "resolve_by": "2026-10-31",
           "resolve_by_text": "October 2026",
-          "state": "open",
-          "settlement": null
+          "state": "confirmed",
+          "settlement": {
+            "signal_id": "2026-07-03-isr-groundwater-restoration-and-class-iii-wellfield-monitoring-as-uranium-mine-ramp-gate:watch:465a68285eee",
+            "match": "October 2026 | UEC reports quantified Burke Hollow recovered or processed U3O8, not only circulation or resin.",
+            "date": "2027-01-01",
+            "note": "Confirmed ahead of the October 31, 2026 checkpoint in UEC's FY2026 Form 10-K and FY2026 results Form 8-K (both filed September 29, 2026), and reinforced by Q1 FY2027 filings on December 10, 2026. Satisfying both calibrated forecast F-001 ('An SEC filing or earnings release reports a quantified non-zero Burke Hollow output metric by 2026-10-31') and the stricter public watch qualifier ('quantified Burke Hollow recovered or processed U3O8, not only circulation or resin'), UEC's FY2026 Form 10-K (for the fiscal year ended July 31, 2026) and Exhibit 99.1 earnings release explicitly disclose that after commencing Burke Hollow ISR operations in April 2026 and delivering the first loaded-resin shipment to the Hobson Central Processing Plant (CPP) in mid-May—commissioning every Hobson processing step from resin transfer and elution through precipitation, drying, and packaging—Burke Hollow and the Hobson CPP produced 17,352 pounds of precipitated uranium and dried and drummed U3O8 in Fiscal 2026 (at a Total Cash Cost of $36.13/lb and Total Cost of $39.93/lb across 126 initial PAA-1 wells; Palangana remained in care and maintenance with zero production, making 100% of Hobson CPP output attributable to Burke Hollow). UEC's subsequent Q1 FY2027 Form 10-Q (for the quarter ended October 31, 2026, filed December 10, 2026) and Exhibit 99.1 release report an additional 32,435 pounds of precipitated uranium and dried and drummed U3O8 from Burke Hollow / Hobson CPP during August-October 2026 (+87% quarter-over-quarter, 49,787 pounds cumulative through October 31, 2026, at $28.12/lb cash cost and $30.28/lb total cost across 188 PAA-1 wells).",
+            "source": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926031414/uec20260731_10k.htm"
+          }
         },
         {
           "signal_id": "2026-07-03-isr-groundwater-restoration-and-class-iii-wellfield-monitoring-as-uranium-mine-ramp-gate:watch:de439e48923e",
@@ -10844,6 +10902,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "U.S. in-situ recovery (ISR) uranium supply ramps one authorized wellfield at a time—gated sequentially by baseline groundwater characterization, aquifer exemptions, production-area authorizations, mechanical integrity, and restoration—before upstream output growth shifts the fuel-cycle bottleneck toward conversion and enrichment.",
+        "what_changed": "Both near-term satellite ISR startup signals in the article are now confirmed: following Ur-Energy's first Shirley Basin loaded-resin shipment on August 19, 2026, UEC disclosed in its FY2026 Form 10-K (filed September 29, 2026) 17,352 pounds of precipitated uranium and dried and drummed U3O8 from Burke Hollow / Hobson CPP, ramping +87% sequentially to 32,435 pounds in Q1 FY2027 (Form 10-Q filed December 10, 2026; $28.12/lb cash cost across 188 PAA-1 wells, with 56 more planned in Q2 FY2027). At the same time, UEC reported that regulatory startup approvals delayed four constructed header houses at Christensen Ranch until September 28, 2026, while Burke Hollow's expansion beyond PAA-1 now awaits PAA-2 pump-test reporting and TCEQ's license amendment and aquifer exemption for PAA-3 and PAA-4.",
+        "current_assessment": "Tracking the Faster/Base boundary: established U.S. hub-and-spoke operators have proven initial greenfield-to-drummed-U3O8 conversion at Burke Hollow and Shirley Basin, while UEC's own header-house and PAA-2/3/4 disclosures confirm that modular wellfield authorizations continue governing quarter-to-quarter ramp speed—and UEC's launch of a National Security Advisory Council for UR&C underscores growing strategic focus on downstream U.S.-origin UF6 conversion.",
+        "next_checkpoint": "2027-03-31 (whether Urenco USA places the remaining three cascades of its 700,000-SWU expansion program into service, alongside TCEQ's post-reform PAA authorization track record through 2027-12-31).",
+        "note": ""
       }
     },
     {
@@ -12135,7 +12203,7 @@
       "title": "Fusion’s hidden qualification gate",
       "url": "posts/2026-07-03-fusion-materials-data-standards-and-qualification-database-as-hidden-infrastructure.html",
       "date": "2026-07-03",
-      "updated": "2026-07-03",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "nuclear",
@@ -12356,8 +12424,14 @@
           "source_urls": [],
           "resolve_by": "2026-12-31",
           "resolve_by_text": "December 31, 2026",
-          "state": "open",
-          "settlement": null
+          "state": "confirmed",
+          "settlement": {
+            "signal_id": "2026-07-03-fusion-materials-data-standards-and-qualification-database-as-hidden-infrastructure:watch:6cc135e21ac6",
+            "match": "December 31, 2026: IFMIF-DONES confirms sustained physical construction, rather than a ceremonial groundbreaking.",
+            "date": "2027-01-01",
+            "note": "Confirmed against both calibrated F-001 ('An IFMIF-DONES, government or contractor record states that physical works on the main building have begun', with leading observables 'Contractor mobilization, site preparation, excavation, notice-to-proceed or a dated construction-progress release') and the public bullet's 'sustained physical construction, rather than a ceremonial groundbreaking' standard, evaluated using the same primary IFMIF-DONES / F4E / Steering Committee record set as signal de4db55a5f14. Rather than holding a one-off ceremony without follow-through, IFMIF-DONES kicked off TYPSA/Egis construction supervision on July 24, 2026 (published July 27), signed the fourth Procurement Arrangement for the main buildings on August 7 (published August 13), achieved its baseline Main Building & Plant Systems on-site construction start milestone in August 2026 (certified by the 8th DONES Steering Committee on October 19 / updated December 28), mobilized the Ferrovial–FCC–Añil UTE on September 17 for perimeter fencing, temporary construction facilities, and earthworks on the 100,000 m² Escúzar parcel, documented active ground-preparation excavators via Fusion for Energy on October 21, and confirmed continuing Escúzar site-preparation progress four months into execution in its December 14, 2026 milestone release. Scope remains bounded to sustained civil site preparation and earthworks ahead of 2027 foundations and structural erection.",
+            "source": "https://ifmif-dones.es/dones-updates/ifmif-dones-reaches-first-milestones-in-europes-contribution-with-three-contribution-arrangements-two-calls-for-tender-and-progress-on-construction-works-in-escuzar/"
+          }
         },
         {
           "signal_id": "2026-07-03-fusion-materials-data-standards-and-qualification-database-as-hidden-infrastructure:watch:26e26f59ee43",
@@ -12429,6 +12503,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "High-fluence fusion components face a sequential materials-qualification constraint once developers move past prototypes: turning scattered irradiation and fabrication records into heat-to-specimen traceable 'material passports' codified in construction codes, supplier RFQs, and regulatory safety filings.",
+        "what_changed": "Across August–December 2026, IFMIF-DONES moved into multi-month supervised civil site works rather than a one-off ceremonial groundbreaking: TYPSA/Egis kicked off construction supervision on July 24, Spain signed the fourth Procurement Arrangement for the main buildings on August 7, on-site Main Building works achieved the August 2026 baseline start milestone certified by the DONES Steering Committee, the Ferrovial–FCC–Añil UTE mobilized excavators and earthworks across September–October, and IFMIF-DONES confirmed ongoing Escúzar site-preparation works alongside F4E injector/EUROFER97 arrangements and accelerator tenders on December 14, 2026.",
+        "current_assessment": "Tracking the Base scenario: sustained civil site preparation at IFMIF-DONES keeps 2034–2035 user-facing materials irradiation on its long-horizon baseline, while near-term commercial differentiation continues to rest on accelerator risk retirement at LIPAc, MatDB4Fusion public provenance ingestion, and code/regulator provenance mandates.",
+        "next_checkpoint": "2027-06-30 (whether F4E or QST reports first beam through LIPAc's completed superconducting accelerator configuration, followed by the 2027-12-31 NRC final Part 30-based fusion rule checkpoint).",
+        "note": ""
       }
     },
     {
@@ -13020,7 +13104,7 @@
       "title": "Fusion’s Next Gate Is the Qualification File",
       "url": "posts/2026-07-03-fusion-blanket-validation-slots-14-mev-neutron-source-breeder-prototypes-and-post-irradiation-evide.html",
       "date": "2026-07-03",
-      "updated": "2026-07-03",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "nuclear",
@@ -13433,8 +13517,14 @@
           "source_urls": [],
           "resolve_by": "2026-12-31",
           "resolve_by_text": "December 31, 2026",
-          "state": "open",
-          "settlement": null
+          "state": "confirmed",
+          "settlement": {
+            "signal_id": "2026-07-03-fusion-blanket-validation-slots-14-mev-neutron-source-breeder-prototypes-and-post-irradiation-evide:watch:de4db55a5f14",
+            "match": "By December 31, 2026: IFMIF-DONES confirms physical construction of its principal accelerator building has begun.",
+            "date": "2027-01-01",
+            "note": "Confirmed ahead of the 2026-12-31 checkpoint under calibrated F-001 settlement rules ('An official IFMIF-DONES, contractor, or public-authority notice states that construction of the main accelerator building has begun'). Following the August 7, 2026 signing of the fourth DONES Procurement Arrangement for the main buildings (announced August 13), IFMIF-DONES published an official construction notice on September 17, 2026 announcing 'the start this week of preparatory works for the construction of the Main Building, the future facility that will house the accelerator and the installation's principal scientific and technological systems' on the ~100,000 m² Escúzar (Granada) plot, with the Ferrovial–FCC–Añil Joint Venture (UTE) executing perimeter fencing, temporary construction facilities, and initial earthworks. Fusion for Energy corroborated on October 21, 2026 that excavators had begun preparing the ground in Granada and construction works officially started the prior month; the eighth DONES Steering Committee communiqué (meeting October 19, 2026; updated December 28, 2026) formally recorded that the baseline 'Milestone on Main Building & Plant Systems Start of on site works was successfully achieved on schedule with the start of the Main Building on-site construction works in August 2026'; and IFMIF-DONES's December 14, 2026 milestone release confirmed ongoing site-preparation works in Escúzar. Confirmation is strictly bounded to civil site-works commencement (mobilization, fencing, temporary facilities, and earthworks/excavation preparation), as foundation and structural works for the Main Building are scheduled for 2027 toward substantial building completion in 2029.",
+            "source": "https://ifmif-dones.es/dones-updates/ifmif-dones-construction-enters-a-new-phase-with-the-start-of-site-works/"
+          }
         },
         {
           "signal_id": "2026-07-03-fusion-blanket-validation-slots-14-mev-neutron-source-breeder-prototypes-and-post-irradiation-evide:watch:98c718094709",
@@ -13506,6 +13596,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "D–T fusion commercialization faces a sequential blanket-qualification gate after plasma physics clears: assembling fragmented irradiation, integrated breeder testing, post-irradiation examination, modelling, and proprietary data rights into a repeatable qualification dossier accepted by an external regulator, insurer, lender, or customer.",
+        "what_changed": "IFMIF-DONES cleared its 2026 civil-construction start gate on schedule: after signing the fourth DONES Procurement Arrangement for the main buildings on August 7, 2026, the programme achieved its baseline Main Building & Plant Systems on-site works start milestone in August 2026 (certified by the 8th DONES Steering Committee), publicly confirmed mobilization of the Ferrovial–FCC–Añil joint venture for perimeter fencing, auxiliary facilities, and earthworks on the ~100,000 m² Escúzar Main Building parcel on September 17, 2026, and reported continuing Escúzar site-preparation progress alongside F4E's first RF Power System and Injector tenders on December 14, 2026.",
+        "current_assessment": "Tracking the Base scenario: physical site execution at Escúzar has begun on schedule—bounded through year-end 2026 to civil site preparation and earthworks ahead of 2027 foundations and structural construction—leaving downstream user-allocation/IP rules and external blanket-dossier acceptance as the binding 2030s commercial constraints.",
+        "next_checkpoint": "2027-12-31 (whether the U.S. NRC publishes its final fusion-machine rule and consolidated licensing guidance, followed by UKAEA's 2028-12-31 LIBRTI building completion and neutron-source installation checkpoint).",
+        "note": ""
       }
     },
     {
@@ -13514,7 +13614,7 @@
       "title": "Fluorine’s Industrial Constraint Is the Qualified Pathway",
       "url": "posts/2026-07-03-fluorine-chemistry-s-hidden-control-point.html",
       "date": "2026-07-03",
-      "updated": "2026-07-03",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "nuclear",
@@ -13908,8 +14008,14 @@
           "source_urls": [],
           "resolve_by": "2026-12-31",
           "resolve_by_text": "December 31, 2026",
-          "state": "open",
-          "settlement": null
+          "state": "weakened",
+          "settlement": {
+            "signal_id": "2026-07-03-fluorine-chemistry-s-hidden-control-point:watch:89fe6d1affb9",
+            "match": "December 31, 2026: Federal obligations under Ares contract SP8000-26-D-0002 exceed $2 million.",
+            "date": "2027-01-01",
+            "note": "Weakened at the 2026-12-31 checkpoint when evaluated against the report's calibrated F-003 settlement and weakening rules ('Cumulative federal obligations under Ares contract SP8000-26-D-0002 exceed the $2.0 million guaranteed minimum by 2027-06-30'; 'What would weaken: No publicly visible obligation above the minimum by 2026-12-31; flotation-plant delays; absence of independent production or product-quality evidence'). Server-rendered FPDS/USASpending procurement data mirrored on HigherGov for parent IDIQ SP800026D0002 and its sole prime delivery order SP800026D0002-SP800026F0006 ('Acid Grade Fluorspar Do#1', start date 2026-01-15, 36-month period ending 2029-01-14; company-disclosed issuance 2025-12-30) record cumulative obligations of exactly $2,028,400.24—representing 100% funding of the initial guaranteed-minimum delivery order at contract inception, six months prior to the report's 2026-07-23 base date, with $0.00 in subsequent obligations and zero follow-on delivery orders through 2027-01-01. Corroborating this procurement stasis, Ares Strategic Mining's December 7, 2026 SEC Form F-10/A (Amendment No. 2) and Exhibit 4.17 updated NI 43-101 Technical Report confirm that while the metallurgical Lumps Plant opened in October 2026, the Delta acidspar Flotation Plant required to produce >=97% CaF2 for DLA remained under construction as of December 2026, no government-accepted acidspar delivery or DoD contract revenue had occurred, and Ares had not established a fixed date for first delivery. Because initial DO#1 ($2,028,400.24, displayed rounded as '$2.0M') merely funded the contractual guaranteed minimum at award and zero post-inception obligations or acidspar production materialized in 2026, F-003 settles at its 2026-12-31 watch checkpoint as weakened rather than confirmed or broken.",
+            "source": "https://www.sec.gov/Archives/edgar/data/1804792/000121390026127370/ea0314167-f10a2_ares.htm"
+          }
         },
         {
           "signal_id": "2026-07-03-fluorine-chemistry-s-hidden-control-point:watch:5a80bc69091d",
@@ -13955,6 +14061,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "Raw fluorspar concentration is only the visible upstream story; once industry routes around bulk mineral supply, the binding fluorine constraint migrates sequentially downstream into licensed conversion assets, process qualification, specification compliance, and repeatable procurement—strongest in U.S. UF6 conversion and ultra-high-purity semiconductor HF, while remaining pre-commercial for North American LiPF6 and domestic acidspar.",
+        "what_changed": "Through year-end 2026, the divergence between scaled licensed conversion and pre-commercial domestic mining sharpened. At Metropolis Works, although Solstice's July 30 Q2 SEC filings lacked a written UF6 tonnage target (leaving the July 30 disclosure checkpoint open), Q3 2026 results on November 4 reported nuclear conversion backlog expanding from $2.2 billion to $2.6 billion through 2039 and management projected exceeding 10,000 tons of 2026 production via low-capital debottlenecking. Conversely, Ares Strategic Mining's December 31, 2026 DLA contract checkpoint weakened: federal records show zero obligations beyond the January 2026 inception guaranteed-minimum Delivery Order #1 ($2,028,400.24 under SP8000-26-F-0006), and Ares's December 7, 2026 SEC Form F-10/A2 confirmed that while its metallurgical lumps plant opened, its acidspar Flotation Plant remained under construction with zero government-accepted deliveries, zero DoD revenue, and no fixed first-delivery date.",
+        "current_assessment": "The sequential-constraint thesis is tracking its base-to-slower bifurcation accurately: Metropolis UF6 output remains governed by plant debottlenecking and contracted utility backlog rather than raw fluorspar scarcity, whereas Ares's sole-source $168.9M/$250M DLA IDIQ ceiling remains locked behind unfinished flotation processing, pond/power infrastructure, financing covenants, and 97%-CaF2 product qualification.",
+        "next_checkpoint": "2027-04-30 (Solstice FY2026 Form 10-K realized Metropolis UF6 production vs. 10.0 kt threshold under F-001) and 2027-06-30 (official physical construction start record at Koura's St. Gabriel LiPF6 unit, watch signal 5a80bc69091d, alongside Ares F-003's June 30, 2027 obligation settlement window).",
+        "note": ""
       }
     },
     {
@@ -14521,7 +14637,7 @@
       "title": "The Battery Factory Bottleneck Hiding in the Sewer Permit",
       "url": "posts/2026-07-02-battery-gigafactory-wastewater-and-water-reuse-permits-become-a-manufacturing-constraint.html",
       "date": "2026-07-02",
-      "updated": "2026-07-02",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "energy",
@@ -15014,8 +15130,14 @@
           "source_urls": [],
           "resolve_by": "2026-12-31",
           "resolve_by_text": "December 31, 2026",
-          "state": "open",
-          "settlement": null
+          "state": "weakened",
+          "settlement": {
+            "signal_id": "2026-07-02-battery-gigafactory-wastewater-and-water-reuse-permits-become-a-manufacturing-constraint:watch:fa9f5eb9fca7",
+            "match": "By December 31, 2026: HL-GA confirms permitted discharge or publishes a commencement-of-discharge record.",
+            "date": "2027-01-01",
+            "note": "Weakened at the 2026-12-31 interim checkpoint by positive official regulatory noncompliance and non-reporting records despite physical factory opening: neither HL-GA Battery Company LLC (renamed HLBMA LLC by Hyundai Motor Group and LG Energy Solution) nor Georgia EPD published a commencement-of-discharge record or confirmed compliant permitted wastewater discharge under Industrial User Pretreatment Permit GAP050374 by December 31, 2026. While secondary business reporting (Atlanta Journal-Constitution, April 15, 2026; Electrek, July 20, 2026; The Battery Ledger, December 17, 2026) reports that the Bryan County NMC pouch-cell plant opened in April 2026 following its post-September 2025 immigration-raid delay—and U.S. EPA ECHO records confirm that the receiving POTW, North Bryan Water Reclamation Facility (NPDES GA0050326), began reporting positive monthly effluent flows and pollutant loadings in July–September 2026—directly queried EPA ECHO / ICIS-NPDES records for HL-GA's own permit GAP050374 (Facility Registry ID 110071537956, system extract date 2026-12-18) show zero received Discharge Monitoring Reports (DMRs) or effluent measurements (CWAEffluentComplianceEXP and DmrPollLoads empty). Instead, ICIS-NPDES places GAP050374 in Significant/Category I Noncompliance ('Failure to Report DMR - Not Received') across Q1, Q2, Q3, and Q4 2026 (195 missing parameter-months per quarter in Q1–Q3 and 65 in Q4 through December 18, 2026), logs four unachieved and unreported permit compliance-schedule events (ViolationCode C40, due 2025-12-30 [two items], 2026-01-15, and 2026-07-15), and records a June 25, 2026 Georgia EPD state Industrial User inspection (GA000NINS023459) followed by an April 20, 2026 Notice of Noncompliance (GA-NPDENF018582) and two official state Notices of Violation on July 20, 2026 (GA-NPDENF018583) and November 9, 2026 (GA-NPDENF018945). Because positive state enforcement notices and missing schedule/DMR records verify unresolved reporting or discharge-qualification friction by 2026-12-31—without facility cancellation or permit termination (PermitStatus remains 'Effective', leaving the report's longer F-001 public-record window open through 2027-12-31)—the 2026-12-31 watch checkpoint settles as weakened.",
+            "source": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=GAP050374"
+          }
         },
         {
           "signal_id": "2026-07-02-battery-gigafactory-wastewater-and-water-reuse-permits-become-a-manufacturing-constraint:watch:f7ddf06f0ca9",
@@ -15074,6 +15196,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "Gigafactory water risk is less about raw water scarcity than a sequential late-commissioning qualification gate requiring an active POTW route, lawful offsite disposal for excluded process brines/sludges, and post-startup monitoring data proving actual effluent matches modeled permit limits.",
+        "what_changed": "Although the renamed Hyundai–LG Energy Solution Bryan County battery JV (HLBMA LLC, formerly HL-GA Battery Company LLC) opened in April 2026 and its receiving municipal plant (North Bryan WRF, GA0050326) began reporting positive DMR flows in mid-2026, HL-GA neither confirmed permitted discharge nor published a commencement-of-discharge record by December 31, 2026; instead, EPA ECHO / ICIS-NPDES records through December 18, 2026 show Pretreatment Permit GAP050374 in Significant/Category I Noncompliance with zero received DMRs across Q1–Q4 2026, four unachieved C40 compliance-schedule events, and Georgia EPD Notices of Violation on July 20 and November 9, 2026.",
+        "current_assessment": "The 2026-12-31 interim disclosure signal weakened, while directly substantiating the column's central mechanism that post-construction wastewater compliance, schedule milestones, and reporting remain an active operational friction point after factory ribbon-cutting (with calibrated public-record forecast F-001 remaining open through December 31, 2027).",
+        "next_checkpoint": "2027-06-30 (commissioning or handover of PowerCo Sagunto's 6,240 m3/day reclaimed-water plant under watch:f7ddf06f0ca9).",
+        "note": ""
       }
     },
     {
@@ -15538,7 +15670,7 @@
       "title": "Rapid AST Has Solved the Stopwatch. It Has Not Solved Adoption.",
       "url": "posts/2026-07-02-rapid-ast-value-moves-from-instrument-hardware-to-stewardship-workflow-integration.html",
       "date": "2026-07-02",
-      "updated": "2026-07-02",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "healthcare",
@@ -15669,8 +15801,14 @@
           "source_urls": [],
           "resolve_by": "2026-09-30",
           "resolve_by_text": "September 30, 2026",
-          "state": "open",
-          "settlement": null
+          "state": "weakened",
+          "settlement": {
+            "signal_id": "2026-07-02-rapid-ast-value-moves-from-instrument-hardware-to-stewardship-workflow-integration:watch:bbbdf2a0d4eb",
+            "match": "September 30, 2026: a Texas or Midwest ASTar evaluation converts into a signed contract.",
+            "date": "2027-01-01",
+            "note": "Resolves from searched-but-not-found to weakened (event_date null) following publication of Q-linea's Q3 2026 Interim Report (January 1 – September 30, 2026) on October 30, 2026 and review of all Q-linea releases through December 31, 2026. Calibrated forecast F-001 specified 'Settlement event or threshold: A Q-linea release or Q3 filing confirms a signed contract arising from either the Texas or Midwest evaluation', 'What would weaken: No contract announcement by mid-September; conversion language changes from expected to under continued evaluation; additional validation or budget review is disclosed', and 'What would break: Q3 reporting states that neither evaluation converted, a customer selected another platform, or both projects were discontinued'. In the October 30 Q3 report (3 ASTar instruments contracted globally in Q3, bringing the contracted fleet from 24 to 27; post-period October wins were 2 instruments in Italy and 1 in Austria), Q-linea did not confirm any contract conversion from the Q2-completed Texas or Midwest evaluations, describing U.S. Q3 contracting solely as 'a new contract on the U.S. east coast' (the August 10 Mid-Atlantic health system) and 'an expansion of an existing integrated delivery network (IDN) customer'. Simultaneously, CEO Stuart Gander replaced Q2's 'expected contract conversions during Q3' phrasing with 'multiple evaluations remain underway or have recently concluded' and explicitly disclosed U.S. hospital budget gating ('Adoption of rapid AST remains slower than we would like to see. Customers acknowledge its utility for patient care but are often limited by budget processes... Total new contracts for the year are unfortunately well below what we had planned, primarily due to slower adoption in the U.S. market', placing Q-linea roughly one year behind its March 2025 targets). Only two non-contract releases followed in Q4 (Nov 17 workflow study; Dec 18 share buyback). All three prongs of F-001's weakening threshold are positively met while F-001's breaking condition is absent.",
+            "source": "https://storage.mfn.se/4d7aa342-19fb-4c63-a508-f9b9a44fef6d/q-linea-q3-interim-report-2026.pdf"
+          }
         },
         {
           "signal_id": "2026-07-02-rapid-ast-value-moves-from-instrument-hardware-to-stewardship-workflow-integration:watch:9a398c1cc659",
@@ -15729,6 +15867,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "Rapid phenotypic AST analyzers have solved analytical turnaround speed (6-8 hours), shifting the binding commercialization gate to hospital budget prioritization, LIS/EHR breakpoint and interface integration, same-shift stewardship action, and recurring consumables utilization.",
+        "what_changed": "Q-linea's September 30, 2026 Texas/Midwest evaluation-conversion checkpoint resolved from open to weakened following the October 30, 2026 Q3 Interim Report (and absence of any Q4 contract announcements through December 31). Q-linea contracted 3 instruments globally in Q3 (fleet reaching 27 contracted, 22 in clinical use), attributing U.S. Q3 wins only to the August 10 Mid-Atlantic contract and an unnamed existing-IDN expansion rather than confirming conversion of either Q2 Texas or Midwest evaluation, while CEO Stuart Gander disclosed that hospital budget processes kept 2026 new contracts well below plan (~1 year behind March 2025 targets) and rolling 12-month consumables per instrument edged down to TSEK 247 (from TSEK 266 in Q2).",
+        "current_assessment": "Commercial evidence through year-end 2026 reinforces the article's institutional bottleneck thesis: even with April 2026 FDA clearance of an expanded 215-combination U.S. menu, PCCP automated breakpoint updates, and a September Premier GPO framework, analytical superiority has not bypassed multi-quarter hospital budget approvals or lifted fleet-wide consumables pull-through toward mature utilization.",
+        "next_checkpoint": "2027-02-28 (FY 2026 annualized consumables sales per contracted ASTar instrument vs. SEK 500,000 threshold, watch signal 9a398c1cc659; Q-linea's Year-End Report 2026 is scheduled for 2027-02-12).",
+        "note": ""
       }
     },
     {
@@ -16560,7 +16708,7 @@
       "title": "Antibiotic Subscriptions Create a Second Commercialization Gate",
       "url": "posts/2026-07-02-source-diffusion-20260629-05-antibiotic-subscription-models-create.html",
       "date": "2026-07-02",
-      "updated": "2026-07-02",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "healthcare",
@@ -16647,8 +16795,14 @@
           "source_urls": [],
           "resolve_by": "2026-12-31",
           "resolve_by_text": "December 31, 2026",
-          "state": "open",
-          "settlement": null
+          "state": "weakened",
+          "settlement": {
+            "signal_id": "2026-07-02-source-diffusion-20260629-05-antibiotic-subscription-models-create:watch:5c2f42fb63ef",
+            "match": "December 31, 2026: an official C299010 notice names at least one successful product and supplier.",
+            "date": "2027-01-01",
+            "note": "Weakened at the 2026-12-31 checkpoint, matching all three clauses of F-001's explicit 'What would weaken' rule without triggering 'What would break': NHS England published no official C299010 contract award notice or standstill notice naming any successful antimicrobial product or supplier by December 31, 2026, while official UK government records confirm ongoing NICE/NHSE evaluation support through March 2027 and a formal timetable shift placing new subscription contract starts in 2027. First, direct inspection of the official Find a Tender Notice and Open Contracting Data Standard (OCDS) record for C299010 (Notice 025397-2024, OCID ocds-h6vhtk-0459f0) as of 2027-01-01 shows only two releases—the May 15, 2024 prior information notice (015498-2024) and the August 12, 2024 contract notice (025397-2024)—with tender_status still 'active' and awards null. Second, Find a Tender Notice 078717-2026 (OCID ocds-h6vhtk-06b0c9, last edited August 18, 2026) documents a GBP 84,704.60 (ex VAT) Memorandum of Understanding (Reference C451407) between NICE and NHS England for evaluation support on the Antimicrobial Resistance Subscription Model Tender running from June 9, 2026 to March 31, 2027. Third, on December 4, 2026, the UK Department of Health and Social Care and partner agencies published the 'UK 2024 to 2029 antimicrobial resistance national action plan: year 2 progress report' on GOV.UK, stating under Theme 3 that commercial application assessment 'is ongoing' and that 'contracts for successful companies [are] starting in 2027' (corroborated by The Pharmaceutical Journal on December 7, 2026 and disAMR on December 10, 2026). Because the procurement remains active and has neither been cancelled nor declared to have zero qualifying products, F-001 is weakened rather than broken; because the December 4, 2026 GOV.UK report specifies 'starting in 2027' without a concrete YYYY-MM-DD award date, extension is null.",
+            "source": "https://www.gov.uk/government/publications/uk-5-year-action-plan-for-amr-year-2-progress-report/uk-2024-to-2029-antimicrobial-resistance-national-action-plan-year-2-progress-report"
+          }
         },
         {
           "signal_id": "2026-07-02-source-diffusion-20260629-05-antibiotic-subscription-models-create:watch:a1025b4167c1",
@@ -16707,6 +16861,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "Volume-delinked antibiotic subscriptions solve prescription-volume revenue failure only after a drug clears public HTA qualification and contracting, after which value shifts to a second operational gate: susceptibility testing (AST), physical buffer-stock readiness, hospital stewardship, and registry surveillance.",
+        "what_changed": "No C299010 contract award or standstill notice naming any antimicrobial product or supplier was published on Find a Tender by December 31, 2026 (OCDS record ocds-h6vhtk-0459f0 remains active with zero awards); an August 18, 2026 Find a Tender notice (078717-2026) funded NICE evaluation support through March 31, 2027, and the UK Government's December 4, 2026 AMR National Action Plan Year 2 Progress Report confirmed commercial application assessment remained ongoing with contracts for successful companies starting in 2027.",
+        "current_assessment": "The year-end 2026 award signal weakened verbatim along F-001's calibrated weakening criteria, pushing England's scaled subscription rollout toward the Slower-deployment boundary where public value-band evaluation and procurement pacing bind for nearly a full year past the original April 1, 2026 start date before downstream hospital AST and supply-readiness obligations even begin.",
+        "next_checkpoint": "2027-12-31 (FDA clearance check for an automated cefiderocol susceptibility-testing indication under watch:23956e239f27, alongside 2027 monitoring of England's delayed C299010 awards and value bands under watch:a1025b4167c1).",
+        "note": ""
       }
     },
     {
@@ -16715,7 +16879,7 @@
       "title": "The Scarce Asset in Meat-AMR Surveillance Is Evidence, Not Genomes",
       "url": "posts/2026-07-01-slaughterhouse-and-retail-meat-amr-genomic-monitoring-becomes-a-one-health-testing-bottleneck.html",
       "date": "2026-07-01",
-      "updated": "2026-07-01",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "healthcare",
@@ -16981,8 +17145,14 @@
           "source_urls": [],
           "resolve_by": "2026-12-31",
           "resolve_by_text": "December 31, 2026",
-          "state": "open",
-          "settlement": null
+          "state": "confirmed",
+          "settlement": {
+            "signal_id": "2026-07-01-slaughterhouse-and-retail-meat-amr-genomic-monitoring-becomes-a-one-health-testing-bottleneck:watch:45d31f211d5c",
+            "match": "December 31, 2026: an EU authority publishes its first post-application operating or accreditation procedure.",
+            "date": "2027-01-01",
+            "note": "Confirmed: after Commission Implementing Regulation (EU) 2025/179 became applicable on 2026-08-23, official EU reference-laboratory and EFSA authorities published publicly accessible post-application operational and accreditation-procedure documents explicitly citing and implementing Regulation (EU) 2025/179 well before the 2026-12-31 deadline. First, at EFSA's September 2–3, 2026 'Science Meets Policy: From Regulation to Practice – Turning WGS into Action for Foodborne Outbreak Investigation' conference (presentations hosted publicly on efsa.europa.eu under /2026-09/), EFSA and ECDC published 'The EFSA-ECDC One Health System and the Use of WGS Data' (dated 2 September 2026, reporting post-application system operations as of 26/08/2026 and 31/08/2026), which explicitly cites Implementing Regulation (EU) 2025/179 ('MANDATORY (SINCE 23 AUGUST 2026)') and sets out the operating EFSA WGS System submission workflow, four access-control gates, chain-of-custody stages, and mandatory three-part metadata schema (OUTBREAK, SAMPLING UNIT, SAMPLE); in parallel on September 2, 2026, the Inter-EURLs Working Group on Next Generation Sequencing (presented by Valeria Michelacci, EURL-VTEC / ISS, with slide content updated 27/08/2026) published 'Accreditation and inter-EURL working group guidelines,' explicitly citing Regulation (EU) 2025/179 and EN ISO/IEC 17025:2017 and specifying the three-tier laboratory accreditation scope, EN ISO 23418:2022 / EN ISO 16140-7 validation sample thresholds (>=25 strains per species, 100% repeatability/reproducibility, >=90–95% accuracy), and QC parameters. Second, providing an independently sufficient, formally versioned and publication-dated operational artifact, EURL-AMR (DTU National Food Institute) and the Inter-EURLs Working Group on NGS published Deliverable 1, Version 3 ('Overview of Conducted and Planned Proficiency Tests,' dated 07/12/2026 on Zenodo DOI 10.5281/zenodo.25234078, uploaded December 15, 2026), which explicitly cites Implementing Regulation (EU) 2025/179 (Section 5.4, p. 16) as establishing WGS as an official mandatory outbreak method and details operating FASTQ/FASTA proficiency-testing submission, EN ISO 17043 accredited evaluation, EN ISO 23418:2022 QC thresholds, and EFSA hashed allelic cgMLST pipeline procedures across the EU reference-laboratory network. (Pre-application Zenodo accreditation guidelines dated March 30, 2026 [record 19336455] and June 30 / July 24, 2026 [record 21535187] were excluded from triggering settlement because F-001 requires a post–August 23 document.)",
+            "source": "https://zenodo.org/records/25234078"
+          }
         },
         {
           "signal_id": "2026-07-01-slaughterhouse-and-retail-meat-amr-genomic-monitoring-becomes-a-one-health-testing-bottleneck:watch:be3fa5ac5fbb",
@@ -17041,6 +17211,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "Once whole-genome sequencing hardware scales, the binding One Health surveillance constraint shifts to upstream viable-isolate recovery (eroded by culture-independent diagnostics) and downstream evidentiary infrastructure: ISO/IEC 17025 accredited validation, harmonized epidemiological metadata, chain-of-custody submission workflows, and outbreak source attribution.",
+        "what_changed": "Confirmed both 2026 EU checkpoints: following Regulation (EU) 2025/179's on-time application on August 23, 2026, EFSA/ECDC and the Inter-EURLs Working Group on NGS published post-application operational submission and ISO/IEC 17025 accreditation procedures on September 2, 2026, followed on December 7, 2026 by EURL-AMR and the Inter-EURLs WG's versioned Deliverable 1 v3 proficiency-testing and cgMLST pipeline procedure (Zenodo DOI 10.5281/zenodo.25234078).",
+        "current_assessment": "EU implementation is tracking the Base scenario cleanly: administrative and technical validation rules are now publicly codified around three-tier accreditation scopes, three-table metadata submission, and EN ISO 23418 QC gates, shifting the next empirical test to U.S. NARMS/FoodNet isolate-recovery metrics and whether EU laboratories procure external validation/integration support or hit accreditation backlogs before mid-2028.",
+        "next_checkpoint": "2027-03-31 (FDA publication of a NARMS 2026–2030 strategic plan or dated replacement schedule under watch:be3fa5ac5fbb).",
+        "note": ""
       }
     },
     {
@@ -17092,7 +17272,7 @@
       "title": "AMR Wastewater Surveillance Has a Comparability Problem, Not a Sequencing Shortage",
       "url": "posts/2026-07-01-amr-wastewater-surveillance-becomes-a-qpcr-metagenomics-standardization-bottleneck.html",
       "date": "2026-07-01",
-      "updated": "2026-07-01",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "healthcare",
@@ -17267,8 +17447,14 @@
           "source_urls": [],
           "resolve_by": "2026-10-08",
           "resolve_by_text": "8 October 2026",
-          "state": "open",
-          "settlement": null
+          "state": "weakened",
+          "settlement": {
+            "signal_id": "2026-07-01-amr-wastewater-surveillance-becomes-a-qpcr-metagenomics-standardization-bottleneck:watch:669f40691943",
+            "match": "8 October 2026: EU-WISH publishes ring-trial results or a dated Article 17 implementation pathway.",
+            "date": "2027-01-01",
+            "note": "Weakened after post-October-25 official EU-WISH disclosures positively established that the 6-8 October 2026 Vienna International Workshop & Consortium Meeting yielded preliminary harmonisation frameworks and 2027 study plans rather than published ring-trial results or a dated Article 17 implementation pathway. At the 2026-10-25 review, the signal remained searched-but-not-found because EU-WISH's brief 13 October recap could not rule out an unposted workshop deliverable. Subsequent official project publications resolve what Vienna produced: (1) EU-WISH's November 2026 Public Newsletter ('Vienna Recap', posted 2026-11-20) reports that the WP7 inter-laboratory session produced a prioritised list of harmonisation steps, draft 'Minimum Common Requirements' for controls/metadata/QC/reporting, and 'initial elements for a ring trial or inter-laboratory study concept', with 'One or more pilot studies and ring trials [to] be designed and planned' over the extended 2027 project year; (2) the same newsletter's WP5/WP7 AMR summary and EU-WISH's 18 November 2026 World AMR Awareness Week update explicitly state that 2026 AMR outputs consisted of online webinars and hands-on laboratory training, while the main remaining AMR activity is a joint larger-scale pilot study with EU-JAMRAI 2 in 'spring and summer 2027' to test whether monitoring protocols are clear and workable 'ahead of any formal validation'; and (3) direct checks of eu-wish.eu/results (newest entry 2025-12-17) and eu-wish.eu/publications (seven 2026 papers, none reporting ring-trial datasets or a dated Article 17 schedule) locate neither forecasted output through year-end 2026. This directly matches the report's calibrated F-001/F-002 weakening criteria ('the October workshop yields only general recommendations'; 'Outputs remain training materials without common samples, quantitative comparability results or a publication date') while reserving broken for the later 2027-06-30 and 2027-12-31 checkpoints.",
+            "source": "https://www.eu-wish.eu/fileadmin/files/images/Newsletter/Public_newsletters/November2026_EU-WISH_Newsletter_Public.pdf"
+          }
         },
         {
           "signal_id": "2026-07-01-amr-wastewater-surveillance-becomes-a-qpcr-metagenomics-standardization-bottleneck:watch:86cc53bfd24a",
@@ -17327,6 +17513,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "AMR wastewater surveillance in Europe is gated not by sequencing or PCR hardware shortages, but by a sequential comparability and institutionalization bottleneck: adopting a binding UWWTD Article 17 methodology, qualifying laboratories through interlaboratory ring trials/EQA, securing recurring national budgets beyond research grants, and defining public-health response actions.",
+        "what_changed": "EU-WISH received a one-year EU4Health extension through late 2027, and its November 18 and November 20, 2026 post-Vienna workshop disclosures confirmed that WP7 reached only draft 'Minimum Common Requirements' and initial ring-trial concepts in October 2026—deferring ring-trial design and a joint EU-WISH / EU-JAMRAI 2 multi-country AMR wastewater and bathing-water pilot ('ahead of any formal validation') to spring and summer 2027. Meanwhile, the European Commission's overdue Article 17(3) implementing act (statutorily due July 2, 2026) still had not appeared in public EU channels by year-end 2026, though Slovenia convened a November 17, 2026 national EU-WISH meeting proposing a long-term National Programme for Wastewater Surveillance.",
+        "current_assessment": "The comparability-gate thesis holds and is tracking between the Base and Slower timelines: because formal interlaboratory AMR validation is still preceded by a spring/summer 2027 protocol-workability pilot and the Article 17 implementing act slipped past 2026 year-end, repeatable compliance procurement remains deferred toward 2028-2030.",
+        "next_checkpoint": "2027-06-30 (whether the overdue UWWTD Article 17(3) implementing act appears in EUR-Lex / Official Journal, followed by spring/summer 2027 EU-WISH / EU-JAMRAI 2 pilot execution and the 2027-12-31 interlaboratory ring-trial checkpoint).",
+        "note": ""
       }
     },
     {
@@ -17472,7 +17668,7 @@
       "title": "The Battery Boom’s Second Gate: Turning Fire Evidence Into Buildable Projects",
       "url": "posts/2026-06-23-the-battery-boom-s-fire-gate-is-becoming-a-documentation-market.html",
       "date": "2026-06-23",
-      "updated": "2026-06-23",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "energy",
@@ -18339,8 +18535,14 @@
           "source_urls": [],
           "resolve_by": "2026-12-31",
           "resolve_by_text": "December 31, 2026",
-          "state": "open",
-          "settlement": null
+          "state": "weakened",
+          "settlement": {
+            "signal_id": "2026-06-23-the-battery-boom-s-fire-gate-is-becoming-a-documentation-market:watch:bb096876ba2a",
+            "match": "December 31, 2026: Corby’s final order and any fire-driven change to layout, water or operating date.",
+            "date": "2027-01-01",
+            "note": "Weakened by verified official schedule slippage past the 2026-12-31 checkpoint amid unresolved fire-water containment and environmental recirculation issues: the California Energy Commission (CEC) did not issue a final order for the 300 MW / 1,200 MWh Corby Battery Energy Storage System Project (Opt-In Certification Docket 24-OPT-05, Solano County) by December 31, 2026, nor was the application withdrawn or denied. In a signed letter docketed on October 6, 2026 (TN 273050), CEC Executive Director Drew Bohan formally notified NextEra Energy Resources that 'significant new information is being added to the Corby Battery Energy Storage System Project Staff Assessment based on public and applicant comments that will require recirculation under California Code of Regulations, title 14, section 15088.5' for a mandatory 60-day comment period under Public Resources Code section 25545.7.6(b), vacating the prior November 18, 2026 Business Meeting decision target and setting recirculation, Updated Staff Assessment, and Business Meeting dates to 'to be determined.' A subsequent Executive Director letter on November 24, 2026 (TN 273780) confirmed the review timeline remained unset pending publication of the recirculated Staff Assessment sections, and inspection of all 1,296 docket filings through TN 274433 (December 21, 2026) plus the CEC project page ('Project Status: Under Review') confirms neither the recirculated assessment nor a final order was published in 2026. On the substantive fire-gate question, October 16, 2026 Applicant Data Request Response #8 (TN 273147) and October 20, 2026 opposition comments (TN 273158) document an active fire-water and site-layout dispute over CEC Water Resources Staff's proposed Condition of Certification WATER-5 (contemplating liners, berms, and sumps to prevent contaminated thermal-runaway firefighting runoff from infiltrating shallow groundwater), which the applicant contested by citing September 2026 confirmation from Dixon Fire Department that responders would follow a nonintervention burn-out strategy using water only for perimeter exposure control.",
+            "source": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=273050&DocumentContentId=120787"
+          }
         },
         {
           "signal_id": "2026-06-23-the-battery-boom-s-fire-gate-is-becoming-a-documentation-market:watch:adb10351f749",
@@ -18399,6 +18601,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "After developers secure cells, land, and grid equipment, battery storage faces a sequential conversion gate—turning fire testing, hazard-mitigation analysis, water-supply strategy, and first-responder acceptance into buildable permits—favoring standardized, reusable safety dossiers over bespoke project reconstructions.",
+        "what_changed": "Corby BESS (300 MW / 1,200 MWh, CEC Docket 24-OPT-05) missed its December 31, 2026 final-order checkpoint: on October 6, 2026 (TN 273050), the CEC vacated the November 2026 decision target to require a 60-day CEQA Staff Assessment recirculation with new dates 'to be determined' (still unpublished as of December 31, 2026), while October 2026 filings (TN 273147, TN 273158) revealed an active dispute over proposed Condition WATER-5 requiring liners, berms, and sumps for thermal-runaway fire-water runoff versus Dixon Fire Department's confirmed burn-out strategy.",
+        "current_assessment": "The year-end Corby final-order signal weakened on timing without project withdrawal, tracking the report's Base scenario ('condition-heavy decision after schedule slippage') and directly demonstrating how site-specific fire-water and groundwater-protection disputes extend California's opt-in review well beyond the nominal 270-day post-completeness clock.",
+        "next_checkpoint": "2027-06-30 (Seahawk BESS completeness decision under watch:adb10351f749 and California SB 283 BESS siting code-adoption review text under watch:d72d7cf71a8e).",
+        "note": ""
       }
     },
     {
@@ -18407,7 +18619,7 @@
       "title": "Offshore Wind’s Real Test Is a Repeatable Maritime Construction Sequence",
       "url": "posts/2026-06-23-offshore-wind-s-hidden-gate-is-the-maritime-construction-calendar.html",
       "date": "2026-06-23",
-      "updated": "2026-06-23",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "energy",
@@ -18494,8 +18706,14 @@
           "source_urls": [],
           "resolve_by": "2026-09-30",
           "resolve_by_text": "September 30, 2026",
-          "state": "open",
-          "settlement": null
+          "state": "weakened",
+          "settlement": {
+            "signal_id": "2026-06-23-offshore-wind-s-hidden-gate-is-the-maritime-construction-calendar:watch:8294d0172e60",
+            "match": "September 30, 2026 | Empire Wind confirms its first turbine installed by the Maersk Viridis spread.",
+            "date": "2027-01-01",
+            "note": "Resolves from searched-but-not-found to weakened (event_date null) following Equinor's post-cutoff October 28, 2026 Q3 2026 financial results disclosures and year-end developer construction records. On Equinor's October 28, 2026 Q3 analyst call, CFO Torgrim Reitan reported that the 810-MW Empire Wind 1 project had reached ~80% completion (all 54 monopile foundations, offshore substation, and major subsea cabling completed) but positively confirmed that zero turbines had been installed: 'Most of the remaining project scope relates to offshore turbine installation, which is expected to start next year [2027]. This is a bit later than planned, with first power during the first half of 2027' (noting in Q&A an intent to begin topside/turbine installation around or just after Christmas, while keeping total CapEx, 2027 ITC recognition, and 2027 commercial operation intact). Maritime trade reporting from Equinor's October 28 media briefing established the exact bottleneck: although Singapore-built WTIV Maersk Viridis arrived off Pascagoula, Mississippi in August 2026 for sea trials and feeder-docking crew training, U.S. shipbuilding delays on the Jones Act-compliant feeder tugs and barges required to ferry components from South Brooklyn Marine Terminal held up the campaign. Empire Wind's October 30 and November 30, 2026 Empire Energizer updates and December 10, 2026 EW1 Cable Installation Notice document no turbine installation through year-end. Under calibrated F-002 ('What would weaken: No turbine installed by the end of 2026', versus 'What would break: Loss of the Maersk Viridis spread, another binding federal suspension, or an official commercial-operation date later than 2027'), this settles as weakened.",
+            "source": "https://www.fool.com/earnings/call-transcripts/2026/10/28/equinor-eqnr-q3-2026-earnings-call-transcript/"
+          }
         },
         {
           "signal_id": "2026-06-23-offshore-wind-s-hidden-gate-is-the-maritime-construction-calendar:watch:d0fab2de2795",
@@ -18567,6 +18785,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "For U.S. offshore wind projects that survive upstream policy and financing risk, the operational constraint is synchronizing an entire Jones Act-compliant maritime installation spread—WTIV, U.S.-built feeder barges and tugs, marshaling port, subsea cabling, and weather windows—and proving repeatable multi-project utilization across successive campaigns.",
+        "what_changed": "Empire Wind's September 30, 2026 first-turbine checkpoint resolved from open to weakened after Equinor disclosed in its October 28, 2026 Q3 results call that although Empire Wind 1 is ~80% complete (all 54 foundations, offshore substation, and major cables installed) and foreign WTIV Maersk Viridis arrived off Mississippi in August 2026 for sea trials and crew training, U.S. shipbuilding delays on the Jones Act-compliant feeder tugs and barges pushed offshore turbine installation into 2027 and first power into H1 2027. Developer updates through December 2026 confirmed zero turbines installed in 2026 while South Brooklyn Marine Terminal opened its O&M base in November.",
+        "current_assessment": "Although the September 30 first-turbine timing forecast missed, the causal reason is a textbook confirmation of the article's spread-synchronization mechanism: a next-generation WTIV and staged turbine components in Brooklyn were still held offshore because delayed domestic feeder tugs and barges prevented the full legal spread from operating. Equinor maintains its 2027 commercial-operation target and CapEx/ITC guidance.",
+        "next_checkpoint": "2027-03-31 (Dominion completion of CVOW's offshore construction campaign, watch signal d0fab2de2795), followed by 2027-06-30 (Charybdis successor charter or non-wind deployment, watch signal 34b0cead6456) and 2027-12-31 (Empire Wind commercial operation, watch signal d4cd152308c5, and Acadia European mobilization, watch signal 6ad8c314ac6d).",
+        "note": ""
       }
     },
     {
@@ -18575,7 +18803,7 @@
       "title": "Cancer’s Radioisotope Bottleneck Has Moved Downstream",
       "url": "posts/2026-06-23-cancer-s-next-supply-chain-is-a-radioisotope-clock.html",
       "date": "2026-06-23",
-      "updated": "2026-06-23",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "healthcare",
@@ -19017,8 +19245,14 @@
           "source_urls": [],
           "resolve_by": "2026-09-30",
           "resolve_by_text": "September 30, 2026",
-          "state": "open",
-          "settlement": null
+          "state": "weakened",
+          "settlement": {
+            "signal_id": "2026-06-23-cancer-s-next-supply-chain-is-a-radioisotope-clock:watch:18cae25b2c2d",
+            "match": "September 30, 2026: Nusano completes or delays its full-LINAC beam-to-target demonstration.",
+            "date": "2027-01-01",
+            "note": "Resolves from searched-but-not-found to weakened (event_date 2026-12-08) based on official Q4 2026 Nusano disclosures establishing both a post-September schedule delay and subsequent completion of full-LINAC beam-to-target isotope production. Evaluated against calibrated F-001 ('Leading observable: A September 2026 announcement that the beam traversed the full LINAC and struck a production target'; 'What would weaken: The September demonstration is delayed, performed below planned system scope or does not produce a usable target irradiation'), a delay branch is scored as weakened rather than relabeled as on-time confirmation. In November 2026, Nusano updated its official June milestone page ('Post updated November 2026 to reflect current timelines'), striking out 'September 2026' in HTML and revising the full-LINAC beam-to-target demonstration to 'November 2026'. On November 20, 2026 (published November 24), Nusano accelerated a deuteron beam the full length of its 70-foot linear accelerator at West Valley City, Utah; then on December 8, 2026 (published December 14), Nusano irradiated an enriched zinc-70 target with a deuteron beam to produce copper-67, followed on December 9 by an alpha-beam irradiation of a bismuth-209 target producing astatine-211. Completing full-LINAC beam-to-target isotope production 69 days after the 2026-09-30 checkpoint satisfies the technical demonstration while triggering F-001's explicit delay-weakening rule.",
+            "source": "https://nusano.com/beam-on-target-milestone/"
+          }
         },
         {
           "signal_id": "2026-06-23-cancer-s-next-supply-chain-is-a-radioisotope-clock:watch:b8cd9b71d30c",
@@ -19030,8 +19264,14 @@
           "source_urls": [],
           "resolve_by": "2026-12-31",
           "resolve_by_text": "December 31, 2026",
-          "state": "open",
-          "settlement": null
+          "state": "broken",
+          "settlement": {
+            "signal_id": "2026-06-23-cancer-s-next-supply-chain-is-a-radioisotope-clock:watch:b8cd9b71d30c",
+            "match": "December 31, 2026: Nusano validates its production platform or resets the commissioning schedule.",
+            "date": "2027-01-01",
+            "note": "Broken at the 2026-12-31 checkpoint under calibrated F-001's explicit breaking rule ('Nusano will publicly report validation of its full isotope-production platform by December 31, 2026'; 'Settlement event or threshold: A dated Nusano record stating that accelerated particles were steered through the LINAC into a target bay and that the full production platform was validated by December 31, 2026'; 'What would break: December 31, 2026 passes without full-platform validation, or Nusano formally moves the milestone into 2027'). Directly opened Nusano primary records establish both prongs of F-001's break threshold: (1) in its November 2026 update to beam-on-target-milestone/, Nusano explicitly struck out 'December 2026' in HTML and moved the third and final commissioning milestone—'Nusano will send a beam through the LINAC and use magnets to steer accelerated particles to a target in a target bay, validating the full production platform'—to 'Q1 2027'; and (2) in both its November 24, 2026 full-length beam post and its December 14, 2026 Cu-67/At-211 press release, Nusano confirmed that installation and commissioning of remaining beamlines, hot cells, and chemistry laboratories inside its 190,000-square-foot West Valley City facility remained ongoing ahead of targeted customer sample production in mid-2027, with December 31, 2026 passing without full-platform validation. Under CSG conventions, a formal schedule reset into 2027 satisfies the adverse 'resets the commissioning schedule' branch of the public watch item and settles F-001 as broken rather than confirmed or extended; event_date is null because full-platform validation did not occur and the exact day of the November 2026 roadmap edit is undated.",
+            "source": "https://nusano.com/beam-on-target-milestone/"
+          }
         },
         {
           "signal_id": "2026-06-23-cancer-s-next-supply-chain-is-a-radioisotope-clock:watch:0e4b83d71074",
@@ -19090,6 +19330,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "While commercial Lu-177 has reached scaled operation, actinium-225 and next-generation therapeutic radioisotopes remain governed by a downstream sequential clock—where nominal accelerator or source capacity expands ahead of full-facility commissioning, radiochemical separation, cGMP qualification, DMF/LOA referenceability, and time-critical dose delivery.",
+        "what_changed": "Both 2026 Nusano accelerator checkpoints resolved behind schedule in Q4 2026. First, Nusano's September 30 full-LINAC beam-to-target milestone weakened on timing but succeeded technically ~10 weeks late: after accelerating a deuteron beam the full length of its 70-foot West Valley City LINAC on November 20, Nusano irradiated enriched zinc-70 (deuteron beam) on December 8 to produce copper-67 and bismuth-209 (alpha beam) on December 9 to produce astatine-211. Second, Nusano's December 31 full production-platform validation forecast broke on schedule: Nusano formally revised its magnet-steered target-bay validation milestone from December 2026 to Q1 2027 and reported on December 14 that remaining beamlines, hot cells, and chemistry laboratories are still undergoing installation and commissioning ahead of mid-2027 customer sample production.",
+        "current_assessment": "Nusano's Q4 2026 progress validates its core multi-ion accelerator physics while activating the report's supply-delay branch: hardware beam milestones continue to precede full hot-cell/chemistry commissioning and customer qualification by quarters to years, reinforcing the forecast that transparent, multi-supplier cGMP Ac-225 procurement will not materialize before 2029.",
+        "next_checkpoint": "2027-12-31 (ACTION-1 Phase 3 Ac-225 trial primary completion or post-2027 deferral, watch signal 0e4b83d71074; monitor Nusano's rescheduled Q1 2027 target-bay validation and mid-2027 customer sample start as leading indicators for 2028/2030 multi-supplier procurement).",
+        "note": ""
       }
     },
     {
@@ -20357,7 +20607,7 @@
       "title": "AI Power Has Entered a Second Queue",
       "url": "posts/2026-06-21-the-ai-power-trade-is-becoming-a-turbine-slot-trade.html",
       "date": "2026-06-21",
-      "updated": "2026-06-21",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "ai-infra",
@@ -20646,8 +20896,14 @@
           ],
           "resolve_by": "2026-12-31",
           "resolve_by_text": "December 31, 2026",
-          "state": "open",
-          "settlement": null
+          "state": "weakened",
+          "settlement": {
+            "signal_id": "2026-06-21-the-ai-power-trade-is-becoming-a-turbine-slot-trade:watch:6d4d58553a21",
+            "match": "Kilby FID. As of June 26, 2026, Chevron still targeted a formal decision by December 31, 2026. Board approval, financing, material permits and notice to proceed would confirm progress",
+            "date": "2027-01-01",
+            "note": "Weakened at the 2026-12-31 checkpoint: Project Kilby cleared a major material permitting gate in December 2026 and began preliminary site earthworks, partially advancing the progress markers named in the watch signal, but positively missed Chevron's year-end 2026 target for a formal board-approved final investment decision (FID). In an October 1, 2026 interview with Semafor following Texas Governor Greg Abbott's September 21, 2026 pause on new data-center environmental permits, Chevron Vice President for Power Solutions Daniel Droog stated that 'the permitting and regulatory side has caused some slowdown or potential delay in the system' and that Kilby's FID—originally expected by end-2026—could slip into 2027 while keeping 2028 first power in view. On December 3, 2026, Oil & Gas Journal reported from Chevron's 2027 capital-spending announcement that Chevron's power-business investment remained in the U.S. upstream budget and 'is expected to shift to affiliate capex in 2027, subject to final commercial agreements' for the 50/50 Energy Forge One LLC venture with Joulent (Engine No. 1's power spinout, backed by National Grid Ventures' $1.75 billion equity investment). On December 16, 2026, Texas Commission on Environmental Quality (TCEQ) commissioners voted to approve Energy Forge One LLC's air permits for the 2.67 GW Reeves County plant (Air Quality Permit No. 181895, PSDTX1684, and GHGPSDTX260) and rejected contested-case hearing requests; upon approval, Droog stated that the vote 'represents an important milestone as we advance toward a final investment decision,' positively confirming FID had not yet occurred. No subsequent FID, full project-finance close, or full EPC notice to proceed appeared on Kilby's official newsroom or in SEC filings through 2026-12-31, and Chevron gave no concrete YYYY-MM-DD revised FID date in 2027. (Note on calibration mapping: under the underlying report's strict F-002 cutoff requiring a binding FID announcement by 2026-12-31, the deadline passed without formal FID; against the public watch signal's four-part progress bundle—board approval, financing, material permits, and notice to proceed—securing TCEQ air permits alongside confirmed FID slippage into 2027 supports 'weakened' rather than cancellation.)",
+            "source": "https://www.texasconstructionhub.com/stories/chevron-kilby-microsoft-pecos-air-permits-approved"
+          }
         },
         {
           "signal_id": "2026-06-21-the-ai-power-trade-is-becoming-a-turbine-slot-trade:watch:9925d2c73923",
@@ -20715,6 +20971,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "Bypassing grid interconnection queues with behind-the-meter gas generation moves AI data-center developers into a second queue—dated large-frame gas-turbine production slots—while downstream permitting, commercial financing, EPC execution, and commissioning still govern whether reserved machines convert into on-time power.",
+        "what_changed": "At the December 31, 2026 Project Kilby checkpoint, Chevron and JV partner Joulent (Engine No. 1's power spinout, backed by National Grid Ventures' $1.75 billion equity investment) secured TCEQ air permits (Permit Nos. 181895, PSDTX1684, and GHGPSDTX260) on December 16, 2026 for the 2.67 GW Reeves County plant serving Microsoft and began early earthworks, but missed their year-end 2026 formal FID target after autumn 2026 Texas data-center permitting friction and pending final commercial agreements shifted FID and affiliate capex transition into 2027.",
+        "current_assessment": "The Kilby FID watch signal weakened on schedule timing, which paradoxically reinforces the column's sequential-constraint argument: even with pre-reserved GE Vernova 7HA turbines, Permian gas, and a 20-year Microsoft agreement, state permitting and commercial structuring delayed formal FID past end-2026 while sponsors maintained a 2028 first-power target.",
+        "next_checkpoint": "2027-06-30 (check whether at least two major turbine OEMs still quote standard large-frame delivery >=36 months under watch:0ef4da0dce84, alongside monitoring 2027 Kilby FID completion).",
+        "note": ""
       }
     },
     {
@@ -20852,7 +21118,7 @@
       "title": "The Jet-Fuel Mandate Runs Through a Restaurant's Back Door",
       "url": "posts/2026-06-07-the-jet-fuel-mandate-runs-through-a-restaurant-s-back-door.html",
       "date": "2026-06-07",
-      "updated": "2026-10-24",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "aviation",
@@ -21028,8 +21294,14 @@
           ],
           "resolve_by": "2026-12-31",
           "resolve_by_text": "December 31, 2026",
-          "state": "open",
-          "settlement": null
+          "state": "weakened",
+          "settlement": {
+            "signal_id": "2026-06-07-the-jet-fuel-mandate-runs-through-a-restaurant-s-back-door:watch:0a3131e64ed3",
+            "match": "By December 31, 2026: a dated full-close announcement tests LanzaJet's financing schedule; silence leaves it unresolved. Company expectation.",
+            "date": "2027-01-01",
+            "note": "Weakened at the December 31, 2026 checkpoint: LanzaJet published no standalone full-close press release, but co-party and controlling warrant-holder LanzaTech Global, Inc. (NASDAQ: LNZA) filed a decisive SEC Form 8-K on December 29, 2026 documenting a partial/split outcome—closing the second $10,000,000 FSI senior-secured-note tranche on December 21, 2026 (reaching $20,000,000 funded by FSI) while deferring the remaining $5,000,000 LanzaTech-backstopped tranche into January 15-19, 2027 under a waived closing condition. LanzaJet's baseline October 15, 2026 press release announced 'fully committed new financing of at least $20 million' with a first close on October 14 and 'expected to close in full by December 2026.' LanzaTech's October 20, 2026 Form 8-K revealed the definitive FSI Secured Note Purchase Agreement (up to $25,000,000 Senior Secured Notes): $10,000,000 funded by Future Solution Investments LLC (FSI) on October 14 (Tranche 1); $10,000,000 committed by FSI for Tranche 2 originally due on or before December 1, 2026; plus up to $5,000,000 purchasable at Tranche 2 by third parties or LanzaTech (which agreed at Tranche 1 to purchase to the extent not otherwise funded). Per LanzaTech's December 29, 2026 Form 8-K, the FSI NPA was amended effective December 1, 2026 to extend Tranche 2 to December 21, 2026; on December 21 ('a second closing in connection with the Transactions'), FSI funded its second $10,000,000 (bringing FSI's total to $20,000,000 and satisfying the $20M threshold for LanzaTech's unreduced 66.67% Class Y Warrant), and additional minority lenders exchanged Freedom Pines Fuels debt for warrants. However, zero notes from the $5,000,000 tranche were issued on December 21; instead, 'as an inducement to FSI to waive a condition to its purchase', LanzaTech executed a December 21, 2026 Funding Letter Agreement pushing the $5,000,000 third-party raise deadline to January 15, 2027 and LanzaTech's mandatory backstop funding date to on or before January 19, 2027.",
+            "source": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026081419/amci-20261221.htm"
+          }
         },
         {
           "signal_id": "2026-06-07-the-jet-fuel-mandate-runs-through-a-restaurant-s-back-door:watch:2b51628c96e6",
@@ -21067,6 +21339,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "SAF mandates test the entire qualified-supply chain—authentic waste-oil collection, pretreatment, refinery allocation vs renewable diesel, and capital execution—rather than creating a single universal feedstock-collection bottleneck, leaving Europe heavily reliant on imported lipid networks while non-lipid ATJ/e-SAF alternatives still face commercial ramp gates.",
+        "what_changed": "Although LanzaJet issued no year-end press release on its Freedom Pines Fuels financing, LanzaTech Global, Inc. (NASDAQ: LNZA) disclosed in a December 29, 2026 SEC Form 8-K that LanzaJet closed Tranche 2 of its senior secured note recapitalization on December 21, 2026—receiving the second $10 million from Future Solution Investments LLC ($20 million total funded by FSI at prime + 2.25% with a 7% prime floor and 1.20x-1.30x minimum return multiples, satisfying the threshold for LanzaTech's 66.67% Class Y Warrant)—only after extending the Tranche 2 deadline from December 1 to December 21 and signing a December 21 Funding Letter Agreement (to induce FSI to waive a closing condition) that pushed the remaining $5 million backstopped tranche out to January 15-19, 2027, while LNZA's 105%-of-spot warrant exercise price dropped from $5.754 (October 14) to $1.722 (December 21).",
+        "current_assessment": "Reinforces the article's multi-gate diagnosis: Freedom Pines secured $20 million of year-end senior secured ramp liquidity (with $5 million more backstopped for mid-January 2027), keeping commercial-scale ethanol-to-jet alive, but the high-cost senior-lien recapitalization and closing-condition waiver underscore that non-lipid SAF challengers remain constrained by plant ramp and financing economics rather than poised to rapidly displace lipid procurement.",
+        "next_checkpoint": "2027-01-19 (settlement of LanzaJet's $5 million third-party/LanzaTech backstop under the Funding Letter Agreement), followed by 2027-12-31 (EASA 2026 ReFuelEU feedstock-origin data, Vietnam UCO consignments, and Freedom Pines / ERA ONE repeat commercial deliveries).",
+        "note": ""
       }
     },
     {
@@ -21075,7 +21357,7 @@
       "title": "Post-quantum migration needs an owner, not just an algorithm",
       "url": "posts/2026-06-07-post-quantum-migration-needs-an-owner-not-just-an-algorithm.html",
       "date": "2026-06-07",
-      "updated": "2026-10-24",
+      "updated": "2027-01-01",
       "category": "Report",
       "sector": {
         "key": "industrial-software",
@@ -21237,8 +21519,14 @@
           ],
           "resolve_by": "2026-12-31",
           "resolve_by_text": "December 31, 2026",
-          "state": "open",
-          "settlement": null
+          "state": "broken",
+          "settlement": {
+            "signal_id": "2026-06-07-post-quantum-migration-needs-an-owner-not-just-an-algorithm:watch:0a39595161fc",
+            "match": "By December 31, 2026; base October 24, 2026: a low-confidence forecast that the FAR Council publishes the contractor PQC/FIPS proposal directed by section 6(c). Settle on an actual proposal through the official publication index, rather than an agenda entry.",
+            "date": "2027-01-01",
+            "note": "Broken at the December 31, 2026 window end under calibrated forecast F-002 ('Actual Federal Register proposal incorporating the specified December 31, 2030 compliance requirement. An agenda entry alone is insufficient. Absence by the window end falsifies this publication forecast'). Executive Order 14412 ('Securing the Nation Against Advanced Cryptographic Attacks', signed June 22, 2026, published June 25, 2026 at 91 FR 38483) Section 6(c) directed the FAR Council, in consultation with DHS/CISA and NIST, to publish a proposed FAR rule within 180 days (December 19, 2026) requiring covered contractors to comply by December 31, 2030 with NIST FIPS incorporating PQC-compliant algorithms. Direct post-checkpoint verification on 2027-01-01 across both authoritative federal publication registers positively establishes non-publication through December 31, 2026: (1) Acquisition.gov's official FAR comment-publication index (https://www.acquisition.gov/requesting_comments) lists only four open 'Revolutionary FAR Overhaul' cases published September 18, 2026 (FAR Cases 2026-003, 2026-006, 2026-010, 2026-011) and earlier closed cases from June 23, 2026, February 17, 2026, and 2025, with zero PQC, FIPS, or E.O. 14412 proposals; and (2) exhaustive Federal Register API queries covering 100% of 48 CFR Proposed Rules published from 2026-06-22 through 2026-12-31 returned exactly 13 documents total (eight FAR Overhaul rules implementing E.O. 14275, three DoD DFARS rules, and two GSA GSAR E.O. 14275 rules) and zero documents across the entire Federal Register mentioning Executive Order 14412 after its June 25, 2026 publication.",
+            "source": "https://www.acquisition.gov/requesting_comments"
+          }
         },
         {
           "signal_id": "2026-06-07-post-quantum-migration-needs-an-owner-not-just-an-algorithm:watch:e1aeffef2577",
@@ -21289,6 +21577,16 @@
         "status": "explicit_bullets",
         "source_heading": "What to watch",
         "unpublished_candidate_count": 0
+      },
+      "post_update": {
+        "updated_at": "2027-01-01",
+        "update_kind": "substantive_checkpoint_review",
+        "is_substantive": true,
+        "original_thesis": "While browsers and cloud operators push bounded post-quantum protection automatically, mixed enterprise estates face an ownership-and-integration handoff constraint—connecting cryptographic findings to accountable service owners, compatible verifiers, and maintained change records—rather than a standalone scanner-list shortage.",
+        "what_changed": "Two year-end federal milestones diverged sharply. First, the FAR Council missed Executive Order 14412 Section 6(c)'s 180-day directive (December 19, 2026) and the article's December 31, 2026 checkpoint, publishing zero PQC contractor proposed rules in the Federal Register or on Acquisition.gov while prioritizing E.O. 14275 'Revolutionary FAR Overhaul' rulemakings (eight FAR Council and two GSAR E.O. 14275 proposed rules among thirteen Title 48 proposals since June 22). Second, on December 30, 2026—two months after publishing NIST IR 8547 (October 27, 2026)—NIST, ODNI, ONCD, NSA, and CISA issued a joint PQC statement and NIST abruptly accelerated its algorithm transition timelines (citing both quantum-computing progress and newly disclosed cryptanalytic advances): immediately deprecating <384-bit ECC (including P-256 and Ed25519) and disallowing them after December 31, 2027, deprecating RSA and >=P-384 ECC after December 31, 2028, and targeting general disallowance of quantum-vulnerable public-key algorithms after December 31, 2032.",
+        "current_assessment": "The article's low-confidence FAR rulemaking forecast broke on schedule, but its core operational thesis just became far more urgent: NIST's December 30, 2026 immediate deprecation and end-2027 disallowance of P-256 and Ed25519 pull enterprise signature, certificate, and verifier migration forward by years even without a FAR clause, magnifying the compatibility and service-owner handoff bottleneck.",
+        "next_checkpoint": "2027-03-15 (scheduled public TLS 100-day maximum certificate validity ceiling) and 2027-03-31 (CISA/NIST minimum-CBOM guidance call under E.O. 14412 Section 5(d)).",
+        "note": ""
       }
     },
     {

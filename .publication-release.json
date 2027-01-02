@@ -700,7 +700,7 @@
         "deployed_post_sha256": "1fddd8740e9fcb37006e44d072a83c428c85b7e95b985956f1cd0c98c86bfb24",
         "public_content": "unchanged-since-deployment"
       },
-      "post_sha256": "68d79cf1eebc2454d2b0a3d10d42687f4fd7d16b75dfb1049b5395d08fbca8b4",
+      "post_sha256": "26dd1e7e7a7b056cde7b3c61d63ccd3a17eef4ce21dc0b587996cb561d5dfc14",
       "profile": "legacy-deployed-v1",
       "report_sha256": "48adb8103b586d909ccd8157574f1a79dc4b2791af234d1f90cb6b0f66a4e3e3",
       "slug": "2026-07-24-quantum-computing-s-next-commercial-layer-is-acceptance-evidence"
@@ -755,7 +755,7 @@
         "deployed_post_sha256": "81ce6d11fd5b17a5e78c7be3488e10eee3f9d737773c16b170adf9eaeb93520d",
         "public_content": "unchanged-since-deployment"
       },
-      "post_sha256": "87977d03ecdcc068150ce95c831c26c4c9782ac6358d1c8d189405a766019a84",
+      "post_sha256": "525be59d7232199b200a0f8588f230ea18682138e0922d9a8e7d9a27dbabe3b5",
       "profile": "legacy-deployed-v1",
       "report_sha256": "6d86defb5597e3de6fc99b226abc3cc5e52a1df89782c3d017e8d2c0484fb329",
       "slug": "2026-07-14-psychedelic-treatment-scales-through-synchronized-blocks"
@@ -777,7 +777,7 @@
         "deployed_post_sha256": "3f10a5bcea41e2ba9afd7f5e276bfcd6e2b32f72d8dc5d3b9a38a5bf36410bd7",
         "public_content": "unchanged-since-deployment"
       },
-      "post_sha256": "aef1bf249cb2f5a5f939858609cd3177e7d38ee38aabe22511156d6e178569a4",
+      "post_sha256": "747db45e7644a0163e5bdbaeffd1f71ccea87e56b440e983a36f968f3eab3af0",
       "profile": "legacy-deployed-v1",
       "report_sha256": "3ab94464bc26338115c50ec6dcbe7abc2a0acdc2c2af9c3e7820c8926ad942bd",
       "slug": "2026-07-14-the-real-bottleneck-in-psychedelic-services-is-protected-supervisor-time"
@@ -810,7 +810,7 @@
         "deployed_post_sha256": "22486a993855e21b9687baf749308d68d35298226a30084797345d9b9cee1350",
         "public_content": "unchanged-since-deployment"
       },
-      "post_sha256": "22cbf86ff6d9c6b5c18fa198f29e8e8cd7e1f99eab7ac1783035fff025847aca",
+      "post_sha256": "5fc0fc4c3f29e56a190feeffebe4bcf6f26f42b60aae86ebb3c63187e7d8ef4c",
       "profile": "legacy-deployed-v1",
       "report_sha256": "85237fd108bd850a6d1cdb1435010a8edb61242aca296f5d0aed7caa2ce759e8",
       "slug": "2026-07-14-genomic-screening-is-turning-into-a-scheduling-problem"
@@ -832,7 +832,7 @@
         "deployed_post_sha256": "8a32abca9590b6fe8a08c4e327487c9ca066f263688384dbf37127342d1ed8f8",
         "public_content": "text-unchanged-photo-revalidated"
       },
-      "post_sha256": "dd2286fff137d75ebc2162ae2d6d8d2eabac372134d171cde86474ff77211b7a",
+      "post_sha256": "0ab141961d443ed1e46c47e68ee94dc9b1d9b81efc7dfcf97f5f2f4397d0649e",
       "profile": "legacy-deployed-v1",
       "report_sha256": "7d1fe2e7abaf0fb9071a9bd4c4bf55c7d9ff1275a7a19db7ed85ccaf6a94adc4",
       "slug": "2026-07-03-isr-groundwater-restoration-and-class-iii-wellfield-monitoring-as-uranium-mine-ramp-gate"
@@ -898,7 +898,7 @@
         "deployed_post_sha256": "516d704242202ab93223c751ac6e88f49271eb95b61dfc432683f5ba2c3eb5bd",
         "public_content": "unchanged-since-deployment"
       },
-      "post_sha256": "a17707743ebc1603ed5f4e13b5a8f0b5ac2432f43ada9a4966a0ce324359fe38",
+      "post_sha256": "99dc671b89294fcb789956d7abd61d40b893a72991075d16362293e758fc6f20",
       "profile": "legacy-deployed-v1",
       "report_sha256": "374f49eb5abf3e90151f683d02fe2521a578828440b82f8495fac05f4c806147",
       "slug": "2026-07-03-fusion-materials-data-standards-and-qualification-database-as-hidden-infrastructure"
@@ -931,7 +931,7 @@
         "deployed_post_sha256": "3639fba6007393ee60fa2fbfec3ba1debed2535d00e9425e1e08bfa8e7207152",
         "public_content": "unchanged-since-deployment"
       },
-      "post_sha256": "ad9153c74ce1e14793aa8a12f6d9aac0817c82cad4952c751598d4c17fe3ce6c",
+      "post_sha256": "eb7e988a3796e9845c4799015e0fef96e5549841d1f480d70ba0ab402ad4c4d6",
       "profile": "legacy-deployed-v1",
       "report_sha256": "8a943a4e2465dd18a147899628bcd9d97b8c11c2d6cb15301afd48c41046ddf7",
       "slug": "2026-07-03-fusion-blanket-validation-slots-14-mev-neutron-source-breeder-prototypes-and-post-irradiation-evide"
@@ -942,7 +942,7 @@
         "deployed_post_sha256": "6190736528cece52468e55708d82606b99d29d6077af0be185a5fc5ab417d809",
         "public_content": "text-unchanged-photo-revalidated"
       },
-      "post_sha256": "9e26973f135a33dbf216525586531495c0273a6743b480963273eb4d98ec0976",
+      "post_sha256": "c910c8bfa84df177eb8c9de3a4c5f16254a1b065851cf21e27a76f0f0085ee19",
       "profile": "legacy-deployed-v1",
       "report_sha256": "c218921c5ed08685d3ed480292e9bfe569dc8ed60875fadb27a9d779dc820df7",
       "slug": "2026-07-03-fluorine-chemistry-s-hidden-control-point"
@@ -964,7 +964,7 @@
         "deployed_post_sha256": "af513e51c725dd3d66e8433f1d54d08b94e6e1251f9fdee18c0534370413f5c8",
         "public_content": "unchanged-since-deployment"
       },
-      "post_sha256": "9087ab497c647d4892abcfb082d6d7484242743b033746d1d8bed0668e125c47",
+      "post_sha256": "4376fb00636f645f68bba16cb6f104cda5176a513cbb49ed47019a97d90e9663",
       "profile": "legacy-deployed-v1",
       "report_sha256": "00e9200be86b83a729fcac44f8834d30669521382854a02f10c43ef51ca93bbd",
       "slug": "2026-07-02-battery-gigafactory-wastewater-and-water-reuse-permits-become-a-manufacturing-constraint"
@@ -986,7 +986,7 @@
         "deployed_post_sha256": "21362b6295561f2ef0d0d836e05b2e341c501201d9de890f414c0a530af69ff6",
         "public_content": "text-unchanged-photo-revalidated"
       },
-      "post_sha256": "45931ac20da0395b6a45e7b3b7297efb993d54a069b50f8f84b664bcff0983f6",
+      "post_sha256": "a4508cd9eb60c0ec10fbc7cabcadd95577958011e357761f234115cee63054d5",
       "profile": "legacy-deployed-v1",
       "report_sha256": "06d9bd2b2a299face137f2b6d54ab7676d2ce1ff706afa14372f859b2933dd4c",
       "slug": "2026-07-02-rapid-ast-value-moves-from-instrument-hardware-to-stewardship-workflow-integration"
@@ -1041,7 +1041,7 @@
         "deployed_post_sha256": "1f421e39b0fc4278911e7ecc25d643cb18c5d5cf606a4e1f7f0e0776052abeb8",
         "public_content": "unchanged-since-deployment"
       },
-      "post_sha256": "5540d2d53c1036e885e42c2b790c3cbe605d2bedeab3ea98e3f878c86d119350",
+      "post_sha256": "c1e548fa2a9de711622608615bb22934455bdc5076f03fe6ec7ef4e9eba0f17d",
       "profile": "legacy-deployed-v1",
       "report_sha256": "b840c6b4f560c8523bddb0f4a37845fa799995534afd586eb08436b09cf58f19",
       "slug": "2026-07-02-source-diffusion-20260629-05-antibiotic-subscription-models-create"
@@ -1052,7 +1052,7 @@
         "deployed_post_sha256": "e13d0a8c33dc702f6836cea85b5752d448deadd71acb1fb87edbcdad9bfcd842",
         "public_content": "text-unchanged-photo-revalidated"
       },
-      "post_sha256": "83a71e74be051913cbfce42af0964c66aafe811fa4887441f4579c5a2f6bee65",
+      "post_sha256": "f85bb9159d1b192f01ddadf8256a36f9e60742bf58e4f55f34b96bcce392f131",
       "profile": "legacy-deployed-v1",
       "report_sha256": "7d870a464e991ea700c39fdf7a0d49fda7c43c7398e9b397decc9780b82537d1",
       "slug": "2026-07-01-slaughterhouse-and-retail-meat-amr-genomic-monitoring-becomes-a-one-health-testing-bottleneck"
@@ -1074,7 +1074,7 @@
         "deployed_post_sha256": "ed368a8ae35a837898bb28da06fc0f625a53dbf954ede0ce68c1999a300aed13",
         "public_content": "text-unchanged-photo-revalidated"
       },
-      "post_sha256": "85df3a501c15be8bac7f64bab89ee3acb90891e1750ac99ed81d4e4b73299780",
+      "post_sha256": "2a11a5a12dfc98cf3ea3e93431a3d304139c861f9eaf69ff3625f07ca746b04f",
       "profile": "legacy-deployed-v1",
       "report_sha256": "dc3859a3fa636754ada5225887e33825a758b3900dff26cd4aae5951c26c4eb3",
       "slug": "2026-07-01-amr-wastewater-surveillance-becomes-a-qpcr-metagenomics-standardization-bottleneck"
@@ -1096,7 +1096,7 @@
         "deployed_post_sha256": "e54ff291e5f80ac5582963867f3e6f5523de5cdd498d3d8f5d6d91dbe7922962",
         "public_content": "unchanged-since-deployment"
       },
-      "post_sha256": "9a4e51482083fa173a2491aee220695e02b1110b1227d15c45f85bfaa6d7aef4",
+      "post_sha256": "d448792efbdbe3ba0d9dd8c9e75b6ea6095f25de5c9b45dd742e32d454afbc70",
       "profile": "legacy-deployed-v1",
       "report_sha256": "10e2861f28535cc664ca38b2236ec362c4c14d430d0bea70505266b7549315c3",
       "slug": "2026-06-23-the-battery-boom-s-fire-gate-is-becoming-a-documentation-market"
@@ -1107,7 +1107,7 @@
         "deployed_post_sha256": "f7eaf859766e23bd28565709393a3092d1bd6530bd95c204aae2df890c0f5b69",
         "public_content": "unchanged-since-deployment"
       },
-      "post_sha256": "d3ded808473eea00b71babe121516c206052e83a9332c9a017965b01dd8ee464",
+      "post_sha256": "ef0962fb8cbf674c88ac061ea0ce8e60a1a61fe598d805aa5845e574735bd851",
       "profile": "legacy-deployed-v1",
       "report_sha256": "c353664068e76c33d02c9c2e33216decc3df7d416d120079d9699a79bb013561",
       "slug": "2026-06-23-offshore-wind-s-hidden-gate-is-the-maritime-construction-calendar"
@@ -1118,7 +1118,7 @@
         "deployed_post_sha256": "58c1c54316933de50ba03570cfc36a01befad60239365ee2ff61a8e5eeade2eb",
         "public_content": "text-unchanged-photo-revalidated"
       },
-      "post_sha256": "cd786d8e4b8137c8595eef6c50e97c19af7d052286a36d33ec4c3b9f3da347b8",
+      "post_sha256": "bd110388182d6172c68d74cfd950667ef3411bf6bffd81946067fc53619c5f8e",
       "profile": "legacy-deployed-v1",
       "report_sha256": "683cfe6faefe25d84e64eb9379db8edf211d5c78743ae1afac8125fc6de01588",
       "slug": "2026-06-23-cancer-s-next-supply-chain-is-a-radioisotope-clock"
@@ -1225,7 +1225,7 @@
         "deployed_post_sha256": "5bad392a3e572ca413c1ab0752bb9d766b0463e032d66f3117a15d843766640b",
         "public_content": "unchanged-since-deployment"
       },
-      "post_sha256": "0002e76a0d6de7843a1753812a72803faa8a12844442307f95fd84cc61ca6dea",
+      "post_sha256": "07985c14d63552841574e505b1e5ee00df1c8339488cac60d75dd52492e9dcbf",
       "profile": "legacy-deployed-v1",
       "report_sha256": "24d733a296d840dc100ce4883708934a22b3254a7290a8344cf71f613b9b06f4",
       "slug": "2026-06-21-the-ai-power-trade-is-becoming-a-turbine-slot-trade"
@@ -1302,17 +1302,17 @@
       ]
     },
     {
-      "post_sha256": "6a7883d3f5bca59bcfd664f6d0f5a0124778791281cfd66a8b28812bcd9df2e6",
+      "post_sha256": "e7683a6cb2de0a93d225d60995c1dc673d7b33e1743eeaae7ef7f45f69c9ec0e",
       "profile": "integrated-v1",
       "quality": {
         "blocking_issue_count": 0,
         "link_health_checked": true,
-        "post_sha256": "6a7883d3f5bca59bcfd664f6d0f5a0124778791281cfd66a8b28812bcd9df2e6",
+        "post_sha256": "e7683a6cb2de0a93d225d60995c1dc673d7b33e1743eeaae7ef7f45f69c9ec0e",
         "report_sha256": "280e4cba6e372448198b4f62da6afb990908da82041dc7b898ddab4c5bc55d34",
         "review_scope": "integrated-independent-source-review",
         "review_sha256": "01b30fd29b70c1615c0f79def009214d36aacaedae2c96b19f9e1dc856add64d",
         "status": "publishable",
-        "verification_binding_sha256": "5c62b45a80cbd116a3845acd8016873a48b5287b979d9fa643a5722076127196"
+        "verification_binding_sha256": "f5d1d5384220c9776036a615b74cb3e39f4ea650c31c32fc51e8e8e4a700c8fd"
       },
       "report_sha256": "280e4cba6e372448198b4f62da6afb990908da82041dc7b898ddab4c5bc55d34",
       "slug": "2026-06-07-the-jet-fuel-mandate-runs-through-a-restaurant-s-back-door",
@@ -1332,17 +1332,17 @@
       ]
     },
     {
-      "post_sha256": "73230bd8dc9c7de07850d25ccf8b6b1fd805c04e4dbf2872f6d362292b62c45c",
+      "post_sha256": "4716796c30b6be543688f4be1a0776e7abf9d0b46d641f95984a98152d7832c0",
       "profile": "integrated-v1",
       "quality": {
         "blocking_issue_count": 0,
         "link_health_checked": true,
-        "post_sha256": "73230bd8dc9c7de07850d25ccf8b6b1fd805c04e4dbf2872f6d362292b62c45c",
+        "post_sha256": "4716796c30b6be543688f4be1a0776e7abf9d0b46d641f95984a98152d7832c0",
         "report_sha256": "f867abcdcd1f6dce37f45d6f2a207046d2ed895b0e966899ab53517c12cfb9f1",
         "review_scope": "artifact-affected-claim-source-review",
         "review_sha256": "984626e1310bd6b1f069f55beaee47ff69d7095777d7a4ffe1e2d3b53b197cf0",
         "status": "publishable",
-        "verification_binding_sha256": "623b08833bf2e005ccd63a08c3fa599298be56f29186dde009cfd81a7dea405b"
+        "verification_binding_sha256": "640a766782c2b9f573d8d390003b4751cd528d44fe2cbdd60bfc12a34780ea00"
       },
       "report_sha256": "f867abcdcd1f6dce37f45d6f2a207046d2ed895b0e966899ab53517c12cfb9f1",
       "slug": "2026-06-07-post-quantum-migration-needs-an-owner-not-just-an-algorithm",
@@ -1634,63 +1634,63 @@
     "blog-data.json": "8526cb2577f1e389c3a500001fb949c5fd935b5051f7793ccab4f3d37e963d11",
     "disclaimer.html": "924749b2dcd25d390d1f978585c6f4adbcb7251de172047e7118b4809b0274a1",
     "favicon.svg": "ff343c676f889d1ddcb3b562bffa15cdb674a81ae8e4bd31c1d792b2dcd60ebd",
-    "feed.xml": "656d5ee3aab60c9b835989fadaeb90af936536849161ba46268d8cbcb98c1b7a",
+    "feed.xml": "ebe9a406f587941c31c55a2ca3a6832edb7ec5fed510399e0a786a983e378b02",
     "index.html": "d99ed041cc6864ce7fe2814113a662d11da2f92fccc9cad6565aaee3f390d5c6",
-    "ledger.html": "14b9fe529238dc93014752b05703a47a6d649cbf1183b95912f146fe8b9db3fb",
+    "ledger.html": "65a70f8d0d73498f109cd9baf2477c8fef5a6cef2eb9007b0e2e7be85053fac3",
     "patterns.html": "0efb9f6048091e7c33ba212c223acb829181d24bd5fc77528412afded83d67d4",
     "posts/2026-06-06-eu-sovereign-cloud-compliance-bottleneck.html": "6458852e197ccb7090819946727a49ca21eddbc4ef0ac416bb4fb095afa8b318",
     "posts/2026-06-07-cbam-verification-and-cleaner-production.html": "ddf9fe605aa0bc2217537e7ac1b95ea8ef598e2c87453b15e716d2123e4573d6",
     "posts/2026-06-07-glp-1-manufacturing-is-becoming-a-format-business.html": "011bb2aa9a6377efe580000fc9cbdc2fe263f52d155e97a8a8f55a5f6988043c",
-    "posts/2026-06-07-post-quantum-migration-needs-an-owner-not-just-an-algorithm.html": "73230bd8dc9c7de07850d25ccf8b6b1fd805c04e4dbf2872f6d362292b62c45c",
+    "posts/2026-06-07-post-quantum-migration-needs-an-owner-not-just-an-algorithm.html": "4716796c30b6be543688f4be1a0776e7abf9d0b46d641f95984a98152d7832c0",
     "posts/2026-06-07-the-customer-test-for-new-rare-earth-magnet-factories.html": "1a30bb4071609d68e88b078adc2d3e9e1f1f4e6d56850da61869094b043a9a3a",
-    "posts/2026-06-07-the-jet-fuel-mandate-runs-through-a-restaurant-s-back-door.html": "6a7883d3f5bca59bcfd664f6d0f5a0124778791281cfd66a8b28812bcd9df2e6",
+    "posts/2026-06-07-the-jet-fuel-mandate-runs-through-a-restaurant-s-back-door.html": "e7683a6cb2de0a93d225d60995c1dc673d7b33e1743eeaae7ef7f45f69c9ec0e",
     "posts/2026-06-07-the-product-behind-the-second-supplier.html": "dd33b04a345153c5fc7cf945804d31dd3408e16d41bc4a1c6c97a0252db46c5f",
     "posts/2026-06-21-the-ai-buildout-s-next-constraint-is-the-air-permit.html": "d3165a19d5a5e2f0ce3953fa39f933a6ea2c2f02955a868ec3bc6797f7337918",
-    "posts/2026-06-21-the-ai-power-trade-is-becoming-a-turbine-slot-trade.html": "0002e76a0d6de7843a1753812a72803faa8a12844442307f95fd84cc61ca6dea",
+    "posts/2026-06-21-the-ai-power-trade-is-becoming-a-turbine-slot-trade.html": "07985c14d63552841574e505b1e5ee00df1c8339488cac60d75dd52492e9dcbf",
     "posts/2026-06-21-the-grid-bottleneck-is-whether-the-model-survives-the-fault.html": "ed57f703d85b50d96fa979bf83adca880864b341798f40fc9626ed3d521fcd6a",
     "posts/2026-06-21-the-shell-bottleneck-starts-before-the-shell.html": "d0c59531f4b81d42a2425c3ff6cb6f9069663a80c21e4c6c257667fc059e43ee",
     "posts/2026-06-21-the-subsea-cable-bottleneck-is-who-can-repair-the-break.html": "bfaa0d96339f5fba0f24793cfdf051caa127b4c22c532a4d881c118046d56cde",
     "posts/2026-06-22-the-engine-shop-is-the-new-gate-on-airline-capacity.html": "22bfc4ae79727ef9d2e2500a1a98371c94d7c3572e4bebada2295ace28ce0b44",
     "posts/2026-06-22-the-hospital-capacity-bottleneck-hiding-in-a-bag-of-salt-water.html": "1bef8063d650e9da3f26630dde1e72706a5a90c468f2753a68b915fc64b51929",
-    "posts/2026-06-23-cancer-s-next-supply-chain-is-a-radioisotope-clock.html": "cd786d8e4b8137c8595eef6c50e97c19af7d052286a36d33ec4c3b9f3da347b8",
-    "posts/2026-06-23-offshore-wind-s-hidden-gate-is-the-maritime-construction-calendar.html": "d3ded808473eea00b71babe121516c206052e83a9332c9a017965b01dd8ee464",
-    "posts/2026-06-23-the-battery-boom-s-fire-gate-is-becoming-a-documentation-market.html": "9a4e51482083fa173a2491aee220695e02b1110b1227d15c45f85bfaa6d7aef4",
+    "posts/2026-06-23-cancer-s-next-supply-chain-is-a-radioisotope-clock.html": "bd110388182d6172c68d74cfd950667ef3411bf6bffd81946067fc53619c5f8e",
+    "posts/2026-06-23-offshore-wind-s-hidden-gate-is-the-maritime-construction-calendar.html": "ef0962fb8cbf674c88ac061ea0ce8e60a1a61fe598d805aa5845e574735bd851",
+    "posts/2026-06-23-the-battery-boom-s-fire-gate-is-becoming-a-documentation-market.html": "d448792efbdbe3ba0d9dd8c9e75b6ea6095f25de5c9b45dd742e32d454afbc70",
     "posts/2026-06-25-the-pfas-cleanup-clock-runs-through-carbon-kilns.html": "04578f2d080839d5867ca0085ebf5812fa6a4847da211e4ed1b0e95ab0887199",
-    "posts/2026-07-01-amr-wastewater-surveillance-becomes-a-qpcr-metagenomics-standardization-bottleneck.html": "85df3a501c15be8bac7f64bab89ee3acb90891e1750ac99ed81d4e4b73299780",
+    "posts/2026-07-01-amr-wastewater-surveillance-becomes-a-qpcr-metagenomics-standardization-bottleneck.html": "2a11a5a12dfc98cf3ea3e93431a3d304139c861f9eaf69ff3625f07ca746b04f",
     "posts/2026-07-01-hospital-wastewater-amr-surveillance-becomes-infection-control-workflow-infrastructure.html": "4fc59d6ff87e2bb3df688a6a88fbb596b9cdaa49cc16a9186d285b8d9f6d3001",
-    "posts/2026-07-01-slaughterhouse-and-retail-meat-amr-genomic-monitoring-becomes-a-one-health-testing-bottleneck.html": "83a71e74be051913cbfce42af0964c66aafe811fa4887441f4579c5a2f6bee65",
-    "posts/2026-07-02-battery-gigafactory-wastewater-and-water-reuse-permits-become-a-manufacturing-constraint.html": "9087ab497c647d4892abcfb082d6d7484242743b033746d1d8bed0668e125c47",
+    "posts/2026-07-01-slaughterhouse-and-retail-meat-amr-genomic-monitoring-becomes-a-one-health-testing-bottleneck.html": "f85bb9159d1b192f01ddadf8256a36f9e60742bf58e4f55f34b96bcce392f131",
+    "posts/2026-07-02-battery-gigafactory-wastewater-and-water-reuse-permits-become-a-manufacturing-constraint.html": "4376fb00636f645f68bba16cb6f104cda5176a513cbb49ed47019a97d90e9663",
     "posts/2026-07-02-green-hydrogen-electrolyzer-feedwater-becomes-an-ultrapure-water-o-m-bottleneck.html": "4d7a3954de6eea2efe89fb5e3dd9a833be4ef506b05dceab46838c26ee018c19",
     "posts/2026-07-02-high-recovery-industrial-water-reuse-and-the-brine-outlet-bottleneck.html": "e6c4311d27cef4a035317b9bf6f8cd0312acb47f16dde54b9a46c24f7133f9be",
     "posts/2026-07-02-membrane-based-wfi-validation-becomes-the-pharma-version-of-upw-bottleneck.html": "c31e0167072be6dad1253a3701f26ba6e6a261bef63ef7c3b48698cb51d373ad",
     "posts/2026-07-02-pfas-micropollutant-resin-regeneration-as-a-residual-handling-analogue-for-upw-and-amr-water-system.html": "83e7b5ff28caaf6ae029ec4f79e359672c8dfc35bcd41ec34dd7f1935d2045a2",
     "posts/2026-07-02-produced-water-reuse-is-gated-by-the-qualification-file-not-the-treatment-train.html": "50141aac309d29846efd5a5a98c053333c81a67dbdfc9e3fe63fca725443dc14",
-    "posts/2026-07-02-rapid-ast-value-moves-from-instrument-hardware-to-stewardship-workflow-integration.html": "45931ac20da0395b6a45e7b3b7297efb993d54a069b50f8f84b664bcff0983f6",
-    "posts/2026-07-02-source-diffusion-20260629-05-antibiotic-subscription-models-create.html": "5540d2d53c1036e885e42c2b790c3cbe605d2bedeab3ea98e3f878c86d119350",
+    "posts/2026-07-02-rapid-ast-value-moves-from-instrument-hardware-to-stewardship-workflow-integration.html": "a4508cd9eb60c0ec10fbc7cabcadd95577958011e357761f234115cee63054d5",
+    "posts/2026-07-02-source-diffusion-20260629-05-antibiotic-subscription-models-create.html": "c1e548fa2a9de711622608615bb22934455bdc5076f03fe6ec7ef4e9eba0f17d",
     "posts/2026-07-02-trace-contaminant-online-metrology-becomes-the-gatekeeper-for-reclaimed-water-into-high-spec-manufa.html": "0420875c7d8c923ff9aea55c64a3669b0c2592def49df8fe54866929019747b0",
-    "posts/2026-07-03-fluorine-chemistry-s-hidden-control-point.html": "9e26973f135a33dbf216525586531495c0273a6743b480963273eb4d98ec0976",
-    "posts/2026-07-03-fusion-blanket-validation-slots-14-mev-neutron-source-breeder-prototypes-and-post-irradiation-evide.html": "ad9153c74ce1e14793aa8a12f6d9aac0817c82cad4952c751598d4c17fe3ce6c",
-    "posts/2026-07-03-fusion-materials-data-standards-and-qualification-database-as-hidden-infrastructure.html": "a17707743ebc1603ed5f4e13b5a8f0b5ac2432f43ada9a4966a0ce324359fe38",
+    "posts/2026-07-03-fluorine-chemistry-s-hidden-control-point.html": "c910c8bfa84df177eb8c9de3a4c5f16254a1b065851cf21e27a76f0f0085ee19",
+    "posts/2026-07-03-fusion-blanket-validation-slots-14-mev-neutron-source-breeder-prototypes-and-post-irradiation-evide.html": "eb7e988a3796e9845c4799015e0fef96e5549841d1f480d70ba0ab402ad4c4d6",
+    "posts/2026-07-03-fusion-materials-data-standards-and-qualification-database-as-hidden-infrastructure.html": "99dc671b89294fcb789956d7abd61d40b893a72991075d16362293e758fc6f20",
     "posts/2026-07-03-haleu-deconversion-and-fuel-form-handoff-to-fabrication.html": "b4c4d8f00e6c90388d61bb9a925dc44bb2df4a1787777a410b49384ff8b39f27",
     "posts/2026-07-03-haleu-transport-package-certification-and-package-fleet-operations.html": "36da7c63bcf2e1588b5095b63a7d4f0ed2e0c0917ac99f32086f8489b7d0b7c9",
-    "posts/2026-07-03-isr-groundwater-restoration-and-class-iii-wellfield-monitoring-as-uranium-mine-ramp-gate.html": "dd2286fff137d75ebc2162ae2d6d8d2eabac372134d171cde86474ff77211b7a",
+    "posts/2026-07-03-isr-groundwater-restoration-and-class-iii-wellfield-monitoring-as-uranium-mine-ramp-gate.html": "0ab141961d443ed1e46c47e68ee94dc9b1d9b81efc7dfcf97f5f2f4397d0649e",
     "posts/2026-07-03-lithium-6-enrichment-as-fusion-s-noncommercial-isotope-plant-gate.html": "a60952146287a95521089a2e870676200268b984c9d45be26f9a47f6fda29292",
     "posts/2026-07-03-stable-isotope-enrichment-the-qualified-materials-bottleneck-behind-fusion-fuel-quantum-silicon-and.html": "00d1aa0c8b8dc12a35a156198f0ddbd2f7da8d790c9cac9ffc75759884dcb556",
     "posts/2026-07-03-tritium-closed-loop-fuel-cycle-equipment-as-a-fusion-gate.html": "dd86f23b08379780e53bd8c20f65a483347f1415857bcc83275d6e67c1101cdc",
     "posts/2026-07-03-tungsten-first-wall-qualification-and-boronization-after-iter-s-beryllium-pivot.html": "32bd4b47a613d211eb32f56c2bd915f5cc35a91e2f41dd2b4fc6f1f628e1559c",
     "posts/2026-07-03-uf6-cylinders-are-becoming-a-nuclear-fuel-cycle-control-point.html": "4a83dd646b46d1d88fb9fbe9710ef6ec3af0ad4d413cddec369305f57332539d",
     "posts/2026-07-07-rare-earth-magnets-the-license-gate-is-visible-the-qualification-gate-is-durable.html": "6dcefbcce8a3dae652987ed09a8cf6a8ea1f2150b6697ca60114f2eeb8661cd0",
-    "posts/2026-07-14-genomic-screening-is-turning-into-a-scheduling-problem.html": "22cbf86ff6d9c6b5c18fa198f29e8e8cd7e1f99eab7ac1783035fff025847aca",
+    "posts/2026-07-14-genomic-screening-is-turning-into-a-scheduling-problem.html": "5fc0fc4c3f29e56a190feeffebe4bcf6f26f42b60aae86ebb3c63187e7d8ef4c",
     "posts/2026-07-14-in-cell-and-gene-therapy-scale-turns-into-a-comparability-problem.html": "c938091f0d883d2a11b173e656d29c830faad3a3965cdd300bd48f86df3b7de3",
-    "posts/2026-07-14-psychedelic-treatment-scales-through-synchronized-blocks.html": "87977d03ecdcc068150ce95c831c26c4c9782ac6358d1c8d189405a766019a84",
+    "posts/2026-07-14-psychedelic-treatment-scales-through-synchronized-blocks.html": "525be59d7232199b200a0f8588f230ea18682138e0922d9a8e7d9a27dbabe3b5",
     "posts/2026-07-14-recovery-curves-may-beat-aging-clocks-but-the-evidence-stack-is-still-missing.html": "d60ffe46104b9b125f3f673f43ad00c9230a3f469b3296e52586291dc5cb67bc",
     "posts/2026-07-14-the-real-aging-biomarker-race-is-for-comparability-not-another-clock.html": "1c0a49e877fe0845166ab17c5b3f119042db22aed214cbaebfe3481c6a6a9af5",
-    "posts/2026-07-14-the-real-bottleneck-in-psychedelic-services-is-protected-supervisor-time.html": "aef1bf249cb2f5a5f939858609cd3177e7d38ee38aabe22511156d6e178569a4",
+    "posts/2026-07-14-the-real-bottleneck-in-psychedelic-services-is-protected-supervisor-time.html": "747db45e7644a0163e5bdbaeffd1f71ccea87e56b440e983a36f968f3eab3af0",
     "posts/2026-07-24-cxl-s-commercial-control-point-is-the-supported-configuration.html": "82bfc39d3fb7d6347a52d0e623c6a492cf3065f06c5d3bf03edbb6a56886ab70",
     "posts/2026-07-24-europe-s-if24-hydrogen-auction-selected-projects-not-yet-a-market.html": "786b0ac989d3099284e872a02da377e31537b8b48510005aa6e86e21c564522d",
     "posts/2026-07-24-federal-ai-procurement-is-starting-to-buy-the-exit-path.html": "c463cf57d711f747147c8e7e40d32605b1137d25cf6e739f07f803b4143fbe8c",
     "posts/2026-07-24-port-electrification-is-becoming-an-operating-system-problem.html": "5e27902c50c74dcb014a9e4fe80fca31414e0399e36c714afe95e09fd20d8235",
-    "posts/2026-07-24-quantum-computing-s-next-commercial-layer-is-acceptance-evidence.html": "68d79cf1eebc2454d2b0a3d10d42687f4fd7d16b75dfb1049b5395d08fbca8b4",
+    "posts/2026-07-24-quantum-computing-s-next-commercial-layer-is-acceptance-evidence.html": "26dd1e7e7a7b056cde7b3c61d63ccd3a17eef4ce21dc0b587996cb561d5dfc14",
     "posts/2026-07-24-the-cyber-resilience-act-will-be-won-between-releases.html": "c2087f8a2643dc31fffa48e378b828ce1ec4ba4452d6867ffebbd6458a197ec7",
     "posts/2026-07-24-the-decoder-is-only-the-beginning-home-bci-becomes-an-operating-system.html": "9f44318ea24260c2e9a2ddca3d41b96a44bd7c07a7fd565695fa3fec71f1aca4",
     "posts/2026-07-24-the-eu-data-act-creates-an-exit-right-industrial-software-still-needs-a-proof-of-exit.html": "aaada9a9c46ee53e2283c69ad0e720defdc884ae4090e9b3d02c3b235f8a01e7",
@@ -1726,7 +1726,7 @@
     "posts/2027-01-01-who-gets-to-redraw-docomo-s-network.html": "2355985784f30d3a57761582716c2a9046a4b534e0c63e1df3282ea40eef0b96",
     "posts/2027-01-01-why-toyo-s-second-quantum-computer-was-smaller.html": "87b708541c1390d02f50eb489b8f18aab7a74ed8874d82d8106aa16763043d60",
     "privacy.html": "9b1a67460e82618ef082b81124f430a625d0a84de63f10acaa7ebb940aff03cd",
-    "publication-data.json": "645e4eebc07f9e3f0c09d902b2cc4d342943214373f33618bf14466cb2bc73f7",
+    "publication-data.json": "17ad4f2e27f1c048dc384f5ac9db1c30c73d766a1185c7ba9e03ff4fe662a84e",
     "rgraph.js": "eea1c5f6c40f22b809110a0db602fffa932c6e6759aabce7836401d69521092a",
     "site.js": "a4802ab7d88f8a7741080448478fe005fba32448610d08edd9ad65b2a642b31d",
     "sitemap.xml": "89a3cd1bdc475d1d8bd105771dbb6a172d7e18e70d7fc6308f52ca4a2e2549a6",
@@ -1735,14 +1735,14 @@
   "profile_contracts": {
     "integrated-v1": "3bf8e6401a1a0d8508dd7e647cda6d9ec7b75c23ef99f43a689be432a17d735a"
   },
-  "proof_sha256": "fa43d7117f31b0d191dc794ed98bc63be0c5f038830b84eef2957efbe10bc524",
+  "proof_sha256": "28f031687d16174bc90b1e062cb7b2d002e460e6b7a06713c2d3cae4ef22da47",
   "schema_version": 4,
   "status": "publication-ready",
   "trust_anchor": {
-    "attestation_digest_sha256": "d6545e80a056cb509fbd1cf1320f78b9af7bb112e416d9674b4c0848c8534182",
+    "attestation_digest_sha256": "f0e010cfd5386eb3c75613025c9030341ab6431afbd08122454146433ca73d93",
     "authority": "csg-core-release-verifier-v1",
-    "files_manifest_sha256": "fc1caeaf47d5eb0287b7e20b507d004d13ecff5e883b3bb09706bc91d24d8107",
+    "files_manifest_sha256": "76fb33a9d683964774372e93831758a38df81cf1e4fad9a2585c8f1ed49eaaac",
     "policy_bundle_sha256": "739247bf878710b4c4b3e71abb3879a99a780684a0d7f1a00f0e2f248db3adb7",
-    "private_verification_sha256": "47a72d5a4f48bb3a5932fde0f7ebeb1e9456eb63effb698e05208dc2bf3e104c"
+    "private_verification_sha256": "317ea2165c291940fa2f408bd049d90366e8da80913ac9c8256893b64b0623ff"
   }
 }

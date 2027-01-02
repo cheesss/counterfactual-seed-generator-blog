@@ -7,7 +7,7 @@
     },
     {
       "path": ".publication-release.json",
-      "sha256": "cbe11bff6873cf08e05b1dfd586834534bc2a47865e90adcef542a7b78938b06",
+      "sha256": "b1f590d5a302877782e000a7c5145f06afa53efb2c09c7fc3cb3b9ce9235d1d5",
       "size": 124095
     },
     {
@@ -912,7 +912,7 @@
     },
     {
       "path": "feed.xml",
-      "sha256": "656d5ee3aab60c9b835989fadaeb90af936536849161ba46268d8cbcb98c1b7a",
+      "sha256": "ebe9a406f587941c31c55a2ca3a6832edb7ec5fed510399e0a786a983e378b02",
       "size": 24254
     },
     {
@@ -927,8 +927,8 @@
     },
     {
       "path": "ledger.html",
-      "sha256": "14b9fe529238dc93014752b05703a47a6d649cbf1183b95912f146fe8b9db3fb",
-      "size": 97933
+      "sha256": "65a70f8d0d73498f109cd9baf2477c8fef5a6cef2eb9007b0e2e7be85053fac3",
+      "size": 135995
     },
     {
       "path": "patterns.html",
@@ -952,8 +952,8 @@
     },
     {
       "path": "posts/2026-06-07-post-quantum-migration-needs-an-owner-not-just-an-algorithm.html",
-      "sha256": "73230bd8dc9c7de07850d25ccf8b6b1fd805c04e4dbf2872f6d362292b62c45c",
-      "size": 40849
+      "sha256": "4716796c30b6be543688f4be1a0776e7abf9d0b46d641f95984a98152d7832c0",
+      "size": 43190
     },
     {
       "path": "posts/2026-06-07-the-customer-test-for-new-rare-earth-magnet-factories.html",
@@ -962,8 +962,8 @@
     },
     {
       "path": "posts/2026-06-07-the-jet-fuel-mandate-runs-through-a-restaurant-s-back-door.html",
-      "sha256": "6a7883d3f5bca59bcfd664f6d0f5a0124778791281cfd66a8b28812bcd9df2e6",
-      "size": 43603
+      "sha256": "e7683a6cb2de0a93d225d60995c1dc673d7b33e1743eeaae7ef7f45f69c9ec0e",
+      "size": 45890
     },
     {
       "path": "posts/2026-06-07-the-product-behind-the-second-supplier.html",
@@ -977,8 +977,8 @@
     },
     {
       "path": "posts/2026-06-21-the-ai-power-trade-is-becoming-a-turbine-slot-trade.html",
-      "sha256": "0002e76a0d6de7843a1753812a72803faa8a12844442307f95fd84cc61ca6dea",
-      "size": 51314
+      "sha256": "07985c14d63552841574e505b1e5ee00df1c8339488cac60d75dd52492e9dcbf",
+      "size": 53173
     },
     {
       "path": "posts/2026-06-21-the-grid-bottleneck-is-whether-the-model-survives-the-fault.html",
@@ -1007,18 +1007,18 @@
     },
     {
       "path": "posts/2026-06-23-cancer-s-next-supply-chain-is-a-radioisotope-clock.html",
-      "sha256": "cd786d8e4b8137c8595eef6c50e97c19af7d052286a36d33ec4c3b9f3da347b8",
-      "size": 58688
+      "sha256": "bd110388182d6172c68d74cfd950667ef3411bf6bffd81946067fc53619c5f8e",
+      "size": 60979
     },
     {
       "path": "posts/2026-06-23-offshore-wind-s-hidden-gate-is-the-maritime-construction-calendar.html",
-      "sha256": "d3ded808473eea00b71babe121516c206052e83a9332c9a017965b01dd8ee464",
-      "size": 47555
+      "sha256": "ef0962fb8cbf674c88ac061ea0ce8e60a1a61fe598d805aa5845e574735bd851",
+      "size": 49791
     },
     {
       "path": "posts/2026-06-23-the-battery-boom-s-fire-gate-is-becoming-a-documentation-market.html",
-      "sha256": "9a4e51482083fa173a2491aee220695e02b1110b1227d15c45f85bfaa6d7aef4",
-      "size": 59198
+      "sha256": "d448792efbdbe3ba0d9dd8c9e75b6ea6095f25de5c9b45dd742e32d454afbc70",
+      "size": 61051
     },
     {
       "path": "posts/2026-06-25-the-pfas-cleanup-clock-runs-through-carbon-kilns.html",
@@ -1027,8 +1027,8 @@
     },
     {
       "path": "posts/2026-07-01-amr-wastewater-surveillance-becomes-a-qpcr-metagenomics-standardization-bottleneck.html",
-      "sha256": "85df3a501c15be8bac7f64bab89ee3acb90891e1750ac99ed81d4e4b73299780",
-      "size": 43439
+      "sha256": "2a11a5a12dfc98cf3ea3e93431a3d304139c861f9eaf69ff3625f07ca746b04f",
+      "size": 45579
     },
     {
       "path": "posts/2026-07-01-hospital-wastewater-amr-surveillance-becomes-infection-control-workflow-infrastructure.html",
@@ -1037,13 +1037,13 @@
     },
     {
       "path": "posts/2026-07-01-slaughterhouse-and-retail-meat-amr-genomic-monitoring-becomes-a-one-health-testing-bottleneck.html",
-      "sha256": "83a71e74be051913cbfce42af0964c66aafe811fa4887441f4579c5a2f6bee65",
-      "size": 64555
+      "sha256": "f85bb9159d1b192f01ddadf8256a36f9e60742bf58e4f55f34b96bcce392f131",
+      "size": 66360
     },
     {
       "path": "posts/2026-07-02-battery-gigafactory-wastewater-and-water-reuse-permits-become-a-manufacturing-constraint.html",
-      "sha256": "9087ab497c647d4892abcfb082d6d7484242743b033746d1d8bed0668e125c47",
-      "size": 58791
+      "sha256": "4376fb00636f645f68bba16cb6f104cda5176a513cbb49ed47019a97d90e9663",
+      "size": 60653
     },
     {
       "path": "posts/2026-07-02-green-hydrogen-electrolyzer-feedwater-becomes-an-ultrapure-water-o-m-bottleneck.html",
@@ -1072,13 +1072,13 @@
     },
     {
       "path": "posts/2026-07-02-rapid-ast-value-moves-from-instrument-hardware-to-stewardship-workflow-integration.html",
-      "sha256": "45931ac20da0395b6a45e7b3b7297efb993d54a069b50f8f84b664bcff0983f6",
-      "size": 57432
+      "sha256": "a4508cd9eb60c0ec10fbc7cabcadd95577958011e357761f234115cee63054d5",
+      "size": 59479
     },
     {
       "path": "posts/2026-07-02-source-diffusion-20260629-05-antibiotic-subscription-models-create.html",
-      "sha256": "5540d2d53c1036e885e42c2b790c3cbe605d2bedeab3ea98e3f878c86d119350",
-      "size": 58096
+      "sha256": "c1e548fa2a9de711622608615bb22934455bdc5076f03fe6ec7ef4e9eba0f17d",
+      "size": 59980
     },
     {
       "path": "posts/2026-07-02-trace-contaminant-online-metrology-becomes-the-gatekeeper-for-reclaimed-water-into-high-spec-manufa.html",
@@ -1087,18 +1087,18 @@
     },
     {
       "path": "posts/2026-07-03-fluorine-chemistry-s-hidden-control-point.html",
-      "sha256": "9e26973f135a33dbf216525586531495c0273a6743b480963273eb4d98ec0976",
-      "size": 67692
+      "sha256": "c910c8bfa84df177eb8c9de3a4c5f16254a1b065851cf21e27a76f0f0085ee19",
+      "size": 70271
     },
     {
       "path": "posts/2026-07-03-fusion-blanket-validation-slots-14-mev-neutron-source-breeder-prototypes-and-post-irradiation-evide.html",
-      "sha256": "ad9153c74ce1e14793aa8a12f6d9aac0817c82cad4952c751598d4c17fe3ce6c",
-      "size": 52748
+      "sha256": "eb7e988a3796e9845c4799015e0fef96e5549841d1f480d70ba0ab402ad4c4d6",
+      "size": 54752
     },
     {
       "path": "posts/2026-07-03-fusion-materials-data-standards-and-qualification-database-as-hidden-infrastructure.html",
-      "sha256": "a17707743ebc1603ed5f4e13b5a8f0b5ac2432f43ada9a4966a0ce324359fe38",
-      "size": 54225
+      "sha256": "99dc671b89294fcb789956d7abd61d40b893a72991075d16362293e758fc6f20",
+      "size": 56156
     },
     {
       "path": "posts/2026-07-03-haleu-deconversion-and-fuel-form-handoff-to-fabrication.html",
@@ -1112,8 +1112,8 @@
     },
     {
       "path": "posts/2026-07-03-isr-groundwater-restoration-and-class-iii-wellfield-monitoring-as-uranium-mine-ramp-gate.html",
-      "sha256": "dd2286fff137d75ebc2162ae2d6d8d2eabac372134d171cde86474ff77211b7a",
-      "size": 58967
+      "sha256": "0ab141961d443ed1e46c47e68ee94dc9b1d9b81efc7dfcf97f5f2f4397d0649e",
+      "size": 61213
     },
     {
       "path": "posts/2026-07-03-lithium-6-enrichment-as-fusion-s-noncommercial-isotope-plant-gate.html",
@@ -1147,8 +1147,8 @@
     },
     {
       "path": "posts/2026-07-14-genomic-screening-is-turning-into-a-scheduling-problem.html",
-      "sha256": "22cbf86ff6d9c6b5c18fa198f29e8e8cd7e1f99eab7ac1783035fff025847aca",
-      "size": 40095
+      "sha256": "5fc0fc4c3f29e56a190feeffebe4bcf6f26f42b60aae86ebb3c63187e7d8ef4c",
+      "size": 42311
     },
     {
       "path": "posts/2026-07-14-in-cell-and-gene-therapy-scale-turns-into-a-comparability-problem.html",
@@ -1157,8 +1157,8 @@
     },
     {
       "path": "posts/2026-07-14-psychedelic-treatment-scales-through-synchronized-blocks.html",
-      "sha256": "87977d03ecdcc068150ce95c831c26c4c9782ac6358d1c8d189405a766019a84",
-      "size": 35343
+      "sha256": "525be59d7232199b200a0f8588f230ea18682138e0922d9a8e7d9a27dbabe3b5",
+      "size": 37163
     },
     {
       "path": "posts/2026-07-14-recovery-curves-may-beat-aging-clocks-but-the-evidence-stack-is-still-missing.html",
@@ -1172,8 +1172,8 @@
     },
     {
       "path": "posts/2026-07-14-the-real-bottleneck-in-psychedelic-services-is-protected-supervisor-time.html",
-      "sha256": "aef1bf249cb2f5a5f939858609cd3177e7d38ee38aabe22511156d6e178569a4",
-      "size": 32586
+      "sha256": "747db45e7644a0163e5bdbaeffd1f71ccea87e56b440e983a36f968f3eab3af0",
+      "size": 34990
     },
     {
       "path": "posts/2026-07-24-cxl-s-commercial-control-point-is-the-supported-configuration.html",
@@ -1197,8 +1197,8 @@
     },
     {
       "path": "posts/2026-07-24-quantum-computing-s-next-commercial-layer-is-acceptance-evidence.html",
-      "sha256": "68d79cf1eebc2454d2b0a3d10d42687f4fd7d16b75dfb1049b5395d08fbca8b4",
-      "size": 54558
+      "sha256": "26dd1e7e7a7b056cde7b3c61d63ccd3a17eef4ce21dc0b587996cb561d5dfc14",
+      "size": 56462
     },
     {
       "path": "posts/2026-07-24-the-cyber-resilience-act-will-be-won-between-releases.html",
@@ -1377,8 +1377,8 @@
     },
     {
       "path": "publication-data.json",
-      "sha256": "645e4eebc07f9e3f0c09d902b2cc4d342943214373f33618bf14466cb2bc73f7",
-      "size": 952495
+      "sha256": "17ad4f2e27f1c048dc384f5ac9db1c30c73d766a1185c7ba9e03ff4fe662a84e",
+      "size": 1030865
     },
     {
       "path": "rgraph.js",
